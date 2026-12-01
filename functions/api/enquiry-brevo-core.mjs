@@ -39,34 +39,63 @@ function clientIpFromHeaders(headers) {
   return String(h["x-real-ip"] || "").trim();
 }
 
+const TURNSTILE_ACTION_COURSE = "course_enquiry";
+
+function turnstileExpectedHostnames() {
+  const fromEnv = String(process.env.TURNSTILE_HOSTNAMES || "")
+    .split(",")
+    .map((h) => h.trim().toLowerCase())
+    .filter(Boolean);
+  if (fromEnv.length) return new Set(fromEnv);
+  // Production defaults when env is unset (do not include localhost here).
+  return new Set(["www.nexpertsacademy.com", "nexpertsacademy.com"]);
+}
+
 /**
- * Google reCAPTCHA v2 siteverify. When RECAPTCHA_SECRET_KEY is unset, returns skipped.
+ * Cloudflare Turnstile siteverify. When TURNSTILE_SECRET is unset, returns skipped.
  * @returns {Promise<{ ok: boolean, skipped?: boolean, error?: string }>}
  */
-async function verifyRecaptchaV2(token, remoteip, secret) {
+async function verifyTurnstile(token, remoteip, secret) {
   const sec = String(secret || "").trim();
   if (!sec) return { ok: true, skipped: true };
   const response = String(token || "").trim();
-  if (!response) {
-    return { ok: false, error: "recaptcha_required" };
+  if (!response || response.length > 2048) {
+    return { ok: false, error: "turnstile_required" };
   }
+  const expectedHostnames = turnstileExpectedHostnames();
   try {
     const body = new URLSearchParams();
     body.set("secret", sec);
     body.set("response", response);
     if (remoteip) body.set("remoteip", remoteip);
-    const res = await fetch("https://www.google.com/recaptcha/api/siteverify", {
-      method: "POST",
-      headers: { "Content-Type": "application/x-www-form-urlencoded" },
-      body,
-    });
+    const res = await fetch(
+      "https://challenges.cloudflare.com/turnstile/v0/siteverify",
+      {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body,
+      },
+    );
+    if (!res.ok) {
+      return { ok: false, error: "turnstile_unavailable" };
+    }
     const json = await res.json().catch(() => null);
-    if (!json || json.success !== true) {
-      return { ok: false, error: "recaptcha_failed" };
+    if (
+      !json ||
+      json.success !== true ||
+      String(json.action || "") !== TURNSTILE_ACTION_COURSE
+    ) {
+      return { ok: false, error: "turnstile_failed" };
+    }
+    const hostname = String(json.hostname || "")
+      .trim()
+      .toLowerCase();
+    if (!hostname || !expectedHostnames.has(hostname)) {
+      return { ok: false, error: "turnstile_failed" };
     }
     return { ok: true };
   } catch {
-    return { ok: false, error: "recaptcha_unavailable" };
+    return { ok: false, error: "turnstile_unavailable" };
   }
 }
 
@@ -654,19 +683,25 @@ export async function handler(event) {
   }
 
   const source = String(data.source || "").trim();
-  const recaptchaSecret = String(process.env.RECAPTCHA_SECRET_KEY || "").trim();
-  // Course sidebar forms: require Google reCAPTCHA when secret is configured.
-  if (recaptchaSecret && source === "course_sidebar") {
+  const turnstileSecret = String(
+    process.env.TURNSTILE_SECRET || process.env.TURNSTILE_SECRET_KEY || "",
+  ).trim();
+  // Course sidebar forms: require Cloudflare Turnstile when secret is configured.
+  if (turnstileSecret && source === "course_sidebar") {
     const token = String(
-      data.recaptchaToken || data["g-recaptcha-response"] || "",
+      data.turnstileToken ||
+        data["cf-turnstile-response"] ||
+        data.recaptchaToken ||
+        data["g-recaptcha-response"] ||
+        "",
     ).trim();
-    const verified = await verifyRecaptchaV2(
+    const verified = await verifyTurnstile(
       token,
       clientIpFromHeaders(event.headers),
-      recaptchaSecret,
+      turnstileSecret,
     );
     if (!verified.ok) {
-      const err = verified.error || "recaptcha_failed";
+      const err = verified.error || "turnstile_failed";
       return {
         statusCode: 400,
         headers: h,
@@ -674,14 +709,16 @@ export async function handler(event) {
           ok: false,
           error: err,
           hint:
-            err === "recaptcha_unavailable"
-              ? "reCAPTCHA verification is temporarily unavailable. Please try again shortly."
-              : "Please complete the reCAPTCHA and try again.",
+            err === "turnstile_unavailable"
+              ? "Security verification is temporarily unavailable. Please try again shortly."
+              : "Please complete the security check and try again.",
         }),
       };
     }
   }
   // Never forward captcha tokens to email / sheet / Zoho.
+  delete data.turnstileToken;
+  delete data["cf-turnstile-response"];
   delete data.recaptchaToken;
   delete data["g-recaptcha-response"];
 

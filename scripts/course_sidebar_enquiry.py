@@ -81,7 +81,7 @@ def render_sidebar_enquiry_form(*, course_title: str, course_slug: str = "") -> 
         <textarea name="message" placeholder="Background, preferred dates, team size, or questions…" rows="3"></textarea>
       </div>
       <p class="cef-note">We reply within 4 business hours. Your data is not shared with third parties.</p>
-      <div class="cef-recaptcha" data-nx-recaptcha></div>
+      <div class="cef-turnstile" data-nx-turnstile></div>
       <p class="course-enquiry-err" role="alert" hidden></p>
       <button type="submit" class="cef-submit">Send Enquiry <span class="cef-arr" aria-hidden="true">→</span></button>
     </form>

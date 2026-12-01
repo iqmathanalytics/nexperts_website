@@ -110,7 +110,8 @@
   margin-bottom: 10px;
 }
 
-/* Google reCAPTCHA v2 (compact) — injected by course-sidebar-enquiry.js */
+/* Cloudflare Turnstile — injected by course-sidebar-enquiry.js */
+.cef-turnstile,
 .cef-recaptcha {
   margin: 0 0 12px;
   min-height: 0;
@@ -118,19 +119,14 @@
   max-width: 100%;
 }
 
+.cef-turnstile:empty,
 .cef-recaptcha:empty {
   display: none;
   margin: 0;
 }
 
-.cef-recaptcha .g-recaptcha {
-  transform-origin: 0 0;
-}
-
-@media (max-width: 380px) {
-  .cef-recaptcha .g-recaptcha {
-    transform: scale(0.92);
-  }
+.cef-turnstile iframe {
+  max-width: 100%;
 }
 
 .course-enquiry-err {

@@ -3037,6 +3037,7 @@ async function submitEnquireModal(e){
   if(errEl){ errEl.style.display='none'; errEl.textContent=''; }
   try{
     await window.NexpertsEnquiry.submit(form,{source:'landing_modal'});
+    try{ form.reset(); }catch(_){ /* ignore */ }
     document.getElementById('emFormWrap').style.display='none';
     document.getElementById('emSuccess').style.display='block';
   }catch(x){

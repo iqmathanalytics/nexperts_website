@@ -1088,6 +1088,7 @@ async function submitEnquiry(e) {
   if (errEl) { errEl.style.display = 'none'; errEl.textContent = ''; }
   try {
     await window.NexpertsEnquiry.submit(form, { source: 'contact_page' });
+    try { form.reset(); } catch (_) { /* ignore */ }
     form.style.display = 'none';
     document.getElementById('formSuccess').style.display = 'block';
     document.getElementById('formSuccess').scrollIntoView({ behavior: 'smooth', block: 'center' });

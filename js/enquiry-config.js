@@ -41,11 +41,11 @@ window.NEXPERTS_ENQUIRY_CONFIG = {
   teamInbox: "enquiry@nexpertsacademy.com",
 
   /**
-   * Google reCAPTCHA v2 (checkbox) — course sidebar enquiry forms only.
-   * Create keys at https://www.google.com/recaptcha/admin (v2 “I’m not a robot”).
-   * Add domains: www.nexpertsacademy.com, nexpertsacademy.com, localhost.
-   * Also set RECAPTCHA_SECRET_KEY in Cloudflare Pages / Netlify / .env (never here).
-   * Leave empty to disable the widget until keys are ready.
+   * Cloudflare Turnstile — course sidebar enquiry forms only.
+   * Create a widget: Cloudflare Dashboard → Turnstile → Add site
+   * Domains: www.nexpertsacademy.com, nexpertsacademy.com, localhost
+   * Also set TURNSTILE_SECRET (+ optional TURNSTILE_HOSTNAMES) in Cloudflare Pages / .env.
+   * Leave empty to disable the widget until the site key is ready.
    */
-  recaptchaSiteKey: "6LcIdjsuAAAAAP5CkXXot-ya6S5RIvLtnSMtDT9A",
+  turnstileSiteKey: "0x4AAAAAAGbFT24TO0XFi_9B",
 };

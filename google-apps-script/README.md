@@ -79,7 +79,7 @@ In **Site configuration → Environment variables**, add:
 | `NEXPERTS_LEADS_SHEET_URL` | No | Google Sheet link shown on the internal lead email (defaults to your shared Enquiries sheet). |
 | `APPS_SCRIPT_ENQUIRY_URL` | No | Google Apps Script **web app** URL (`…/macros/s/…/exec`). When set, each successful Brevo enquiry is forwarded to the script for **sheet logging**. Aliases: `NEXPERTS_APPS_SCRIPT_WEBAPP_URL`, `GOOGLE_APPS_SCRIPT_ENQUIRY_URL`. |
 | `APPS_SCRIPT_ENQUIRY_SECRET` | No | If set, overrides `secret` on the payload sent **only** to Apps Script (use when `ENQUIRY_SECRET` in Script properties must differ from the browser). Otherwise `BREVO_ENQUIRY_SECRET` or the client `secret` is used. |
-| `RECAPTCHA_SECRET_KEY` | For course forms | Google reCAPTCHA v2 **secret** key. When set, `/api/enquiry-brevo` rejects `source=course_sidebar` submissions without a valid token. Pair with `recaptchaSiteKey` in `js/enquiry-config.js` (same keys from [Google reCAPTCHA admin](https://www.google.com/recaptcha/admin)). |
+| `TURNSTILE_SECRET` | For course forms | Cloudflare Turnstile **secret** key. When set, `/api/enquiry-brevo` rejects `source=course_sidebar` without a valid token + action `course_enquiry`. Pair with `turnstileSiteKey` in `js/enquiry-config.js`. Optional: `TURNSTILE_HOSTNAMES` (comma-separated). |
 
 Redeploy the site after changing env vars.
 
@@ -92,7 +92,7 @@ window.NEXPERTS_ENQUIRY_CONFIG = {
   secret: "same-as-BREVO_ENQUIRY_SECRET",
   teamInbox: "same-as-BREVO_INTERNAL_TO",
   webAppUrl: "https://script.google.com/macros/s/…/exec", // copy to APPS_SCRIPT_ENQUIRY_URL on Netlify for sheet logging
-  recaptchaSiteKey: "your-v2-site-key", // course sidebar forms; pair with RECAPTCHA_SECRET_KEY
+  turnstileSiteKey: "your-turnstile-site-key", // course sidebar; pair with TURNSTILE_SECRET
 };
 ```
 

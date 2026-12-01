@@ -1,12 +1,13 @@
 /**
  * Course page sidebar enquiry — same payload flow as contact.html (NexpertsEnquiry).
- * Mounts Google reCAPTCHA v2 when NEXPERTS_ENQUIRY_CONFIG.recaptchaSiteKey is set.
+ * Mounts Cloudflare Turnstile when NEXPERTS_ENQUIRY_CONFIG.turnstileSiteKey is set.
  */
 (function (global) {
   "use strict";
 
-  var RECAPTCHA_SCRIPT =
-    "https://www.google.com/recaptcha/api.js?onload=__nxRecaptchaOnLoad&render=explicit";
+  var TURNSTILE_SCRIPT =
+    "https://challenges.cloudflare.com/turnstile/v0/api.js?onload=__nxTurnstileOnLoad&render=explicit";
+  var TURNSTILE_ACTION = "course_enquiry";
 
   function teamInboxHint() {
     try {
@@ -23,19 +24,19 @@
   function getSiteKey() {
     try {
       var c = global.NEXPERTS_ENQUIRY_CONFIG || {};
-      return String(c.recaptchaSiteKey || "").trim();
+      return String(c.turnstileSiteKey || c.recaptchaSiteKey || "").trim();
     } catch (_) {
       return "";
     }
   }
 
-  function loadRecaptchaApi() {
-    if (global.grecaptcha && typeof global.grecaptcha.render === "function") {
+  function loadTurnstileApi() {
+    if (global.turnstile && typeof global.turnstile.render === "function") {
       return Promise.resolve();
     }
-    if (global.__nxRecaptchaLoading) return global.__nxRecaptchaLoading;
+    if (global.__nxTurnstileLoading) return global.__nxTurnstileLoading;
 
-    global.__nxRecaptchaLoading = new Promise(function (resolve, reject) {
+    global.__nxTurnstileLoading = new Promise(function (resolve, reject) {
       var settled = false;
       function done() {
         if (settled) return;
@@ -45,11 +46,13 @@
       function fail() {
         if (settled) return;
         settled = true;
-        reject(new Error("Failed to load reCAPTCHA. Check your connection and try again."));
+        reject(
+          new Error("Failed to load Cloudflare Turnstile. Check your connection and try again."),
+        );
       }
 
-      var prev = global.__nxRecaptchaOnLoad;
-      global.__nxRecaptchaOnLoad = function () {
+      var prev = global.__nxTurnstileOnLoad;
+      global.__nxTurnstileOnLoad = function () {
         try {
           if (typeof prev === "function") prev();
         } catch (_) {
@@ -58,11 +61,11 @@
         done();
       };
 
-      if (global.document.querySelector('script[data-nx-recaptcha-api="1"]')) {
+      if (global.document.querySelector('script[data-nx-turnstile-api="1"]')) {
         var tries = 0;
         var t = global.setInterval(function () {
           tries += 1;
-          if (global.grecaptcha && typeof global.grecaptcha.render === "function") {
+          if (global.turnstile && typeof global.turnstile.render === "function") {
             global.clearInterval(t);
             done();
           } else if (tries > 80) {
@@ -74,23 +77,30 @@
       }
 
       var s = global.document.createElement("script");
-      s.src = RECAPTCHA_SCRIPT;
+      s.src = TURNSTILE_SCRIPT;
       s.async = true;
       s.defer = true;
-      s.setAttribute("data-nx-recaptcha-api", "1");
+      s.setAttribute("data-nx-turnstile-api", "1");
       s.onerror = fail;
       global.document.head.appendChild(s);
     });
 
-    return global.__nxRecaptchaLoading;
+    return global.__nxTurnstileLoading;
   }
 
   function ensureMount(form) {
-    var host = form.querySelector("[data-nx-recaptcha]");
-    if (host) return host;
+    var host =
+      form.querySelector("[data-nx-turnstile]") ||
+      form.querySelector("[data-nx-recaptcha]");
+    if (host) {
+      host.className = "cef-turnstile";
+      host.setAttribute("data-nx-turnstile", "");
+      host.removeAttribute("data-nx-recaptcha");
+      return host;
+    }
     host = global.document.createElement("div");
-    host.className = "cef-recaptcha";
-    host.setAttribute("data-nx-recaptcha", "");
+    host.className = "cef-turnstile";
+    host.setAttribute("data-nx-turnstile", "");
     var errEl = form.querySelector(".course-enquiry-err");
     var btn = form.querySelector(".cef-submit, button[type='submit']");
     if (errEl) {
@@ -104,59 +114,79 @@
   }
 
   function renderWidget(form, siteKey) {
-    if (form.dataset.nxRecaptchaId) return Promise.resolve();
-    return loadRecaptchaApi().then(function () {
+    if (form.dataset.nxTurnstileId) return Promise.resolve();
+    return loadTurnstileApi().then(function () {
       return new Promise(function (resolve, reject) {
-        function doRender() {
-          try {
-            if (form.dataset.nxRecaptchaId) {
-              resolve();
-              return;
-            }
-            var host = ensureMount(form);
-            host.innerHTML = "";
-            var widgetId = global.grecaptcha.render(host, {
-              sitekey: siteKey,
-              size: "compact",
-              theme: "light",
-            });
-            form.dataset.nxRecaptchaId = String(widgetId);
+        try {
+          if (form.dataset.nxTurnstileId) {
             resolve();
-          } catch (err) {
-            reject(err);
+            return;
           }
-        }
-        if (global.grecaptcha && typeof global.grecaptcha.render === "function") {
-          if (typeof global.grecaptcha.ready === "function") {
-            global.grecaptcha.ready(doRender);
-          } else {
-            doRender();
+          if (!global.turnstile || typeof global.turnstile.render !== "function") {
+            reject(new Error("Turnstile API unavailable"));
+            return;
           }
-        } else {
-          reject(new Error("reCAPTCHA API unavailable"));
+          var host = ensureMount(form);
+          host.innerHTML = "";
+          var widgetId = global.turnstile.render(host, {
+            sitekey: siteKey,
+            action: TURNSTILE_ACTION,
+            theme: "light",
+            size: "flexible",
+          });
+          form.dataset.nxTurnstileId = String(widgetId);
+          resolve();
+        } catch (err) {
+          reject(err);
         }
       });
     });
   }
 
   function getToken(form) {
-    var id = form.dataset.nxRecaptchaId;
+    var id = form.dataset.nxTurnstileId;
     if (id === undefined || id === "") return "";
     try {
-      return String(global.grecaptcha.getResponse(Number(id)) || "").trim();
+      return String(global.turnstile.getResponse(id) || "").trim();
     } catch (_) {
       return "";
     }
   }
 
   function resetWidget(form) {
-    var id = form.dataset.nxRecaptchaId;
+    var id = form.dataset.nxTurnstileId;
     if (id === undefined || id === "") return;
     try {
-      global.grecaptcha.reset(Number(id));
+      global.turnstile.reset(id);
     } catch (_) {
       /* ignore */
     }
+  }
+
+  function clearFormFields(form) {
+    try {
+      form.reset();
+    } catch (_) {
+      /* ignore */
+    }
+    try {
+      Array.prototype.forEach.call(form.elements, function (el) {
+        if (!el || !el.name) return;
+        if (el.type === "hidden") return;
+        if (el.type === "checkbox" || el.type === "radio") {
+          el.checked = !!el.defaultChecked;
+          return;
+        }
+        if (el.tagName === "SELECT") {
+          el.selectedIndex = 0;
+          return;
+        }
+        if ("value" in el) el.value = "";
+      });
+    } catch (_) {
+      /* ignore */
+    }
+    resetWidget(form);
   }
 
   function bindForm(form) {
@@ -187,7 +217,7 @@
         ? renderWidget(form, siteKey).then(function () {
             var token = getToken(form);
             if (!token) {
-              throw new Error("Please complete the reCAPTCHA before sending.");
+              throw new Error("Please complete the security check before sending.");
             }
             return token;
           })
@@ -197,10 +227,11 @@
         .then(function (token) {
           return global.NexpertsEnquiry.submit(form, {
             source: "course_sidebar",
-            recaptchaToken: token || undefined,
+            turnstileToken: token || undefined,
           });
         })
         .then(function () {
+          clearFormFields(form);
           form.hidden = true;
           if (okEl) okEl.hidden = false;
           try {

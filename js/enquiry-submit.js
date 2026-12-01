@@ -68,9 +68,9 @@
     return "/api/enquiry-brevo";
   }
 
-  function getRecaptchaSiteKey() {
+  function getTurnstileSiteKey() {
     const c = global.NEXPERTS_ENQUIRY_CONFIG || {};
-    return String(c.recaptchaSiteKey || "").trim();
+    return String(c.turnstileSiteKey || c.recaptchaSiteKey || "").trim();
   }
 
   function getConfig(meta) {
@@ -78,8 +78,8 @@
     let provider = String(c.provider || "apps_script").toLowerCase().trim();
     const source = String((meta && meta.source) || "").trim();
     const captchaOnCourse =
-      source === "course_sidebar" && !!getRecaptchaSiteKey();
-    // Course forms with reCAPTCHA must hit the Brevo function so the server can siteverify.
+      source === "course_sidebar" && !!getTurnstileSiteKey();
+    // Course forms with Turnstile must hit the Brevo function so the server can siteverify.
     if (forceAppsScriptOnLocal_(c) && !captchaOnCourse) {
       provider = "apps_script";
     } else if (captchaOnCourse) {
@@ -91,7 +91,7 @@
       webAppUrl: String(c.webAppUrl || "").trim(),
       brevoEndpoint: explicitEndpoint || defaultBrevoEndpoint_(),
       secret: String(c.secret || "").trim(),
-      recaptchaSiteKey: getRecaptchaSiteKey(),
+      turnstileSiteKey: getTurnstileSiteKey(),
     };
   }
 
@@ -162,7 +162,7 @@
 
   /**
    * @param {HTMLFormElement} form
-   * @param {{ source: string, recaptchaToken?: string }} meta
+   * @param {{ source: string, turnstileToken?: string, recaptchaToken?: string }} meta
    */
   function buildPayload(form, meta) {
     const payload = {
@@ -182,8 +182,10 @@
     };
     const cfg = getConfig(meta);
     if (cfg.secret) payload.secret = cfg.secret;
-    const token = String((meta && meta.recaptchaToken) || "").trim();
-    if (token) payload.recaptchaToken = token;
+    const token = String(
+      (meta && (meta.turnstileToken || meta.recaptchaToken)) || "",
+    ).trim();
+    if (token) payload.turnstileToken = token;
     return payload;
   }
 
@@ -241,13 +243,16 @@
           "Secret mismatch: set js/enquiry-config.js secret to match Netlify BREVO_ENQUIRY_SECRET, or clear BREVO_ENQUIRY_SECRET on Netlify.";
       } else if (
         data &&
-        (data.error === "recaptcha_required" ||
+        (data.error === "turnstile_required" ||
+          data.error === "turnstile_failed" ||
+          data.error === "turnstile_unavailable" ||
+          data.error === "recaptcha_required" ||
           data.error === "recaptcha_failed" ||
           data.error === "recaptcha_unavailable")
       ) {
         msg =
           data.hint ||
-          "Please complete the reCAPTCHA and try again.";
+          "Please complete the security check and try again.";
       }
       throw new Error(String(msg));
     }
@@ -258,13 +263,16 @@
           data.hint ||
           "Secret mismatch between the website and Netlify. Check enquiry-config.js and BREVO_ENQUIRY_SECRET.";
       } else if (
+        data.error === "turnstile_required" ||
+        data.error === "turnstile_failed" ||
+        data.error === "turnstile_unavailable" ||
         data.error === "recaptcha_required" ||
         data.error === "recaptcha_failed" ||
         data.error === "recaptcha_unavailable"
       ) {
         msg2 =
           data.hint ||
-          "Please complete the reCAPTCHA and try again.";
+          "Please complete the security check and try again.";
       }
       throw new Error(String(msg2));
     }
@@ -291,7 +299,7 @@
 
   /**
    * @param {HTMLFormElement} form
-   * @param {{ source: string, recaptchaToken?: string }} meta
+   * @param {{ source: string, turnstileToken?: string, recaptchaToken?: string }} meta
    * @returns {Promise<void>}
    */
   async function submitNexpertsEnquiry(form, meta) {
@@ -302,9 +310,9 @@
     }
 
     const needsCaptcha =
-      String(payload.source || "") === "course_sidebar" && !!cfg.recaptchaSiteKey;
-    if (needsCaptcha && !String(payload.recaptchaToken || "").trim()) {
-      throw new Error("Please complete the reCAPTCHA before sending.");
+      String(payload.source || "") === "course_sidebar" && !!cfg.turnstileSiteKey;
+    if (needsCaptcha && !String(payload.turnstileToken || "").trim()) {
+      throw new Error("Please complete the security check before sending.");
     }
 
     setFormSending(form, true);
