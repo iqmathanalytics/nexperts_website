@@ -1,0 +1,39 @@
+/**
+ * Tentative training-date disclaimer — course sidebars, heroes, schedule tables.
+ */
+.nx-training-date-notice {
+  margin: 10px 0 0;
+  padding: 10px 12px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #92400e;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 8px;
+}
+
+.course-hero .nx-training-date-notice {
+  margin-top: 16px;
+  max-width: 640px;
+  color: #fef3c7;
+  background: rgba(120, 53, 15, 0.45);
+  border-color: rgba(252, 211, 77, 0.35);
+}
+
+.sidebar-meta + .nx-training-date-notice,
+.enroll-card .nx-training-date-notice {
+  margin-top: 12px;
+  margin-bottom: 4px;
+}
+
+.schedule-sec .nx-training-date-notice,
+.content .nx-training-date-notice,
+.legal-prose .nx-training-date-notice {
+  margin: 14px 0 18px;
+}
+
+.schedule-sec .nx-training-date-notice--after {
+  margin-top: 16px;
+  margin-bottom: 0;
+}

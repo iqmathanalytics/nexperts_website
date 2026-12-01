@@ -376,12 +376,14 @@ COURSE_SIDEBAR_ENQUIRY_HEAD = {
     "course": (
         '<link rel="stylesheet" href="../css/enquiry-phone.css">\n'
         '<link rel="stylesheet" href="../css/enquiry-loading.css">\n'
-        '<link rel="stylesheet" href="../css/course-sidebar-enquiry.css">'
+        '<link rel="stylesheet" href="../css/course-sidebar-enquiry.css">\n'
+        '<link rel="stylesheet" href="../css/training-date-notice.css">'
     ),
     "root": (
         '<link rel="stylesheet" href="/css/enquiry-phone.css">\n'
         '<link rel="stylesheet" href="/css/enquiry-loading.css">\n'
-        '<link rel="stylesheet" href="/css/course-sidebar-enquiry.css">'
+        '<link rel="stylesheet" href="/css/course-sidebar-enquiry.css">\n'
+        '<link rel="stylesheet" href="/css/training-date-notice.css">'
     ),
 }
 
@@ -390,13 +392,15 @@ COURSE_SIDEBAR_ENQUIRY_SCRIPTS = {
         '<script src="../js/enquiry-config.js"></script>\n'
         '<script src="../js/enquiry-phone.js" defer></script>\n'
         '<script src="../js/enquiry-submit.js"></script>\n'
-        '<script src="../js/course-sidebar-enquiry.js" defer></script>'
+        '<script src="../js/course-sidebar-enquiry.js" defer></script>\n'
+        '<script src="../js/training-date-notice.js" defer></script>'
     ),
     "root": (
         '<script src="/js/enquiry-config.js"></script>\n'
         '<script src="/js/enquiry-phone.js" defer></script>\n'
         '<script src="/js/enquiry-submit.js"></script>\n'
-        '<script src="/js/course-sidebar-enquiry.js" defer></script>'
+        '<script src="/js/course-sidebar-enquiry.js" defer></script>\n'
+        '<script src="/js/training-date-notice.js" defer></script>'
     ),
 }
 

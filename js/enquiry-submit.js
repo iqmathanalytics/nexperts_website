@@ -68,11 +68,22 @@
     return "/api/enquiry-brevo";
   }
 
-  function getConfig() {
+  function getRecaptchaSiteKey() {
+    const c = global.NEXPERTS_ENQUIRY_CONFIG || {};
+    return String(c.recaptchaSiteKey || "").trim();
+  }
+
+  function getConfig(meta) {
     const c = global.NEXPERTS_ENQUIRY_CONFIG || {};
     let provider = String(c.provider || "apps_script").toLowerCase().trim();
-    if (forceAppsScriptOnLocal_(c)) {
+    const source = String((meta && meta.source) || "").trim();
+    const captchaOnCourse =
+      source === "course_sidebar" && !!getRecaptchaSiteKey();
+    // Course forms with reCAPTCHA must hit the Brevo function so the server can siteverify.
+    if (forceAppsScriptOnLocal_(c) && !captchaOnCourse) {
       provider = "apps_script";
+    } else if (captchaOnCourse) {
+      provider = "brevo";
     }
     const explicitEndpoint = String(c.brevoEndpoint || "").trim();
     return {
@@ -80,6 +91,7 @@
       webAppUrl: String(c.webAppUrl || "").trim(),
       brevoEndpoint: explicitEndpoint || defaultBrevoEndpoint_(),
       secret: String(c.secret || "").trim(),
+      recaptchaSiteKey: getRecaptchaSiteKey(),
     };
   }
 
@@ -150,7 +162,7 @@
 
   /**
    * @param {HTMLFormElement} form
-   * @param {{ source: string }} meta
+   * @param {{ source: string, recaptchaToken?: string }} meta
    */
   function buildPayload(form, meta) {
     const payload = {
@@ -168,8 +180,10 @@
       submittedAt: new Date().toISOString(),
       curriculumPage: curriculumPageFromForm_(form),
     };
-    const cfg = getConfig();
+    const cfg = getConfig(meta);
     if (cfg.secret) payload.secret = cfg.secret;
+    const token = String((meta && meta.recaptchaToken) || "").trim();
+    if (token) payload.recaptchaToken = token;
     return payload;
   }
 
@@ -225,6 +239,15 @@
         msg =
           data.hint ||
           "Secret mismatch: set js/enquiry-config.js secret to match Netlify BREVO_ENQUIRY_SECRET, or clear BREVO_ENQUIRY_SECRET on Netlify.";
+      } else if (
+        data &&
+        (data.error === "recaptcha_required" ||
+          data.error === "recaptcha_failed" ||
+          data.error === "recaptcha_unavailable")
+      ) {
+        msg =
+          data.hint ||
+          "Please complete the reCAPTCHA and try again.";
       }
       throw new Error(String(msg));
     }
@@ -234,6 +257,14 @@
         msg2 =
           data.hint ||
           "Secret mismatch between the website and Netlify. Check enquiry-config.js and BREVO_ENQUIRY_SECRET.";
+      } else if (
+        data.error === "recaptcha_required" ||
+        data.error === "recaptcha_failed" ||
+        data.error === "recaptcha_unavailable"
+      ) {
+        msg2 =
+          data.hint ||
+          "Please complete the reCAPTCHA and try again.";
       }
       throw new Error(String(msg2));
     }
@@ -260,14 +291,20 @@
 
   /**
    * @param {HTMLFormElement} form
-   * @param {{ source: string }} meta
+   * @param {{ source: string, recaptchaToken?: string }} meta
    * @returns {Promise<void>}
    */
   async function submitNexpertsEnquiry(form, meta) {
-    const cfg = getConfig();
+    const cfg = getConfig(meta);
     const payload = buildPayload(form, meta);
     if (!payload.first || !payload.last || !payload.email) {
       throw new Error("Please fill in your name and email.");
+    }
+
+    const needsCaptcha =
+      String(payload.source || "") === "course_sidebar" && !!cfg.recaptchaSiteKey;
+    if (needsCaptcha && !String(payload.recaptchaToken || "").trim()) {
+      throw new Error("Please complete the reCAPTCHA before sending.");
     }
 
     setFormSending(form, true);

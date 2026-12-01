@@ -39,4 +39,13 @@ window.NEXPERTS_ENQUIRY_CONFIG = {
 
   /** General enquiries — must match BREVO_INTERNAL_TO (or aliases) on Netlify. */
   teamInbox: "enquiry@nexpertsacademy.com",
+
+  /**
+   * Google reCAPTCHA v2 (checkbox) — course sidebar enquiry forms only.
+   * Create keys at https://www.google.com/recaptcha/admin (v2 “I’m not a robot”).
+   * Add domains: www.nexpertsacademy.com, nexpertsacademy.com, localhost.
+   * Also set RECAPTCHA_SECRET_KEY in Cloudflare Pages / Netlify / .env (never here).
+   * Leave empty to disable the widget until keys are ready.
+   */
+  recaptchaSiteKey: "6LcIdjsuAAAAAP5CkXXot-ya6S5RIvLtnSMtDT9A",
 };

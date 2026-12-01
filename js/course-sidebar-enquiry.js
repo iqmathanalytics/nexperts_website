@@ -1,8 +1,12 @@
 /**
  * Course page sidebar enquiry — same payload flow as contact.html (NexpertsEnquiry).
+ * Mounts Google reCAPTCHA v2 when NEXPERTS_ENQUIRY_CONFIG.recaptchaSiteKey is set.
  */
 (function (global) {
   "use strict";
+
+  var RECAPTCHA_SCRIPT =
+    "https://www.google.com/recaptcha/api.js?onload=__nxRecaptchaOnLoad&render=explicit";
 
   function teamInboxHint() {
     try {
@@ -16,6 +20,145 @@
     return "Could not send your enquiry. Please try again or use the address on our Contact page.";
   }
 
+  function getSiteKey() {
+    try {
+      var c = global.NEXPERTS_ENQUIRY_CONFIG || {};
+      return String(c.recaptchaSiteKey || "").trim();
+    } catch (_) {
+      return "";
+    }
+  }
+
+  function loadRecaptchaApi() {
+    if (global.grecaptcha && typeof global.grecaptcha.render === "function") {
+      return Promise.resolve();
+    }
+    if (global.__nxRecaptchaLoading) return global.__nxRecaptchaLoading;
+
+    global.__nxRecaptchaLoading = new Promise(function (resolve, reject) {
+      var settled = false;
+      function done() {
+        if (settled) return;
+        settled = true;
+        resolve();
+      }
+      function fail() {
+        if (settled) return;
+        settled = true;
+        reject(new Error("Failed to load reCAPTCHA. Check your connection and try again."));
+      }
+
+      var prev = global.__nxRecaptchaOnLoad;
+      global.__nxRecaptchaOnLoad = function () {
+        try {
+          if (typeof prev === "function") prev();
+        } catch (_) {
+          /* ignore */
+        }
+        done();
+      };
+
+      if (global.document.querySelector('script[data-nx-recaptcha-api="1"]')) {
+        var tries = 0;
+        var t = global.setInterval(function () {
+          tries += 1;
+          if (global.grecaptcha && typeof global.grecaptcha.render === "function") {
+            global.clearInterval(t);
+            done();
+          } else if (tries > 80) {
+            global.clearInterval(t);
+            fail();
+          }
+        }, 50);
+        return;
+      }
+
+      var s = global.document.createElement("script");
+      s.src = RECAPTCHA_SCRIPT;
+      s.async = true;
+      s.defer = true;
+      s.setAttribute("data-nx-recaptcha-api", "1");
+      s.onerror = fail;
+      global.document.head.appendChild(s);
+    });
+
+    return global.__nxRecaptchaLoading;
+  }
+
+  function ensureMount(form) {
+    var host = form.querySelector("[data-nx-recaptcha]");
+    if (host) return host;
+    host = global.document.createElement("div");
+    host.className = "cef-recaptcha";
+    host.setAttribute("data-nx-recaptcha", "");
+    var errEl = form.querySelector(".course-enquiry-err");
+    var btn = form.querySelector(".cef-submit, button[type='submit']");
+    if (errEl) {
+      form.insertBefore(host, errEl);
+    } else if (btn) {
+      form.insertBefore(host, btn);
+    } else {
+      form.appendChild(host);
+    }
+    return host;
+  }
+
+  function renderWidget(form, siteKey) {
+    if (form.dataset.nxRecaptchaId) return Promise.resolve();
+    return loadRecaptchaApi().then(function () {
+      return new Promise(function (resolve, reject) {
+        function doRender() {
+          try {
+            if (form.dataset.nxRecaptchaId) {
+              resolve();
+              return;
+            }
+            var host = ensureMount(form);
+            host.innerHTML = "";
+            var widgetId = global.grecaptcha.render(host, {
+              sitekey: siteKey,
+              size: "compact",
+              theme: "light",
+            });
+            form.dataset.nxRecaptchaId = String(widgetId);
+            resolve();
+          } catch (err) {
+            reject(err);
+          }
+        }
+        if (global.grecaptcha && typeof global.grecaptcha.render === "function") {
+          if (typeof global.grecaptcha.ready === "function") {
+            global.grecaptcha.ready(doRender);
+          } else {
+            doRender();
+          }
+        } else {
+          reject(new Error("reCAPTCHA API unavailable"));
+        }
+      });
+    });
+  }
+
+  function getToken(form) {
+    var id = form.dataset.nxRecaptchaId;
+    if (id === undefined || id === "") return "";
+    try {
+      return String(global.grecaptcha.getResponse(Number(id)) || "").trim();
+    } catch (_) {
+      return "";
+    }
+  }
+
+  function resetWidget(form) {
+    var id = form.dataset.nxRecaptchaId;
+    if (id === undefined || id === "") return;
+    try {
+      global.grecaptcha.reset(Number(id));
+    } catch (_) {
+      /* ignore */
+    }
+  }
+
   function bindForm(form) {
     if (!form || form.dataset.nxEnquiryBound === "1") return;
     form.dataset.nxEnquiryBound = "1";
@@ -25,6 +168,7 @@
       var wrap = form.closest(".course-sidebar-enquiry");
       var errEl = wrap && wrap.querySelector(".course-enquiry-err");
       var okEl = wrap && wrap.querySelector(".course-enquiry-success");
+      var siteKey = getSiteKey();
 
       if (!global.NexpertsEnquiry || !global.NexpertsEnquiry.submit) {
         if (errEl) {
@@ -39,7 +183,23 @@
         errEl.textContent = "";
       }
 
-      global.NexpertsEnquiry.submit(form, { source: "course_sidebar" })
+      var prep = siteKey
+        ? renderWidget(form, siteKey).then(function () {
+            var token = getToken(form);
+            if (!token) {
+              throw new Error("Please complete the reCAPTCHA before sending.");
+            }
+            return token;
+          })
+        : Promise.resolve("");
+
+      prep
+        .then(function (token) {
+          return global.NexpertsEnquiry.submit(form, {
+            source: "course_sidebar",
+            recaptchaToken: token || undefined,
+          });
+        })
         .then(function () {
           form.hidden = true;
           if (okEl) okEl.hidden = false;
@@ -50,6 +210,7 @@
           }
         })
         .catch(function (x) {
+          if (siteKey) resetWidget(form);
           if (errEl) {
             errEl.textContent = (x && x.message) ? x.message : teamInboxHint();
             errEl.hidden = false;
@@ -59,7 +220,16 @@
   }
 
   function init() {
-    global.document.querySelectorAll(".course-enquiry-form").forEach(bindForm);
+    var siteKey = getSiteKey();
+    var forms = global.document.querySelectorAll(".course-enquiry-form");
+    forms.forEach(function (form) {
+      bindForm(form);
+      if (siteKey) {
+        renderWidget(form, siteKey).catch(function () {
+          /* Widget may still appear on submit retry; avoid blocking page. */
+        });
+      }
+    });
   }
 
   if (global.document) {

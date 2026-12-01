@@ -110,6 +110,29 @@
   margin-bottom: 10px;
 }
 
+/* Google reCAPTCHA v2 (compact) — injected by course-sidebar-enquiry.js */
+.cef-recaptcha {
+  margin: 0 0 12px;
+  min-height: 0;
+  overflow: hidden;
+  max-width: 100%;
+}
+
+.cef-recaptcha:empty {
+  display: none;
+  margin: 0;
+}
+
+.cef-recaptcha .g-recaptcha {
+  transform-origin: 0 0;
+}
+
+@media (max-width: 380px) {
+  .cef-recaptcha .g-recaptcha {
+    transform: scale(0.92);
+  }
+}
+
 .course-enquiry-err {
   font-size: 0.76rem;
   color: #b91c1c;

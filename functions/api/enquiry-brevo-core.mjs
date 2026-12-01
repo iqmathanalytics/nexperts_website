@@ -28,6 +28,48 @@ function corsHeaders() {
   };
 }
 
+function clientIpFromHeaders(headers) {
+  const h = headers || {};
+  const cf = String(h["cf-connecting-ip"] || "").trim();
+  if (cf) return cf;
+  const xff = String(h["x-forwarded-for"] || "")
+    .split(",")[0]
+    .trim();
+  if (xff) return xff;
+  return String(h["x-real-ip"] || "").trim();
+}
+
+/**
+ * Google reCAPTCHA v2 siteverify. When RECAPTCHA_SECRET_KEY is unset, returns skipped.
+ * @returns {Promise<{ ok: boolean, skipped?: boolean, error?: string }>}
+ */
+async function verifyRecaptchaV2(token, remoteip, secret) {
+  const sec = String(secret || "").trim();
+  if (!sec) return { ok: true, skipped: true };
+  const response = String(token || "").trim();
+  if (!response) {
+    return { ok: false, error: "recaptcha_required" };
+  }
+  try {
+    const body = new URLSearchParams();
+    body.set("secret", sec);
+    body.set("response", response);
+    if (remoteip) body.set("remoteip", remoteip);
+    const res = await fetch("https://www.google.com/recaptcha/api/siteverify", {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body,
+    });
+    const json = await res.json().catch(() => null);
+    if (!json || json.success !== true) {
+      return { ok: false, error: "recaptcha_failed" };
+    }
+    return { ok: true };
+  } catch {
+    return { ok: false, error: "recaptcha_unavailable" };
+  }
+}
+
 function escapeHtml(s) {
   return String(s || "")
     .replace(/&/g, "&amp;")
@@ -610,6 +652,38 @@ export async function handler(event) {
       }),
     };
   }
+
+  const source = String(data.source || "").trim();
+  const recaptchaSecret = String(process.env.RECAPTCHA_SECRET_KEY || "").trim();
+  // Course sidebar forms: require Google reCAPTCHA when secret is configured.
+  if (recaptchaSecret && source === "course_sidebar") {
+    const token = String(
+      data.recaptchaToken || data["g-recaptcha-response"] || "",
+    ).trim();
+    const verified = await verifyRecaptchaV2(
+      token,
+      clientIpFromHeaders(event.headers),
+      recaptchaSecret,
+    );
+    if (!verified.ok) {
+      const err = verified.error || "recaptcha_failed";
+      return {
+        statusCode: 400,
+        headers: h,
+        body: JSON.stringify({
+          ok: false,
+          error: err,
+          hint:
+            err === "recaptcha_unavailable"
+              ? "reCAPTCHA verification is temporarily unavailable. Please try again shortly."
+              : "Please complete the reCAPTCHA and try again.",
+        }),
+      };
+    }
+  }
+  // Never forward captcha tokens to email / sheet / Zoho.
+  delete data.recaptchaToken;
+  delete data["g-recaptcha-response"];
 
   const first = String(data.first || "").trim();
   const last = String(data.last || "").trim();
