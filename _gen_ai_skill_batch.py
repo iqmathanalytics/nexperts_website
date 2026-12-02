@@ -20,7 +20,6 @@ META = [
     ("ChatGPT Masterclass", "chatgpt-masterclass", "openai", "OpenAI", "Beginner to Intermediate", True, "01_ChatGPT"),
     ("Claude AI Masterclass", "claude-ai-productivity-90-minutes", "anthropic", "Anthropic", "Beginner to Intermediate", True, "02_Claude"),
     ("AI Workflow Automation (No-Code)", "ai-workflow-automation-no-code", "nonvendor", "Non-Vendor", "Beginner to Intermediate", True, "03_AI_Workflow"),
-    ("AI-Powered Workflow Automation", "ai-powered-workflow-automation", "nonvendor", "Non-Vendor", "Intermediate", True, "04_AI_Powered_Workflow"),
     ("Building AI Chatbots with Python", "building-a-chatbot-using-python", "nonvendor", "Non-Vendor", "Intermediate", True, "12_Building_AI_Chatbots"),
     ("Build Generative AI Applications with LLMs", "generative-ai-applications-python-fundamentals", "nonvendor", "Non-Vendor", "Intermediate", True, "13_Build_Generative"),
     ("Prompt Engineering Masterclass", "prompt-engineering-certification", "nonvendor", "Non-Vendor", "Beginner to Intermediate", True, "14_Prompt_Engineering"),

@@ -362,46 +362,70 @@ BATCH.append(dict(
         "Review your experience with a Nexperts training adviser before enrolling",
     ],
     prereqs_note="Ask enrolment for a free readiness check before class.",
-    curriculum_eyebrow="Curriculum",
-    curriculum_head=("Structured modules.", "Practical checkpoints."),
-    curriculum_intro="Instructor explanation, guided labs and knowledge checks aligned to workplace outcomes.",
+    curriculum_eyebrow="Course Outline",
+    curriculum_head=("2 days. 8 modules.", "Foundations to capstone."),
+    curriculum_intro="Day 1 builds foundations and your first AI automations (8 hours). Day 2 covers advanced n8n workflows, AI agents and a deployable capstone (8 hours). Six guided labs, one department use-case build and one end-to-end capstone.",
     modules=[
-            ('01', 'Understand Automation Opportunities', [
-                'Save time: Reduce repetitive copying, sorting, follow-up and reporting tasks.',
-                'Connect your tools: Move information between everyday business applications.',
-                'Use AI responsibly: Add classification, summarisation and drafting where appropriate.',
-                'Build something useful: Complete a working automation with testing and documentation.'
+            ('01', 'Introduction to AI Workflow Automation (1.5 hrs)', [
+                'What workflow automation is — and how AI changes it',
+                'Rule-based automation vs AI-powered automation vs AI agents',
+                'Real examples from Malaysian SMEs, corporates and government agencies',
+                'Overview of the automation tool landscape: Zapier, Make, n8n, Power Automate',
+                'How AI models (LLMs) work at a practical level: tokens, context, limitations',
+                'Lab: Set up tool accounts and run a ready-made automation',
             ]),
-            ('02', 'Build Your First No-Code Workflow', [
-                'Save time: Reduce repetitive copying, sorting, follow-up and reporting tasks.',
-                'Connect your tools: Move information between everyday business applications.',
-                'Use AI responsibly: Add classification, summarisation and drafting where appropriate.',
-                'Build something useful: Complete a working automation with testing and documentation.'
+            ('02', 'Process Mapping & Finding Automation Opportunities (1 hr)', [
+                'Breaking a job into tasks, steps, inputs and outputs',
+                'Spotting high-value tasks: repetitive, rule-based, high-volume, time-consuming',
+                'Simple ROI estimate: hours saved vs effort to build',
+                'Lab: Map one of your own work processes and pick an automation candidate',
             ]),
-            ('03', 'Logic, Data and Reliable Execution', [
-                'Save time: Reduce repetitive copying, sorting, follow-up and reporting tasks.',
-                'Connect your tools: Move information between everyday business applications.',
-                'Use AI responsibly: Add classification, summarisation and drafting where appropriate.',
-                'Build something useful: Complete a working automation with testing and documentation.'
+            ('03', 'Building Your First Automations (2.5 hrs)', [
+                'Core building blocks: triggers, actions, filters, routers and schedules',
+                'Connecting apps: Gmail/Outlook, Google Sheets/Excel, Google Forms, Slack, Telegram',
+                'Data mapping, formatting dates/text and handling multiple records',
+                'Testing, running history and fixing common errors',
+                'Lab 1: Web form → Google Sheets → automatic email confirmation (Zapier)',
+                'Lab 2: Daily scheduled report sent to email/Slack (Make)',
             ]),
-            ('04', 'Add Practical AI Capabilities', [
-                'Save time: Reduce repetitive copying, sorting, follow-up and reporting tasks.',
-                'Connect your tools: Move information between everyday business applications.',
-                'Use AI responsibly: Add classification, summarisation and drafting where appropriate.',
-                'Build something useful: Complete a working automation with testing and documentation.'
+            ('04', 'Adding AI to Your Workflows (3 hrs)', [
+                'Connecting ChatGPT, Claude and Gemini to automation tools',
+                'Prompt engineering for automation: role, context, rules, examples',
+                'Getting structured outputs (JSON) so AI results feed the next step reliably',
+                'Common AI tasks: summarise, classify, extract, translate, draft and score',
+                'Reading documents and attachments: PDFs, invoices, CVs, emails',
+                'Lab 3: AI email triage · Lab 4: AI document extraction into a spreadsheet',
             ]),
-            ('05', 'Business Workflow Scenarios', [
-                'Save time: Reduce repetitive copying, sorting, follow-up and reporting tasks.',
-                'Connect your tools: Move information between everyday business applications.',
-                'Use AI responsibly: Add classification, summarisation and drafting where appropriate.',
-                'Build something useful: Complete a working automation with testing and documentation.'
+            ('05', 'Advanced Workflows with n8n (2.5 hrs)', [
+                'Why n8n: flexibility, self-hosting and cost control',
+                'Branching (IF/Switch), loops and merging data',
+                'Webhooks: triggering workflows from websites, forms and other apps',
+                'Calling APIs with the HTTP Request node (no coding needed)',
+                'Error handling, retries and failure alerts',
+                'Lab 5: Lead capture — website form → AI lead scoring → CRM → WhatsApp/email follow-up',
             ]),
-            ('06', 'Deploy, Document and Improve', [
-                'Save time: Reduce repetitive copying, sorting, follow-up and reporting tasks.',
-                'Connect your tools: Move information between everyday business applications.',
-                'Use AI responsibly: Add classification, summarisation and drafting where appropriate.',
-                'Build something useful: Complete a working automation with testing and documentation.'
-            ])
+            ('06', 'AI Agents Inside Workflows (2 hrs)', [
+                'From automation to agents: tools, memory and decision-making',
+                'Building an AI agent in n8n with tools (search, spreadsheet, email, calendar)',
+                'Giving AI access to company knowledge: documents, FAQs, SOPs (RAG basics)',
+                'Keeping humans in the loop: approval steps before sending or updating',
+                'Lab 6: Customer support assistant that answers from company documents via Telegram/web chat',
+            ]),
+            ('07', 'Business Use-Case Workshop (1.5 hrs)', [
+                'Participants choose and build from department-based templates',
+                'Sales & Marketing: social media content generator, lead enrichment, follow-up sequences',
+                'HR: CV screening and shortlisting, onboarding checklist automation',
+                'Finance & Admin: invoice and receipt processing, payment reminders',
+                'Operations & Customer Service: ticket routing, meeting notes and action-item tracking',
+            ]),
+            ('08', 'Governance, Deployment & Capstone Project (2 hrs)', [
+                'Data privacy and PDPA considerations when sending data to AI',
+                'Security basics: API keys, access control, what never to automate',
+                'Monitoring, logging and controlling AI usage costs',
+                'Rolling out automations in your team: documentation and handover',
+                'Capstone: design, build and present one end-to-end AI workflow for your organisation',
+                'Course wrap-up, certificate presentation and next steps',
+            ]),
     ],
     labs_eyebrow="Hands-on Practice",
     labs_head=("Apply.", "Review."),
@@ -489,164 +513,6 @@ BATCH.append(dict(
 ))
 
 
-BATCH.append(dict(
-    slug='ai-powered-workflow-automation',
-    seo_title='AI-Powered Workflow Automation Training Malaysia | Nexperts Academy',
-    seo_description='AI-Powered Workflow Automation training in Malaysia at Nexperts Academy — instructor-led practical skills with workplace scenarios and mentor support.',
-    seo_keywords='AI-Powered Workflow Automation, Non-Vendor training Malaysia, Nexperts Academy, practical skills',
-    canonical_path='/courses/ai-powered-workflow-automation',
-    schema_markup=schema_markup_for_slug('ai-powered-workflow-automation'),
-    title='AI-Powered Workflow Automation',
-    title_html='AI-Powered Workflow Automation<br><em>Training in Malaysia</em>',
-    vendor_short='Nexperts Skill',
-    watermark='AI-Powered',
-    crumb_vendor='AI & Automation',
-    subtitle='Practical instructor-led AI-Powered Workflow Automation for professionals in Malaysia — workplace scenarios, guided labs and reusable workflows.',
-    badges=[("cb-vendor", 'Nexperts Skill'), ("cb-level", 'Intermediate'), ("cb-new", "2026"), ("cb-hot", 'AI 2026')],
-    hero_meta=common_meta("Enquire for schedule", "Instructor-Led + Labs", "On-site · Virtual · Hybrid", 94, "Enquire"),
-    hero_img=HERO_IMG,
-    quick_wins=[
-        ("\U0001F9E0", "Practical skills", "Hands-on techniques you can use at work"),
-        ("\U0001F4BB", "Guided labs", "Instructor-led practice with realistic scenarios"),
-        ("\U0001F6E1\uFE0F", "Responsible use", "Accuracy, privacy and human oversight habits"),
-        ("\U0001F3AF", "Portfolio output", "Finish with a demonstrable work product"),
-    ],
-    overview_eyebrow='AI & Automation',
-    overview_head=("Practical training", "for Malaysia."),
-    overview_p1='This practical course develops the skills to design and implement AI-assisted automations using visual workflow platforms such as Make, n8n or Microsoft Power Automate, together with an approved language-model service. Participants learn when AI adds value, how to structure model inputs and outputs, and how to connect AI steps to operational workflows safely. Tool availability and subscription or API costs depend on the selected training environment. Suggested duration: 2 days (adaptable for corporate delivery)',
-    overview_p2="Delivered by Nexperts Academy with Malaysian workplace examples. Exact duration, delivery dates and fees are confirmed at enrolment. HRD Corp claim support is available for eligible employers.",
-    overview_quote='Practical skills course — AI-Powered Workflow Automation.',
-    overview_p3="This programme focuses on applied capability rather than an external vendor examination voucher unless separately arranged.",
-    who_for=[
-        ("\U0001F4BC", 'Operations and administrative professionals who ', 'Operations and administrative professionals who already use simple automations'),
-        ("\U0001F4BC", 'Sales, marketing and customer service teams mana', 'Sales, marketing and customer service teams managing high-volume requests'),
-        ("\U0001F4BC", 'HR and recruitment teams processing messages, do', 'HR and recruitment teams processing messages, documents and applications'),
-        ("\U0001F4BC", 'Business analysts and process-improvement profes', 'Business analysts and process-improvement professionals'),
-        ("\U0001F4BC", 'Team leads and AI champions responsible for prac', 'Team leads and AI champions responsible for practical AI adoption')
-    ],
-    prereqs=[
-        "Working understanding of computers and common business applications",
-        "Role-specific courses may require Python, spreadsheets or prior tool exposure",
-        "Review your experience with a Nexperts training adviser before enrolling",
-    ],
-    prereqs_note="Ask enrolment for a free readiness check before class.",
-    curriculum_eyebrow="Curriculum",
-    curriculum_head=("Structured modules.", "Practical checkpoints."),
-    curriculum_intro="Instructor explanation, guided labs and knowledge checks aligned to workplace outcomes.",
-    modules=[
-            ('01', 'Automate more complex work: Handle unstructured emails, documents and ', [
-                'Automate more complex work: Handle unstructured emails, documents and requests, not just fixed-form data.',
-                'Connect AI to everyday systems: Combine language models with CRM, spreadsheets, collaboration and service',
-                'Build reliable workflows: Validate model responses, route exceptions and require approval before consequential',
-                'actions.',
-                'Prove your skills: Finish with a tested, documented AI-assisted workflow you can demonstrate.'
-            ]),
-            ('02', 'Connect AI to everyday systems: Combine language models with CRM, spre', [
-                'Automate more complex work: Handle unstructured emails, documents and requests, not just fixed-form data.',
-                'Connect AI to everyday systems: Combine language models with CRM, spreadsheets, collaboration and service',
-                'Build reliable workflows: Validate model responses, route exceptions and require approval before consequential',
-                'actions.',
-                'Prove your skills: Finish with a tested, documented AI-assisted workflow you can demonstrate.'
-            ]),
-            ('03', 'Build reliable workflows: Validate model responses, route exceptions a', [
-                'Automate more complex work: Handle unstructured emails, documents and requests, not just fixed-form data.',
-                'Connect AI to everyday systems: Combine language models with CRM, spreadsheets, collaboration and service',
-                'Build reliable workflows: Validate model responses, route exceptions and require approval before consequential',
-                'actions.',
-                'Prove your skills: Finish with a tested, documented AI-assisted workflow you can demonstrate.'
-            ]),
-            ('04', 'actions.', [
-                'Automate more complex work: Handle unstructured emails, documents and requests, not just fixed-form data.',
-                'Connect AI to everyday systems: Combine language models with CRM, spreadsheets, collaboration and service',
-                'Build reliable workflows: Validate model responses, route exceptions and require approval before consequential',
-                'actions.',
-                'Prove your skills: Finish with a tested, documented AI-assisted workflow you can demonstrate.'
-            ])
-    ],
-    labs_eyebrow="Hands-on Practice",
-    labs_head=("Apply.", "Review."),
-    labs_intro="Guided scenarios reinforce concepts with realistic workplace examples.",
-    labs=[
-        ("01", "Scenario labs", "Apply concepts to practical workplace situations.", "lt-recon", "Labs"),
-        ("02", "Knowledge checks", "Confirm understanding before the next module.", "lt-defend", "Check"),
-        ("03", "Project checkpoint", "Build a demonstrable work product.", "lt-attack", "Project"),
-    ],
-    labs_footer="+ Enrolment confirms lab environment details for your cohort.",
-    exam_eyebrow="Assessment",
-    exam_head=("Practical checkpoint.", "Certificate."),
-    exam_intro="Complete guided labs and the mini-project to earn your Nexperts Academy certificate of completion.",
-    exam_main=dict(
-        name="Completion rubric",
-        rows=[
-            ("Labs", "Core labs completed with tutor sign-off"),
-            ("Project", "Mini-project meets the published checklist"),
-            ("Attendance", "Minimum attendance threshold met"),
-            ("Passing", '<span class="pass-highlight">Certificate issued</span>'),
-            ("Resit", "One remediation session included"),
-        ],
-    ),
-    exam_optional=None,
-    mock_programme=[
-        ("01", "Concept checks", "Short knowledge checks after key modules."),
-        ("02", "Lab review", "Tutor feedback on practical work."),
-        ("03", "Project dry-run", "Present before final submit."),
-    ],
-    pass_rate=94,
-    pass_head_html="94% cohort completion<br><em>with mentor support.</em>",
-    pass_intro="We keep cohorts practical — applied scenarios, not slide-only delivery.",
-    pass_pills=["Mentor-led", "Lab-driven", "Malaysia cohorts", 'AI 2026'],
-    pass_compare=[
-        ("Self-paced video only", "Limited feedback and weak workplace transfer."),
-        ("Nexperts", "Instructor-led pathway with guided scenarios."),
-    ],
-    next_eyebrow="Your next step",
-    next_head=("Continue", "the pathway."),
-    next_steps_intro="Stack related AI, automation or analytics programmes once foundations are solid.",
-    next_steps=[
-        ("Before this", "Foundations ready", "Meet the published prerequisites.", "Prep →"),
-        ("You are here", 'AI-Powered Workflow Automation', "Current programme.", "Currently viewing →"),
-        ("Recommended next", "Related track", "Ask us for a learning path.", "Talk to us →"),
-    ],
-    path_name='AI & Automation',
-    path_chips=[('Non-Vendor', "now"), ('AI & Automation', ""), ('Intermediate', ""), ("Malaysia", "")],
-    salary_html="<strong>Enquire</strong> for role-aligned salary guidance in Malaysia.",
-    reviews_eyebrow="Learner feedback",
-    reviews_head=("What participants", "say."),
-    reviews_summary=("4.8", 40, 10, 5, 48),
-    reviews=[
-        ("★★★★★", "Clear practical pathway with workplace examples.", "rav-b", "AS", "Aina S.", "Analyst", "✓ Completed"),
-        ("★★★★★", "Instructors connected concepts to real project decisions.", "rav-m", "KT", "Kevin T.", "Engineer", "✓ Completed"),
-        ("★★★★", "Well structured and immediately usable.", "rav-g", "LM", "Li Mei", "Consultant", "✓ Completed"),
-        ("★★★★★", "Helpful for our team skills programme.", "rav-a", "NR", "Nabil R.", "L&D lead", "✓ Completed"),
-    ],
-    price="Enquire",
-    price_orig="",
-    price_save="",
-    price_note="Fees confirmed at enrolment · HRD Corp claim support available",
-    sidebar_meta=[
-        ("Duration", "Enquire for schedule"),
-        ("Next intake", "Enquire"),
-        ("Format", "Hybrid"),
-        ("Level", 'Intermediate'),
-        ("Language", "English"),
-        ("Cert body", 'Nexperts Academy'),
-        ("Exam", f'<span class="smeta-badge">Labs + Project</span>'),
-    ],
-    whats_included=[
-        "Official courseware",
-        "Class and Study Materials",
-        "Full class recording downloadable",
-        "Software access if applicable",
-    ],
-    verify_items=["Nexperts Academy verification ID"],
-    guarantee_text="Attend sessions and complete guided activities — we support your project completion plan.",
-    faqs=[
-        (f"Who is AI-Powered Workflow Automation for?", "Professionals and teams who want practical, instructor-led skills with Malaysian workplace examples."),
-        ("Is this online or classroom?", "On-site, virtual and hybrid cohorts are available. Ask enrolment for the next intake format."),
-        ("Do I get a certificate?", "Yes. Complete labs and the mini-project to receive a Nexperts Academy certificate of completion."),
-        ("Is HRD Corp claimable?", "Selected programmes support HRD Corp claims for eligible Malaysian employers — ask enrolment."),
-    ],
-))
 
 
 BATCH.append(dict(

@@ -105,6 +105,10 @@
 /ecih /courses/ecih 301
 /sql /courses/sql-for-data-professionals 301
 
+
+# Consolidated: AI-Powered Workflow Automation → No-Code page
+/courses/ai-powered-workflow-automation /courses/ai-workflow-automation-no-code 301
+/ai-powered-workflow-automation /courses/ai-workflow-automation-no-code 301
 # Legacy Wix URLs → canonical courses (301)
 /post/unlocking-the-power-of-data-science-applications-and-challenges /blog/unlocking-the-power-of-data-science-applications-and-challenges 301
 /post/unlocking-the-power-of-data-science-applications-and-challenges.html /blog/unlocking-the-power-of-data-science-applications-and-challenges 301

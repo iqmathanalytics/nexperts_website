@@ -1,7 +1,104 @@
 /**
  * Course catalog: nav mega-menu deep links + homepage search.
+ *
+ * Search matches keywords (not only exact course titles). Multi-word queries
+ * use AND token matching, so "ai automation" finds "AI-Powered Workflow
+ * Automation" and similar courses even when words are not adjacent.
  */
 (function () {
+  var STOPWORDS = {
+    a: 1,
+    an: 1,
+    and: 1,
+    for: 1,
+    in: 1,
+    of: 1,
+    on: 1,
+    or: 1,
+    the: 1,
+    to: 1,
+    with: 1,
+    course: 1,
+    courses: 1,
+    class: 1,
+    classes: 1,
+    training: 1,
+    program: 1,
+    programs: 1,
+    programme: 1,
+    programmes: 1,
+    certification: 1,
+    certifications: 1,
+    cert: 1,
+    certs: 1,
+    malaysia: 1,
+    nexperts: 1,
+    academy: 1,
+  };
+
+  // Student language → related terms found in titles/slugs/descriptions.
+  var ALIAS_GROUPS = [
+    [
+      "ai",
+      "artificial",
+      "intelligence",
+      "genai",
+      "generative",
+      "llm",
+      "llms",
+      "copilot",
+      "chatgpt",
+      "claude",
+    ],
+    [
+      "automation",
+      "automate",
+      "automated",
+      "automations",
+      "workflow",
+      "workflows",
+      "rpa",
+      "nocode",
+      "zapier",
+      "n8n",
+    ],
+    ["ethical", "hacking", "hacker", "ceh", "pentest", "penetration"],
+    ["cyber", "cybersecurity", "security", "infosec"],
+    ["cloud", "aws", "azure", "gcp", "google"],
+    ["data", "analytics", "analyst", "science", "sql", "bi", "powerbi"],
+    ["network", "networking", "ccna", "ccnp", "routing", "switching"],
+    ["devops", "docker", "kubernetes", "cka", "cicd", "terraform"],
+    ["project", "pmp", "capm", "agile", "scrum", "prince2", "itil"],
+    ["python", "django", "pandas", "coding", "programming", "scripting"],
+    ["agentic", "agents", "multiagent", "langgraph", "langchain", "rag"],
+  ];
+
+  // Curated extras for courses students ask for by topic, not formal title.
+  var EXTRA_BY_SLUG = {
+    "ai-workflow-automation-no-code":
+      "ai automation no code nocode zapier make n8n power automate workflow ai-powered workflow automation intelligent workflows rpa",
+    "generative-ai-workplace-productivity":
+      "ai automation business automation workplace productivity gen ai chatgpt",
+    "ai-powered-data-analytics": "ai analytics data analysis automation",
+    "python-for-it-automation": "python automation scripting devops it automation",
+    "salesforce-admin": "salesforce automation flow admin crm",
+    "microsoft-copilot": "ai copilot microsoft 365 automation productivity",
+    "prompt-engineering-certification": "ai prompt engineering chatgpt prompts",
+    "agentic-ai": "ai agents agentic automation multi agent langgraph",
+    "chatgpt-masterclass": "ai chatgpt automation workplace",
+    "claude-ai-productivity-90-minutes": "ai claude automation workplace",
+    "comptia-ai-for-marketing-essentials":
+      "ai marketing generative ai content campaigns audience research brand marketing essentials",
+    coasp:
+      "offensive ai security coasp prompt injection llm agentic adversarial ec-council 312-52",
+    "cc-certified-in-cybersecurity":
+      "isc2 cc certified in cybersecurity entry level beginner foundation pearson hrd corp",
+    ctia:
+      "threat intelligence ctia osint threat hunting mitre att&ck diamond model soc intel analyst",
+    ceh: "ethical hacking ceh cybersecurity penetration",
+    "ceh-v13-ai": "ethical hacking ceh cybersecurity penetration",
+  };
+
   function cardCats(card) {
     var raw = card.getAttribute("data-cats");
     if (raw && raw.trim()) {
@@ -71,9 +168,58 @@
     }
   }
 
-  function cardText(card) {
+  function normalizeText(s) {
+    return String(s || "")
+      .toLowerCase()
+      .replace(/&amp;/g, " and ")
+      .replace(/[^a-z0-9+]+/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function tokenize(s) {
+    return normalizeText(s)
+      .split(" ")
+      .filter(function (tok) {
+        return tok && !STOPWORDS[tok];
+      });
+  }
+
+  function variantsFor(tok) {
+    for (var i = 0; i < ALIAS_GROUPS.length; i++) {
+      if (ALIAS_GROUPS[i].indexOf(tok) !== -1) return ALIAS_GROUPS[i];
+    }
+    return [tok];
+  }
+
+  function wordMatchesVariant(word, variant) {
+    if (!word || !variant) return false;
+    if (word === variant) return true;
+    // Prefix: "auto" → "automation"
+    if (word.indexOf(variant) === 0) return true;
+    // Longer keywords may match inside compound tokens ("workflow" in "workflows")
+    if (variant.length >= 3 && word.indexOf(variant) !== -1) return true;
+    if (word.length >= 3 && variant.indexOf(word) === 0) return true;
+    return false;
+  }
+
+  function tokenInWords(tok, words) {
+    var variants = variantsFor(tok);
+    for (var i = 0; i < variants.length; i++) {
+      for (var j = 0; j < words.length; j++) {
+        if (wordMatchesVariant(words[j], variants[i])) return true;
+      }
+    }
+    return false;
+  }
+
+  function cardSearchBlob(card) {
     var name = card.querySelector(".cname2");
     var desc = card.querySelector(".cdesc2");
+    var slug = card.dataset.slug || "";
+    var extras = EXTRA_BY_SLUG[slug] || "";
+    var cats = cardCats(card).join(" ");
+    var aiTag = card.getAttribute("data-ai") === "1" ? " ai artificial intelligence" : "";
     return (
       (name ? name.textContent : "") +
       " " +
@@ -83,8 +229,33 @@
       " " +
       (card.dataset.brand || "") +
       " " +
-      (card.dataset.level || "")
-    ).toLowerCase();
+      (card.dataset.level || "") +
+      " " +
+      slug.replace(/-/g, " ") +
+      " " +
+      cats +
+      aiTag +
+      " " +
+      extras
+    );
+  }
+
+  function cardMatchesQuery(card, q) {
+    q = (q || "").trim();
+    if (!q) return true;
+
+    var blob = normalizeText(cardSearchBlob(card));
+    var phrase = normalizeText(q);
+    if (phrase && blob.indexOf(phrase) !== -1) return true;
+
+    var tokens = tokenize(q);
+    if (!tokens.length) return blob.indexOf(phrase) !== -1;
+
+    var words = blob.split(" ").filter(Boolean);
+    for (var i = 0; i < tokens.length; i++) {
+      if (!tokenInWords(tokens[i], words)) return false;
+    }
+    return true;
   }
 
   function syncSearchInputs(q) {
@@ -104,7 +275,7 @@
     var clearBtn = document.querySelector(".catalog-search-clear");
     if (!document.getElementById("courses")) return;
 
-    q = (q || "").trim().toLowerCase();
+    q = (q || "").trim();
     if (clearBtn) clearBtn.hidden = !q;
 
     var visibleCards = 0;
@@ -113,7 +284,7 @@
     document.querySelectorAll(".brand-block").forEach(function (block) {
       var blockVisible = 0;
       block.querySelectorAll(".cc").forEach(function (card) {
-        var match = !q || cardText(card).indexOf(q) !== -1;
+        var match = cardMatchesQuery(card, q);
         if (match) {
           card.classList.add("show");
           blockVisible++;
@@ -147,7 +318,7 @@
       }
     }
 
-    if (input && input.value.trim().toLowerCase() !== q) {
+    if (input && input.value.trim() !== q) {
       input.value = q;
     }
   }

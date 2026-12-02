@@ -106,6 +106,9 @@ COURSES.extend(_B_AI_VENDOR_PDFS)
 from _course_batch_ai_skill_pdfs import BATCH as _B_AI_SKILL_PDFS
 COURSES.extend(_B_AI_SKILL_PDFS)
 
+from _course_batch_new_pdfs_dec2026 import BATCH as _B_NEW_PDFS_DEC2026
+COURSES.extend(_B_NEW_PDFS_DEC2026)
+
 _RETIRED = {
     "introduction-to-machine-learning",
     "ai-fundamentals-for-beginners",

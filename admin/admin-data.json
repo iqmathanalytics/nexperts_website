@@ -192,10 +192,12 @@
       "comptia-linux-plus",
       "comptia-cloud-plus",
       "comptia-tech-plus",
-      "comptia-secai-plus"
+      "comptia-secai-plus",
+      "comptia-ai-for-marketing-essentials"
     ],
     "eccouncil": [
       "ceh",
+      "coasp",
       "cpent-ai",
       "chfi-v11",
       "certified-soc-analyst-csa",
@@ -351,7 +353,6 @@
       "artificial-intelligence-ai-course-malaysia",
       "ai-machine-learning-course-malaysia",
       "ai-workflow-automation-no-code",
-      "ai-powered-workflow-automation",
       "ai-fundamentals",
       "python-for-data-analytics",
       "ai-powered-data-analytics"
@@ -610,6 +611,30 @@
       "price_save": "Save 10%"
     },
     {
+      "slug": "comptia-ai-for-marketing-essentials",
+      "brand": "comptia",
+      "category": "skill",
+      "categories": [
+        "skill",
+        "ai"
+      ],
+      "is_ai": true,
+      "vendor": "CompTIA",
+      "badge": "AI 2026",
+      "name": "CompTIA AI for Marketing Essentials",
+      "description": "Apply generative AI to campaign planning, audience research, content and marketing analysis.",
+      "level": "Beginner",
+      "rating": 4.8,
+      "reviews": 12,
+      "enrolled": 420,
+      "has_detail_page": true,
+      "duration": "1 day / 8 hrs",
+      "next_intake": "Contact us",
+      "price": "Enquire",
+      "price_original": "",
+      "price_save": ""
+    },
+    {
       "slug": "ceh",
       "brand": "eccouncil",
       "category": "cert",
@@ -627,8 +652,32 @@
       "enrolled": 24180,
       "has_detail_page": true,
       "duration": "5 days / 40 hrs",
-      "next_intake": "12 May 2026",
-      "price": "RM 8,000",
+      "next_intake": "25 Jan 2027 – 29 Jan 2027",
+      "price": "RM 6,650",
+      "price_original": "",
+      "price_save": ""
+    },
+    {
+      "slug": "coasp",
+      "brand": "eccouncil",
+      "category": "cert",
+      "categories": [
+        "cert",
+        "ai"
+      ],
+      "is_ai": true,
+      "vendor": "EC-Council",
+      "badge": "AI 2027",
+      "name": "Certified Offensive AI Security Professional",
+      "description": "Authorized AI security assessment and defensive hardening (COASP / 312-52).",
+      "level": "Advanced",
+      "rating": 4.8,
+      "reviews": 18,
+      "enrolled": 640,
+      "has_detail_page": true,
+      "duration": "5 days / 40 hrs",
+      "next_intake": "18–22 Jan 2027",
+      "price": "RM 9,240",
       "price_original": "",
       "price_save": ""
     },
@@ -783,14 +832,14 @@
       "vendor": "EC-Council",
       "badge": "Cert",
       "name": "CTIA",
-      "description": "Certified Threat Intelligence Analyst — dark web intel, threat hunting.",
+      "description": "3-day EC-Council CTIA training — threat intelligence lifecycle, analysis and hunting.",
       "level": "Advanced",
       "rating": 4.8,
       "reviews": 86,
       "enrolled": 2940,
       "has_detail_page": true,
       "duration": "3 days / 24 hrs",
-      "next_intake": "26 May 2026",
+      "next_intake": "1 Feb 2027 (tentative)",
       "price": "RM 5,600",
       "price_original": "RM 6,200",
       "price_save": "Save 10%"
@@ -1322,11 +1371,11 @@
       "reviews": 94,
       "enrolled": 3460,
       "has_detail_page": true,
-      "duration": "4 days / 32 hrs",
-      "next_intake": "26 May 2026",
-      "price": "RM 4,350",
-      "price_original": "RM 4,800",
-      "price_save": "Save 9%"
+      "duration": "",
+      "next_intake": "",
+      "price": "",
+      "price_original": "",
+      "price_save": ""
     },
     {
       "slug": "ms-102",
@@ -2380,7 +2429,7 @@
       "vendor": "ISC2",
       "badge": "Cert",
       "name": "CC — Certified in Cybersecurity",
-      "description": "Free ISC2 entry-level cert — the ideal first step into the profession.",
+      "description": "3-day ISC2 CC exam preparation covering five official cybersecurity domains.",
       "level": "Entry",
       "rating": 4.9,
       "reviews": 212,
@@ -2871,11 +2920,11 @@
       "reviews": 78,
       "enrolled": 4620,
       "has_detail_page": true,
-      "duration": "20 sessions / 80 hrs",
-      "next_intake": "16 Nov 2026",
-      "price": "RM 799",
-      "price_original": "RM 12,000",
-      "price_save": "Save 93%"
+      "duration": "24 sessions / 96 hrs / 8 weeks",
+      "next_intake": "",
+      "price": "RM 8,000",
+      "price_original": "",
+      "price_save": ""
     },
     {
       "slug": "cyber-security-bootcamp",
@@ -3346,30 +3395,6 @@
       "price": "RM 399",
       "price_original": "RM 1,200",
       "price_save": "Save 67%"
-    },
-    {
-      "slug": "ai-powered-workflow-automation",
-      "brand": "nonvendor",
-      "category": "skill",
-      "categories": [
-        "skill",
-        "ai"
-      ],
-      "is_ai": true,
-      "vendor": "Non-Vendor",
-      "badge": "AI 2026",
-      "name": "AI-Powered Workflow Automation",
-      "description": "Build intelligent workflows that interpret information with reliable human oversight.",
-      "level": "Intermediate",
-      "rating": 4.8,
-      "reviews": 24,
-      "enrolled": 1180,
-      "has_detail_page": true,
-      "duration": "Enquire for schedule",
-      "next_intake": "Enquire",
-      "price": "Enquire",
-      "price_original": "",
-      "price_save": ""
     },
     {
       "slug": "ai-fundamentals",

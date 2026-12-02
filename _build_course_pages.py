@@ -386,10 +386,18 @@ SECTION_IDS = (
 )
 
 
+def _find_sec_div(html: str, section_id: str, from_pos: int = 0) -> int:
+    """Locate `<div id="sec-{id}"` allowing 0–2 leading spaces (ceh.html indent drift)."""
+    for prefix in ("  <div id=", " <div id=", "<div id="):
+        pos = html.find(f'{prefix}"sec-{section_id}"', from_pos)
+        if pos >= 0:
+            return pos
+    return -1
+
+
 def replace_section_by_id(html: str, section_id: str, inner_html: str) -> str:
     """Replace inner content of sec-{id} through the next sec-* block (CEH-style template)."""
-    needle = f'  <div id="sec-{section_id}"'
-    start = html.find(needle)
+    start = _find_sec_div(html, section_id)
     if start < 0:
         return html
     tag_end = html.find(">", start) + 1
@@ -401,12 +409,17 @@ def replace_section_by_id(html: str, section_id: str, inner_html: str) -> str:
     next_start = -1
     if idx >= 0 and idx + 1 < len(SECTION_IDS):
         for next_id in SECTION_IDS[idx + 1 :]:
-            pos = html.find(f'  <div id="sec-{next_id}"', tag_end)
+            pos = _find_sec_div(html, next_id, tag_end)
             if pos >= 0:
                 next_start = pos
                 break
     if next_start < 0:
         next_start = html.find("</div><!-- /main -->", tag_end)
+        if next_start < 0:
+            # Fallback when template omits the /main marker
+            next_start = html.find('<aside class="sidebar">', tag_end)
+    if next_start < 0:
+        return html
     return html[:start] + open_tag + "\n" + inner_html + "\n  </div>\n\n" + html[next_start:]
 
 
@@ -614,11 +627,11 @@ def build_page(c):
     if c.get("faqs"):
         html = replace_section_by_id(html, "faq", build_faq(c))
 
-    # ── Sidebar
+    # ── Sidebar (template indent may be 1 or 2 spaces)
     sidebar_html = build_sidebar(c)
     html = re.sub(
-        r'<aside class="sidebar">\n  <div class="sidebar-inner">\n\n.*?  </div>\n</aside>',
-        f'<aside class="sidebar">\n  <div class="sidebar-inner">\n\n{sidebar_html}\n  </div>\n</aside>',
+        r'<aside class="sidebar">\s*<div class="sidebar-inner">\s*.*?</aside>',
+        f'<aside class="sidebar">\n <div class="sidebar-inner">\n\n{sidebar_html}\n </div>\n</aside>',
         html, count=1, flags=re.DOTALL,
     )
 
@@ -729,17 +742,24 @@ def build_exam(c):
 def build_pass(c):
     pills = render_pass_pills(c["pass_pills"])
     cmp_html = render_pass_compare(c["pass_compare"])
+    rate = int(c.get("pass_rate") or 0)
+    ring_label = "Pass Rate" if rate > 0 else "Prep Focus"
+    compare_eyebrow = (
+        f"Why our pass rate is {rate}%"
+        if rate > 0
+        else "How we prepare learners"
+    )
     return (
         f'    <div class="pass-band" id="passRingEl">\n'
         f'      <div class="pass-ring-wrap">\n'
-        f'        <div class="pring" id="pring" data-target="{c["pass_rate"]}">\n'
+        f'        <div class="pring" id="pring" data-target="{rate}">\n'
         f'          <svg viewBox="0 0 120 120">\n'
         f'            <circle class="ring-bg" cx="60" cy="60" r="52"/>\n'
         f'            <circle class="ring-fill" cx="60" cy="60" r="52"/>\n'
         f'          </svg>\n'
         f'          <div class="pct-center">\n'
         f'            <div class="pct-n" id="pctNum">0<em>%</em></div>\n'
-        f'            <div class="pct-l">Pass Rate</div>\n'
+        f'            <div class="pct-l">{ring_label}</div>\n'
         f'          </div>\n'
         f'        </div>\n'
         f'      </div>\n'
@@ -750,7 +770,7 @@ def build_pass(c):
         f'      </div>\n'
         f'    </div>\n'
         f'    <div class="content-sec" style="border-top:1px solid var(--line)">\n'
-        f'      <div class="eyebrow m">Why our pass rate is {c["pass_rate"]}%</div>\n'
+        f'      <div class="eyebrow m">{compare_eyebrow}</div>\n'
         f'      <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px">\n'
         f'{cmp_html}\n'
         f'      </div>\n'
@@ -825,6 +845,8 @@ def build_sidebar(c):
     enquiry_title = c.get("hidden_course_title") or c["title"]
     enquiry_form = render_sidebar_enquiry_form(course_title=enquiry_title, course_slug=c["slug"])
     stripe_form = render_stripe_enroll(course_slug=c["slug"]) if is_stripe_course(c["slug"]) else ""
+    rate = int(c.get("pass_rate") or 0)
+    guarantee_title = f"{rate}% Pass Guarantee" if rate > 0 else "Instructor Support"
     return (
         f'<div class="enroll-card" id="enroll">\n'
         f'  <div class="price-row">\n'
@@ -838,7 +860,7 @@ def build_sidebar(c):
         f'  <div class="guarantee">\n'
         f'    <span class="guarantee-icon">🛡️</span>\n'
         f'    <div>\n'
-        f'      <h5>{c["pass_rate"]}% Pass Guarantee</h5>\n'
+        f'      <h5>{guarantee_title}</h5>\n'
         f'      <p>{c["guarantee_text"]}</p>\n'
         f'    </div>\n'
         f'  </div>\n'

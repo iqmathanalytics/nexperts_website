@@ -66,9 +66,12 @@ P1 = {
     "CompTIA SecAI+": "comptia-secai-plus",
     "CompTIA SecurityX": "comptia-securityx",
     "CompTIA Linux+": "comptia-linux-plus",
+    "CompTIA AI for Marketing Essentials": "comptia-ai-for-marketing-essentials",
     "Certified SOC Analyst (CSA)": "certified-soc-analyst-csa",
     "CCISO": "cciso",
     "CTIA": "ctia",
+    "Certified Offensive AI Security Professional": "coasp",
+    "COASP": "coasp",
     "CC \u2014 Certified in Cybersecurity": "cc-certified-in-cybersecurity",
     "SSCP": "sscp",
     # Phase 2C
@@ -171,7 +174,6 @@ P1 = {
     "Data Analytics & Visualisation with Tableau": "tableau-for-beginners",
     "ChatGPT Masterclass": "chatgpt-masterclass",
     "AI Workflow Automation (No-Code)": "ai-workflow-automation-no-code",
-    "AI-Powered Workflow Automation": "ai-powered-workflow-automation",
     "AI Fundamentals": "ai-fundamentals",
     "Python for Data Analytics": "python-for-data-analytics",
     "AI-Powered Data Analytics": "ai-powered-data-analytics",
@@ -248,16 +250,18 @@ CARDS = [
     ("comptia","cert","CompTIA","Cert","CompTIA Cloud+",             "Vendor-neutral cloud infrastructure, security and automation cert.","Intermediate",        4.7,112,4960),
     ("comptia","cert","CompTIA","Cert","CompTIA Tech+",              "Digital literacy and tech fundamentals for any business professional.","Entry",            4.8,156,8240),
     ("comptia","spec","CompTIA","New 2026","CompTIA SecAI+",         "Secure and govern AI in cybersecurity operations. First cert of its kind.","Intermediate", 4.9,46, 1840),
+    ("comptia","skill","CompTIA","AI 2026","CompTIA AI for Marketing Essentials","Apply generative AI to campaign planning, audience research, content and marketing analysis.","Beginner",4.8,12,420),
 
     # ---- EC-Council ----
     ("eccouncil","cert","EC-Council","Cert","CEH v13 AI",            "Certified Ethical Hacker \u2014 flagship offensive security cert, AI-integrated.","Intermediate", 4.9,612,24180),
+    ("eccouncil","cert","EC-Council","AI 2027","Certified Offensive AI Security Professional","Authorized AI security assessment and defensive hardening (COASP / 312-52).","Advanced",4.8,18,640),
     ("eccouncil","cert","EC-Council","Cert","CPENT AI",              "Certified Penetration Testing Professional \u2014 advanced real-world attack labs.","Advanced",   4.8,118,3640),
     ("eccouncil","cert","EC-Council","Cert","CHFI v11",              "Computer Hacking Forensic Investigator \u2014 digital forensics and evidence.","Intermediate",  4.8,94, 4320),
     ("eccouncil","cert","EC-Council","Cert","Certified SOC Analyst (CSA)","SOC operations, threat monitoring, alert triage and incident reporting.","Entry\u2013Mid",4.8,168,9620),
     ("eccouncil","cert","EC-Council","Cert","CND v3",                "Certified Network Defender \u2014 proactive network protection and defense.","Intermediate",   4.7,124,5780),
     ("fortinet","cert","Fortinet","Cert","Fortinet FCP Network Security","Fortinet Certified Professional \u2014 FortiGate, VPN, SD-WAN and Security Fabric.","Professional",4.8,118,6420),
     ("eccouncil","cert","EC-Council","Cert","CCISO",                 "Chief Information Security Officer \u2014 executive cybersecurity leadership.","Executive",   4.9,42, 1620),
-    ("eccouncil","cert","EC-Council","Cert","CTIA",                  "Certified Threat Intelligence Analyst \u2014 dark web intel, threat hunting.","Advanced",      4.8,86, 2940),
+    ("eccouncil","cert","EC-Council","Cert","CTIA",                  "3-day EC-Council CTIA training \u2014 threat intelligence lifecycle, analysis and hunting.","Advanced",      4.8,86, 2940),
     ("eccouncil","cert","EC-Council","Cert","CCT \u2014 Cybersecurity Technician","Entry-level hands-on cybersecurity \u2014 the right starting point in security.","Entry",4.8,142,7940),
     ("eccouncil","cert","EC-Council","Cert","E|CIH","Certified Incident Handler \u2014 structured IR, playbooks and EC-Council exam readiness.","Intermediate",4.8,156,6820),
 
@@ -350,7 +354,7 @@ CARDS = [
     # ---- ISC2 ----
     ("isc2","cert","ISC2","Cert","CISSP",                       "The gold standard of security certs. Eight domains, globally mandated for leaders.","Expert",4.9,162,4980),
     ("isc2","cert","ISC2","Cert","SSCP",                        "Systems Security Certified Practitioner \u2014 solid mid-level security credential.","Intermediate",4.8,84,3080),
-    ("isc2","cert","ISC2","Cert","CC \u2014 Certified in Cybersecurity","Free ISC2 entry-level cert \u2014 the ideal first step into the profession.","Entry",4.9,212,9840),
+    ("isc2","cert","ISC2","Cert","CC \u2014 Certified in Cybersecurity","3-day ISC2 CC exam preparation covering five official cybersecurity domains.","Entry",4.9,212,9840),
     ("isc2","cert","ISC2","Cert","CCSP",                        "Certified Cloud Security Professional \u2014 the senior cloud-security cert from ISC2.","Advanced",4.8,72,2840),
     ("isc2","cert","ISC2","Cert","HCISPP",                      "Healthcare Information Security and Privacy Practitioner \u2014 HIPAA / PDPA aligned.","Intermediate",4.7,46,1480),
     ("isc2","cert","ISC2","Cert","CSSLP",                       "Certified Secure Software Lifecycle Professional \u2014 secure SDLC and AppSec at depth.","Advanced",4.8,58,1860),
@@ -399,7 +403,6 @@ CARDS = [
     # ---- Practical AI / data skill PDFs (2026) ----
     ("skill","skill","Skill-Based","AI 2026","ChatGPT Masterclass","Use ChatGPT for research, writing, analysis and repeatable workplace tasks.","Beginner to Intermediate",4.9,38,1820),
     ("skill","skill","Skill-Based","AI 2026","AI Workflow Automation (No-Code)","Design no-code automations connecting forms, email, spreadsheets, CRM and AI tools.","Beginner to Intermediate",4.8,28,1340),
-    ("skill","skill","Skill-Based","AI 2026","AI-Powered Workflow Automation","Build intelligent workflows that interpret information with reliable human oversight.","Intermediate",4.8,24,1180),
     ("skill","skill","Skill-Based","AI 2026","AI Fundamentals","Beginner-friendly introduction to AI, machine learning and generative AI — no coding required.","Beginner",4.9,42,1960),
     ("skill","skill","Skill-Based","Skills","Python for Data Analytics","Prepare datasets, explore patterns and visualise insights with Python, Pandas and Seaborn.","Beginner to Intermediate",4.8,36,1680),
     ("skill","skill","Skill-Based","AI 2026","AI-Powered Data Analytics","Analyse spreadsheets and business data with AI tools — no Python or SQL required.","Beginner to Intermediate",4.8,30,1420),
