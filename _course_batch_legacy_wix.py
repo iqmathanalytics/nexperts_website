@@ -179,27 +179,27 @@ BATCH.append(dict(
 
 BATCH.append(dict(
     slug="agentic-ai",
-    seo_title="Agentic AI Course Malaysia | 80-Hr Live Training | Nexperts",
-    seo_description="Agentic AI course in Malaysia: 20 live sessions, 80 hrs. Build RAG, LangGraph & multi-agent systems and a deployed capstone. From RM 799. Enrol now.",
-    seo_keywords="Agentic AI course Malaysia, Agentic AI Engineering, LangGraph, LangChain, CrewAI, RAG training Malaysia, multi-agent systems, Nexperts Academy",
+    seo_title="Professional Agentic AI Engineering Course Malaysia | 96-Hr Live | Nexperts",
+    seo_description="Professional Agentic AI Engineering in Malaysia: 24 live sessions, 96 hrs, 8 weeks from Python to multi-agent systems. Cohort 7 from 25 Jan 2027. RM 8,000 + 8% SST.",
+    seo_keywords="Agentic AI course Malaysia, Professional Agentic AI Engineering, LangGraph, LangChain, CrewAI, RAG training Malaysia, multi-agent systems, Nexperts Academy",
     schema_markup=schema_markup_for_slug("agentic-ai"),
     title="Agentic AI Engineering",
-    title_html='Agentic AI Course in Malaysia:<br><em>Professional Agentic AI Engineering</em>',
+    title_html='Professional Agentic AI Engineering<br><em>Course in Malaysia</em>',
     vendor_short="Nexperts Skill", watermark="Agents", crumb_vendor="AI & Automation",
-    subtitle="Live instructor-led agentic AI training in Malaysia: 20 sessions (80 hours) from Python basics to production multi-agent systems. Build with LangGraph, LangChain, CrewAI, AutoGen, RAG and MCP, then graduate with a deployed capstone and a Nexperts Academy Professional Certificate in Agentic AI Engineering.",
-    badges=[("cb-vendor", "Nexperts Skill"), ("cb-level", "Beginner → Advanced"), ("cb-new", "AI 2026"), ("cb-hot", "20 Sessions")],
-    hero_meta=common_meta("20 sessions / 80 hrs", "Live Online · Teams", "Classroom · Virtual · Hybrid", 94, "16 Nov 2026"),
+    subtitle="Live instructor-led training from Python basics to production multi-agent systems — 24 intensive sessions, 96 hours, 8 weeks, including a full week of Python programming.",
+    badges=[("cb-vendor", "Nexperts Skill"), ("cb-level", "Beginner → Advanced"), ("cb-new", "AI 2026"), ("cb-hot", "24 Sessions"), ("cb-hot", "Cohort 7")],
+    hero_meta=common_meta("24 sessions / 96 hrs / 8 weeks", "Live Online · Microsoft Teams", "Mon, Wed, Fri · 6pm–10pm", 94, "25 January 2027"),
     hero_img=HERO_IMG,
     quick_wins=[
-        ("⏱", "20 live sessions", "80 hours · 7 weeks · Mon · Wed · Fri · 6pm–10pm"),
+        ("⏱", "24 live sessions", "96 hours · 8 weeks · Mon, Wed, Fri · 6pm–10pm"),
         ("💻", "Live Online · Teams", "Build alongside the instructor — no passive watching"),
-        ("🛠", "Python → production", "RAG, agents, LangGraph, FastAPI, Streamlit"),
+        ("🛠", "Python week included", "Full week of Python programming before agents & RAG"),
         ("🎓", "Certificate + portfolio", "Deployed multi-agent capstone you can show employers")],
     overview_eyebrow="Professional Agentic AI Engineering",
     overview_head=("Build AI agents,", "not just chatbots."),
-    overview_p1="This is Nexperts Academy’s Professional Agentic AI Engineering programme in Malaysia — live instructor-led training from Python foundations through production multi-agent systems. Over 20 intensive sessions (80 hours across 7 weeks) you build portfolio-ready projects with LangChain, LangGraph, CrewAI, AutoGen, Azure AI and more.",
-    overview_p2="Cohort 5 (26 Oct – 11 Dec 2026) is full. Cohort 6 runs 16 Nov 2026 – 2 Jan 2027 (Mon, Wed, Fri · 6pm–10pm · 7 weeks) on Microsoft Teams. 100 seats only. Market value RM 12,000+ — current launch price RM 799.",
-    overview_quote="20 Live Sessions · 80 Hours · 7 Weeks · Certificate",
+    overview_p1="This is Nexperts Academy’s Professional Agentic AI Engineering Course in Malaysia — live instructor-led training from Python basics to production multi-agent systems. Over 24 intensive sessions (96 hours across 8 weeks), including a full week of Python programming, you build portfolio-ready projects with LangChain, LangGraph, CrewAI, AutoGen, Azure AI and more.",
+    overview_p2="Cohort 6 (16 Nov 2026 – 8 Jan 2027) is full. Cohort 7 runs 25 Jan 2027 – 19 Mar 2027 (Mon, Wed, Fri · 6pm–10pm · 8 weeks) on Microsoft Teams. 100 seats only available. Includes a full week of Python programming training. Timings during Ramadhan can be affected. Final dates will be shared upon confirmation. Programme fee: RM 8,000 + 8% SST.",
+    overview_quote="24 Live Sessions · 96 Hours · 8 Weeks · Certificate",
     overview_p3="Every session is 4 hours of live, hands-on training — you build with the instructor. Leave with a deployed multi-agent system, a production RAG pipeline, fluency across 5+ AI frameworks, and a Nexperts Academy Professional Certificate in Agentic AI Engineering.",
     overview_sections=[
         {
@@ -222,7 +222,7 @@ BATCH.append(dict(
         {
             "eyebrow": "What You Walk Away With",
             "eyebrow_class": "g",
-            "intro": "Real outcomes — not just a certificate. By the end of 80 hours, here’s exactly what you’ll have built and can demonstrate.",
+            "intro": "Real outcomes — not just a certificate. By the end of 96 hours, here’s exactly what you’ll have built and can demonstrate.",
             "skill_groups": [
                 ("01 — Deployed Multi-Agent AI Financial Advisor", [
                     "Production-grade system with 5 specialised agents (Data, Analysis, Risk, Advisory, QA) orchestrated via LangGraph, deployed on FastAPI with Streamlit UI — goes directly into your portfolio.",
@@ -237,7 +237,7 @@ BATCH.append(dict(
                     "Evaluation, observability, guardrails, cost optimisation, latency tuning, deployment and monitoring — what separates hobbyists from engineers.",
                 ]),
                 ("05 — Professional Certificate of Completion", [
-                    "Upon successful completion of the 20-session programme and capstone evaluation, you receive a Nexperts Academy Professional Certificate in Agentic AI Engineering.",
+                    "Upon successful completion of the 24-session programme and capstone evaluation, you receive a Nexperts Academy Professional Certificate in Agentic AI Engineering.",
                 ]),
                 ("06 — Lifetime Access to Materials & Community", [
                     "Slides, notebooks, recordings and our private alumni community — stay connected with peers and instructors after the cohort ends.",
@@ -260,7 +260,7 @@ BATCH.append(dict(
         ("🎓", "Graduates & switchers", "Fresh graduates or career switchers with basic programming who want to enter AI."),
         ("🏢", "Owners & tech leads", "Business owners or technical leads who want to build AI systems for their organisation."),
         ("📺", "Beyond YouTube", "You’ve tried AI tutorials but want structured, deep, hands-on live instruction."),
-        ("📅", "Full presence", "You can commit to Mon, Wed, Fri · 6pm–10pm · 7 weeks — no excuses."),
+        ("📅", "Full presence", "You can commit to Mon, Wed, Fri · 6pm–10pm · 8 weeks — no excuses."),
         ("🚀", "Portfolio outcome", "You want a portfolio-ready, deployed AI system — not just a certificate.")],
     overview_sections_after_who=[
         {
@@ -278,12 +278,12 @@ BATCH.append(dict(
     prereqs=[
         "Basic programming comfort (variables, loops, functions) — we start with Python foundations",
         "Laptop suitable for coding; stable internet for Microsoft Teams",
-        "Commitment to all live sessions: Mon · Wed · Fri · 6pm–10pm for 7 weeks",
+        "Commitment to all live sessions: Mon · Wed · Fri · 6pm–10pm for 8 weeks",
     ],
-    prereqs_note="Ask enrolment for a free readiness check before joining Cohort 6.",
+    prereqs_note="Ask enrolment for a free readiness check before joining Cohort 7.",
     curriculum_eyebrow="The Curriculum",
-    curriculum_head=("Agentic AI course outline:", "7 weeks, 20 sessions."),
-    curriculum_intro="Cohort 5 (26 Oct – 11 Dec 2026) is full. Cohort 6: 16 Nov 2026 – 2 Jan 2027 (Mon, Wed, Fri · 6pm–10pm · 7 weeks). 100 seats only. Each session is 4 hours of live, hands-on training on Microsoft Teams — you build alongside the instructor.",
+    curriculum_head=("24 sessions. 96 hours.", "From Python to production."),
+    curriculum_intro="Cohort 6 (16 Nov 2026 – 8 Jan 2027) is full. Cohort 7: 25 Jan 2027 – 19 Mar 2027 (Mon, Wed, Fri · 6pm–10pm · 8 weeks). 100 seats only available. Includes a full week of Python programming training. Timings during Ramadhan can be affected. Final dates will be shared upon confirmation. Each session is 4 hours of live, hands-on training on Microsoft Teams — you build alongside the instructor, no passive watching.",
     modules=[
         ("01", "Python Setup & Foundations for AI", [
             "Python environments (venv/conda), VS Code setup, pip, variables, data types, strings, loops, functions. Build a simple prompt formatter.",
@@ -361,7 +361,7 @@ BATCH.append(dict(
             "AI Financial Advisor: Data → Analysis → Risk → Advisory → QA agents. Full LangGraph orchestration, evaluation, FastAPI + Streamlit.",
             "Tools: LangGraph · FastAPI · Streamlit",
         ]),
-        ("20", "Capstone — Present, Deploy & Graduate", [
+        ("20", "Capstone — Present, Deploy & Graduate ★", [
             "Final deployment, live Q&A, peer showcase. Each participant presents. Evaluation against production criteria. Certificate awarded.",
             "Tools: All tools · Certificate",
         ]),
@@ -395,7 +395,7 @@ BATCH.append(dict(
     pass_rate=94,
     pass_head_html='94% complete the cohort<br><em>with mentor support.</em>',
     pass_intro="Live attendance, hands-on builds and a defended capstone — agents that work beyond demos.",
-    pass_pills=["20 sessions", "LangGraph", "RAG", "Capstone", "Certificate"],
+    pass_pills=["24 sessions", "LangGraph", "RAG", "Capstone", "Certificate"],
     pass_compare=[
         ("Passive video courses", "No live builds, weak portfolio proof."),
         ("Nexperts", "Live Teams intensives + deployed multi-agent capstone."),
@@ -404,7 +404,7 @@ BATCH.append(dict(
     next_head=("From foundations", "to production agents."),
     next_steps_intro="This programme starts from Python basics and ends in deployed multi-agent systems. Pair with cloud AI certifications when you want vendor credentials next.",
     next_steps=[
-        ("You are here", "Agentic AI Engineering", "20-session professional track.", "Currently viewing →"),
+        ("You are here", "Agentic AI Engineering", "24-session professional track.", "Currently viewing →"),
         ("Recommended next", "Azure / AWS AI certs", "Operationalise on a cloud platform.", "Talk to us →"),
         ("Also explore", "Gen AI / AI+ML paths", "Complementary short programmes.", "Browse AI →"),
     ],
@@ -422,32 +422,32 @@ BATCH.append(dict(
     faqs=[
         ("What is agentic AI?", "Agentic AI is AI that plans, uses tools and completes multi-step tasks toward a goal with limited human input, instead of only answering one prompt at a time."),
         ("What is the difference between agentic AI and generative AI?", "Generative AI creates content from a prompt. Agentic AI uses generative models to plan and take actions, call tools and loop until a goal is met. Our course covers both, then goes deep on building agents."),
-        ("How much does an agentic AI course cost in Malaysia?", "Our 80-hour Professional Agentic AI Engineering programme is RM 799 at the current launch price. Short 2–3 day courses on the market usually cover far fewer hours."),
+        ("How much does an agentic AI course cost in Malaysia?", "Our 96-hour Professional Agentic AI Engineering programme is RM 8,000 + 8% SST. Short 2–3 day courses on the market usually cover far fewer hours."),
         ("Is this agentic AI training HRD Corp claimable?", "Yes. Eligible Malaysian employers can claim this programme through HRD Corp. Contact us for the required documents."),
         ("Do I need coding experience?", "You need basic programming comfort (variables, loops, functions). We start with Python foundations, but you will write code in every session."),
-        ("Is there a free agentic AI course with a certificate?", "There are free tutorials online, but this programme is paid. You get 80 hours of live instruction, mentor feedback, a deployed capstone and a verifiable Nexperts Academy certificate, which self-paced free courses do not provide."),
+        ("Is there a free agentic AI course with a certificate?", "There are free tutorials online, but this programme is paid. You get 96 hours of live instruction, mentor feedback, a deployed capstone and a verifiable Nexperts Academy certificate, which self-paced free courses do not provide."),
         ("What certificate do I receive? Is it accredited?", "You receive the Nexperts Academy Professional Certificate in Agentic AI Engineering after completing the programme and passing the capstone evaluation. It is a Nexperts credential, not a vendor exam."),
         ("Is this the Microsoft Agentic AI Business Solutions Architect certification?", "No. This is a hands-on engineering programme, not Microsoft exam preparation. It does use Azure OpenAI and Azure AI Studio, so the skills are relevant if you later pursue Microsoft certifications."),
-        ("Which tools and frameworks will I use?", "Python, LangChain, LangGraph, CrewAI, AutoGen, Flowise, Azure OpenAI, Azure AI Studio, Anthropic Claude, ChromaDB, FAISS, FastAPI, Streamlit, LangSmith and Hugging Face."),
-        ("Is the course online or in a classroom?", "Live online on Microsoft Teams. Classes run Mon, Wed and Fri, 6pm–10pm, Malaysia time."),
+        ("Which tools and frameworks will I use?", "Python, LangChain, LangGraph, CrewAI, AutoGen, Flowise, Azure OpenAI, Azure AI Studio, HuggingFace, ChromaDB · FAISS, FastAPI, Streamlit, LangSmith, Anthropic Claude, TensorFlow, and NLTK · SpaCy."),
+        ("Is the course online or in a classroom?", "Live online on Microsoft Teams. Cohort 7 runs 25 Jan 2027 – 19 Mar 2027, Mon, Wed and Fri, 6pm–10pm, Malaysia time (8 weeks). Includes a full week of Python programming. Timings during Ramadhan can be affected; final dates will be shared upon confirmation."),
         ("What jobs can agentic AI skills lead to?", "Roles such as AI engineer, LLM application developer, AI agent developer, RAG engineer and AI automation engineer. Your deployed capstone and GitHub portfolio help show your skills."),
     ],
     faq_head=("Agentic AI course", "FAQs."),
-    price="RM 799", price_orig="RM 12,000", price_save="Save 93%",
-    price_note="Promotional cohort price · enquire to confirm seat availability",
+    price="RM 8,000", price_orig="", price_save="",
+    price_note="+ 8% SST · Cohort 7 · 25 Jan 2027 – 19 Mar 2027",
     sidebar_meta=[
-        ("Duration", "20 sessions / 80 hrs"),
+        ("Duration", "24 sessions / 96 hrs / 8 weeks"),
         ("Schedule", "Mon · Wed · Fri · 6pm–10pm"),
-        ("Next intake", "16 Nov 2026"),
+        ("Cohort 7", "25 Jan 2027 – 19 Mar 2027"),
         ("Format", "Live Online · Teams"),
         ("Level", "Beginner → Advanced"),
         ("Language", "English"),
         ("Cert body", "Nexperts Skill"),
         ("Exam", '<span class="smeta-badge">Capstone</span>'),
     ],
-    whats_included=["Lab environment", "Course materials & recordings", "Capstone coaching", "Certificate", "Alumni community access"],
+    whats_included=["Full week of Python programming training", "Lab environment", "Course materials & recordings", "Capstone coaching", "Certificate", "Alumni community access"],
     verify_items=["Nexperts Professional Certificate ID", "Capstone project archived"],
-    guarantee_text="Attend the live sessions, complete the builds and clear the capstone evaluation — mentor support included throughout the 7 weeks.",
+    guarantee_text="Attend the live sessions, complete the builds and clear the capstone evaluation — mentor support included throughout the 8 weeks.",
 ))
 
 BATCH.append(dict(

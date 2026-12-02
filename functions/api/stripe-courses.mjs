@@ -7,12 +7,12 @@ export const STRIPE_COURSES = {
   "agentic-ai": {
     slug: "agentic-ai",
     name: "Agentic AI Engineering",
-    amountSen: 79900,
+    amountSen: 800000,
     currency: "myr",
     intakes: [
       {
-        id: "2026-11-16",
-        label: "16 Nov 2026 – 2 Jan 2027 (Mon · Wed · Fri · 6pm–10pm)",
+        id: "2027-01-25",
+        label: "25 Jan 2027 – 19 Mar 2027 (Mon · Wed · Fri · 6pm–10pm · 8 weeks)",
       },
     ],
     modes: ["Live Online", "Classroom"],
