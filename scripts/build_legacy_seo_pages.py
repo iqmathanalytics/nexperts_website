@@ -59,14 +59,46 @@ def inject_canonical(html: str, path: str) -> str:
     return html
 
 
-def build_courses() -> None:
+def build_courses(*, force: bool = False) -> None:
+    """Legacy Wix course HTML.
+
+    IMPORTANT: Do **not** regenerate these from the CEH template during normal
+    deploys. `_build_course_pages.build_page()` clones ``ceh.html`` and has
+    repeatedly left CEH overview/curriculum/form values on Agentic AI and other
+    skill pages. Hand-maintained ``courses/<slug>.html`` in git is the source of
+    truth. Pass ``force=True`` / ``--force-courses`` only for intentional
+    offline regeneration, then run ``scripts/assert_no_ceh_bleed.py``.
+    """
     courses_dir = ROOT / "courses"
+    if not force:
+        print(
+            "  SKIPPED rewriting courses/*.html from CEH template "
+            "(hand-maintained git HTML is the source of truth)."
+        )
+        print("  Use: python scripts/build_legacy_seo_pages.py --force-courses")
+        for c in LEGACY_COURSES:
+            slug = c["slug"]
+            path = courses_dir / f"{slug}.html"
+            status = "ok" if path.is_file() else "MISSING"
+            print(f"  courses/{slug}.html [{status}]")
+        return
+
+    print("  WARNING: --force-courses regenerates from ceh.html template")
     for c in LEGACY_COURSES:
         slug = c["slug"]
         page = build_page(c)
         page = inject_canonical(page, f"/courses/{slug}")
+        # Hard stop: never write a page that still carries CEH body/form bleed.
+        if slug not in {"ceh", "ceh-v13-ai"} and (
+            "What Is Certified Ethical Hacker" in page
+            or 'name="course" value="Certified Ethical Hacker' in page
+        ):
+            raise SystemExit(
+                f"Refusing to write courses/{slug}.html: CEH template bleed detected. "
+                "Fix _build_course_pages.build_page() substitutions before forcing regenerate."
+            )
         (courses_dir / f"{slug}.html").write_text(page, encoding="utf-8", newline="\n")
-        print(f"  courses/{slug}.html")
+        print(f"  courses/{slug}.html [rewritten]")
 
 
 STATIC_PAGES: list[dict] = [
@@ -343,9 +375,13 @@ footer a{{color:rgba(255,255,255,.65);text-decoration:none}}
 """
 
 
-def build_static_pages() -> None:
+def build_static_pages(*, force: bool = False) -> None:
+    """Keep hand-maintained static HTML unless missing (or --force-static)."""
     for spec in STATIC_PAGES:
         out = ROOT / spec["file"]
+        if out.is_file() and not force:
+            print(f"  static: {spec['file']} [kept]")
+            continue
         out.parent.mkdir(parents=True, exist_ok=True)
         html = _static_page_html(
             title=spec["title"],
@@ -357,13 +393,15 @@ def build_static_pages() -> None:
             cards=spec.get("cards"),
         )
         out.write_text(html, encoding="utf-8", newline="\n")
-        print(f"  static: {spec['file']}")
+        print(f"  static: {spec['file']} [written]")
 
     post = BLOG_POST
     out = ROOT / post["file"]
+    if out.is_file() and not force:
+        print(f"  blog post: {post['file']} [kept]")
+        return
     out.parent.mkdir(parents=True, exist_ok=True)
     body_parts = "".join(f"    <p>{html_lib.escape(p)}</p>\n" for p in post["body"])
-    canon = f"{SITE}{post['path']}"
     post_html = _static_page_html(
         title=post["title"],
         title_em=post["title_em"],
@@ -384,7 +422,7 @@ def build_static_pages() -> None:
     )
     post_html = re.sub(r"<title>[^<]+</title>", f"<title>{html_lib.escape(post['title'])} | Nexperts Academy Blog</title>", post_html, count=1)
     out.write_text(post_html, encoding="utf-8", newline="\n")
-    print(f"  blog post: {post['file']}")
+    print(f"  blog post: {post['file']} [written]")
 
 
 def patch_redirects() -> None:
@@ -440,12 +478,15 @@ def remove_root_course_duplicates() -> None:
             print(f"  removed root duplicate: {p.name}")
 
 
-def main() -> None:
+def main(argv: list[str] | None = None) -> None:
+    args = list(sys.argv[1:] if argv is None else argv)
+    force_courses = "--force-courses" in args
+    force_static = "--force-static" in args
     print("Building legacy course pages (courses/)…")
-    build_courses()
+    build_courses(force=force_courses)
     remove_root_course_duplicates()
     print("Building static content pages…")
-    build_static_pages()
+    build_static_pages(force=force_static)
     print("Patching _redirects…")
     patch_redirects()
     print("Done.")

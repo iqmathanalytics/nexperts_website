@@ -22,6 +22,10 @@ This site is static HTML at the repository root, with a **Pages Function** at `/
 | **Build output directory** | `/` (root of the repo after build) |
 | **Root directory** | `/` (leave default unless the repo is a monorepo) |
 
+> **Course HTML source of truth:** hand-maintained `courses/*.html` in git.  
+> `npm run build` must **not** regenerate skill/bootcamp pages from the CEH template.  
+> The build runs `scripts/assert_no_ceh_bleed.py` and fails if non-CEH pages contain CEH body/form content.
+
 5. **Environment variables** (Production + Preview as needed) — mirror what you use on Netlify:
 
 | Variable | Purpose |

@@ -883,6 +883,15 @@ def main(slugs: list[str] | None = None):
         if wanted and slug not in wanted:
             continue
         page = build_page(c)
+        # Safety: never persist CEH body/form onto a non-CEH slug.
+        if slug not in {"ceh", "ceh-v13-ai"} and (
+            "What Is Certified Ethical Hacker" in page
+            or 'name="course" value="Certified Ethical Hacker' in page
+        ):
+            raise SystemExit(
+                f"Refusing to write {slug}: build_page() still contains CEH template bleed. "
+                "Do not deploy. Fix substitutions or copy hand-maintained HTML instead."
+            )
         out_path = detail_html_path(ROOT, slug)
         out_path.parent.mkdir(parents=True, exist_ok=True)
         out_path.write_text(page, encoding="utf-8")
