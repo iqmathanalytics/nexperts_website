@@ -80,6 +80,11 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://www.nexpertsacademy.com/courses/agentic-ai-engineering-5-day</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.nexpertsacademy.com/courses/building-a-chatbot-using-python</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>

@@ -16,6 +16,10 @@ CEH_MARKERS = (
     "What Is Certified Ethical Hacker",
     'name="course" value="Certified Ethical Hacker V13"',
     'name="course" value="Certified Ethical Hacker',
+    # Hero chrome left behind when badge/meta substitutions miss
+    "v13 AI — 2026",
+    "Master 20 attack domains used by real threat actors",
+    "DoD 8140 approved",
 )
 
 # Real CEH surfaces (and aliases) are allowed to contain these markers.

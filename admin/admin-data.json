@@ -338,6 +338,7 @@
       "digital-marketing",
       "generative-ai-workplace-productivity",
       "agentic-ai",
+      "agentic-ai-engineering-5-day",
       "cyber-security-bootcamp",
       "android-development",
       "django",
@@ -630,7 +631,7 @@
       "has_detail_page": true,
       "duration": "1 day / 8 hrs",
       "next_intake": "Contact us",
-      "price": "Enquire",
+      "price": "Contact for fee",
       "price_original": "",
       "price_save": ""
     },
@@ -2923,6 +2924,30 @@
       "duration": "24 sessions / 96 hrs / 8 weeks",
       "next_intake": "",
       "price": "RM 8,000",
+      "price_original": "",
+      "price_save": ""
+    },
+    {
+      "slug": "agentic-ai-engineering-5-day",
+      "brand": "nonvendor",
+      "category": "skill",
+      "categories": [
+        "skill",
+        "ai"
+      ],
+      "is_ai": true,
+      "vendor": "Non-Vendor",
+      "badge": "AI 2026",
+      "name": "Agentic AI Engineering (5-Day Intensive)",
+      "description": "Intensive 5-day / 40-hour path from Python foundations to production AI agents with LangGraph, RAG and FastAPI.",
+      "level": "Beginner–Intermediate",
+      "rating": 4.8,
+      "reviews": 12,
+      "enrolled": 480,
+      "has_detail_page": true,
+      "duration": "5 days · 40 hours",
+      "next_intake": "Contact us",
+      "price": "RM 5,500",
       "price_original": "",
       "price_save": ""
     },

@@ -64,6 +64,7 @@ SKILL_REMAP: dict[str, tuple[str, str, tuple[str, ...], str | None]] = {
     ),
     "Agentic AI": ("nonvendor", "Non-Vendor", ("skill", "ai"), "AI 2026"),
     "Agentic AI Engineering": ("nonvendor", "Non-Vendor", ("skill", "ai"), "AI 2026"),
+    "Agentic AI Engineering (5-Day Intensive)": ("nonvendor", "Non-Vendor", ("skill", "ai"), "AI 2026"),
     "Building a Chatbot Using Python": ("nonvendor", "Non-Vendor", ("skill", "ai"), "AI 2026"),
     "Building AI Chatbots with Python": ("nonvendor", "Non-Vendor", ("skill", "ai"), "AI 2026"),
     "Deep Learning Using PyTorch": ("nonvendor", "Non-Vendor", ("skill", "ai"), "AI 2026"),

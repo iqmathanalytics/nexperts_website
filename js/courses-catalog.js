@@ -85,6 +85,8 @@
     "microsoft-copilot": "ai copilot microsoft 365 automation productivity",
     "prompt-engineering-certification": "ai prompt engineering chatgpt prompts",
     "agentic-ai": "ai agents agentic automation multi agent langgraph",
+    "agentic-ai-engineering-5-day":
+      "agentic ai engineering intensive 5 day langgraph langchain rag fastapi docker langsmith hrd corp",
     "chatgpt-masterclass": "ai chatgpt automation workplace",
     "claude-ai-productivity-90-minutes": "ai claude automation workplace",
     "comptia-ai-for-marketing-essentials":

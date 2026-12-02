@@ -563,11 +563,11 @@ def build_page(c):
         flags=re.DOTALL,
     )
 
-    # ── Course badges
+    # ── Course badges (template indent may be 1 or many spaces)
     badges_html = render_badges(c["badges"])
     html = re.sub(
-        r'<div class="course-badges">.*?</div>\n        <h1 class="course-title">',
-        f'<div class="course-badges">\n          {badges_html}\n        </div>\n        <h1 class="course-title">',
+        r'<div class="course-badges">.*?</div>\s*<h1 class="course-title">',
+        f'<div class="course-badges">\n {badges_html}\n </div>\n <h1 class="course-title">',
         html, count=1, flags=re.DOTALL,
     )
 
@@ -588,30 +588,33 @@ def build_page(c):
     # ── Hero meta
     meta_html = render_meta(c["hero_meta"])
     html = re.sub(
-        r'<div class="hero-meta">.*?</div>\n      </div>\n      <div class="course-hero-shot reveal">',
-        f'<div class="hero-meta">\n          {meta_html}\n        </div>\n      </div>\n      <div class="course-hero-shot reveal">',
+        r'<div class="hero-meta">.*?</div>\s*</div>\s*<div class="course-hero-shot reveal">',
+        f'<div class="hero-meta">\n {meta_html}\n </div>\n </div>\n <div class="course-hero-shot reveal">',
         html, count=1, flags=re.DOTALL,
     )
 
-    # ── Hero image
+    # ── Hero image (template may use /image/ or ../image/)
+    hero_src = c["hero_img"]
+    if hero_src.startswith("../image/"):
+        hero_src = "/" + hero_src[3:]  # ../image/ → /image/
     html = re.sub(
-        r'<img src="\.\./image/happy-student-girl-holding-notebook\.jpg"[^>]*>',
-        f'<img src="{c["hero_img"]}" alt="{c["title"]} training session at Nexperts Academy" width="400" height="300" loading="lazy">',
+        r'<img src="(?:\.\./|/)?image/happy-student-girl-holding-notebook\.jpg"[^>]*>',
+        f'<img src="{hero_src}" alt="{c["title"]} training session at Nexperts Academy" width="400" height="300" loading="lazy">',
         html, count=1,
     )
 
     # ── Quick wins (4 entries)
     qw_html = render_quick_wins(c["quick_wins"])
     html = re.sub(
-        r'  <div class="quick-wins">\n.*?\n  </div>\n\n  <!-- TABS -->',
-        f'  <div class="quick-wins">\n{qw_html}\n  </div>\n\n  <!-- TABS -->',
+        r'<div class="quick-wins">\s*.*?\s*</div>\s*<!-- TABS -->',
+        f'<div class="quick-wins">\n{qw_html}\n </div>\n\n <!-- TABS -->',
         html, count=1, flags=re.DOTALL,
     )
 
     # ── Standard course tabs (template may use bootcamp-style labels)
     html = re.sub(
-        r'  <div class="tabs-bar" id="tabBar">.*?</div>\n\n  <!-- OVERVIEW -->',
-        f'{standard_tabs_html(c)}\n\n  <!-- OVERVIEW -->',
+        r'<div class="tabs-bar" id="tabBar">.*?</div>\s*<!-- OVERVIEW -->',
+        f'{standard_tabs_html(c)}\n\n <!-- OVERVIEW -->',
         html,
         count=1,
         flags=re.DOTALL,
@@ -647,6 +650,15 @@ def build_page(c):
 
     if is_stripe_course(c["slug"]):
         html = ensure_stripe_assets(html)
+
+    # Course pages live under /courses/<slug>; CEH template relative ./js and ./admin
+    # break on pretty URLs (browser resolves them to /courses/js/...). Use root paths.
+    html = html.replace('src="./js/', 'src="/js/')
+    html = html.replace("src='./js/", "src='/js/")
+    html = html.replace('src="./admin/', 'src="/admin/')
+    html = html.replace("src='./admin/", "src='/admin/")
+    html = html.replace('href="./js/', 'href="/js/')
+    html = html.replace('href="./admin/', 'href="/admin/')
 
     return html
 
@@ -847,13 +859,20 @@ def build_sidebar(c):
     stripe_form = render_stripe_enroll(course_slug=c["slug"]) if is_stripe_course(c["slug"]) else ""
     rate = int(c.get("pass_rate") or 0)
     guarantee_title = f"{rate}% Pass Guarantee" if rate > 0 else "Instructor Support"
+    price_orig = (c.get("price_orig") or "").strip()
+    price_save = (c.get("price_save") or "").strip()
+    price_note = (c.get("price_note") or "").strip()
+    orig_html = f'    <span class="price-orig">{price_orig}</span>\n' if price_orig else ""
+    save_html = f'    <span class="price-save">{price_save}</span>\n' if price_save else ""
+    note_html = f'  <p class="price-note">{price_note}</p>\n' if price_note else ""
     return (
         f'<div class="enroll-card" id="enroll">\n'
         f'  <div class="price-row">\n'
         f'    <span class="price">{c["price"]}</span>\n'
-        f'    <span class="price-orig">{c["price_orig"]}</span>\n'
-        f'    <span class="price-save">{c["price_save"]}</span>\n'
+        f'{orig_html}'
+        f'{save_html}'
         f'  </div>\n'
+        f'{note_html}'
         f'{stripe_form}'
         f'{enquiry_form}\n'
         f'  <a href="{href_corp}" class="corp-btn">Corporate / Group Pricing</a>\n'
