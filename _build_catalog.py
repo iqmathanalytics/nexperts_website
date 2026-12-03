@@ -246,7 +246,7 @@ CARDS = [
     ("comptia","cert","CompTIA","Cert","CompTIA Security+",          "Most requested cybersecurity cert by Malaysian employers.","Intermediate",                 4.9,512,22340),
     ("comptia","cert","CompTIA","Cert","CompTIA CySA+",              "Threat detection, behavioural analytics and SOC response operations.","Intermediate",      4.8,184,7820),
     ("comptia","cert","CompTIA","Cert","CompTIA PenTest+",           "Hands-on penetration testing, vulnerability assessment and reporting.","Advanced",         4.8,162,5640),
-    ("comptia","cert","CompTIA","Cert","CompTIA SecurityX",          "Expert-level security architecture for enterprise environments.","Expert",                 4.7,84, 2480),
+    ("comptia","cert","CompTIA","CAS-005","CompTIA SecurityX",        "Enterprise security architecture and engineering across hybrid and cloud environments.","Expert",                 4.7,84, 2480),
     ("comptia","cert","CompTIA","Cert","CompTIA Linux+",             "Linux administration for cloud, security and operational environments.","Intermediate",    4.8,138,6420),
     ("comptia","cert","CompTIA","Cert","CompTIA Cloud+",             "Vendor-neutral cloud infrastructure, security and automation cert.","Intermediate",        4.7,112,4960),
     ("comptia","cert","CompTIA","Cert","CompTIA Tech+",              "Digital literacy and tech fundamentals for any business professional.","Entry",            4.8,156,8240),

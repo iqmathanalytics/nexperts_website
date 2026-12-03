@@ -19,6 +19,7 @@ BATCH = []
 
 
 from _course_batch_secai import SECAI as _SECAI
+from _course_batch_securityx import SECURITYX as _SECURITYX
 
 # ============================================================================
 # 1. COMPTIA SECAI+  (CY0-001)
@@ -27,162 +28,9 @@ BATCH.append(_SECAI)
 
 
 # ============================================================================
-# 2. COMPTIA SECURITYX  (CAS-005, FORMERLY CASP+)
+# 2. COMPTIA SECURITYX  (CAS-005)
 # ============================================================================
-BATCH.append(dict(
-    slug="comptia-securityx",
-    title="CompTIA SecurityX",
-    title_html='CompTIA SecurityX<br><em>CAS-005 (Expert)</em>',
-    vendor_short="CompTIA", watermark="SecX", crumb_vendor="CompTIA",
-    subtitle="The advanced practitioner certification for security architects and senior engineers \u2014 enterprise security architecture, risk management, governance and integration of emerging technologies.",
-    badges=[("cb-vendor","CompTIA Authorised"),("cb-level","Expert \u00b7 Architecture"),("cb-new","CAS-005 \u00b7 2026"),("cb-hot","DoD 8140 III Approved")],
-    hero_meta=common_meta("5 days / 40 hrs","Instructor-Led + Architecture Studio","On-site \u00b7 Virtual \u00b7 Hybrid",92,"19 May 2026"),
-    hero_img=HERO_IMG,
-    quick_wins=[
-        ("\U0001F3DB\ufe0f","Enterprise architecture","Design layered defence across hybrid, multi-cloud and OT/ICS"),
-        ("\u2696\ufe0f","Governance & risk","Policy, ISO 27001, NIST CSF and supply-chain risk frameworks"),
-        ("\U0001F510","Security engineering","IAM federation, PKI, cryptographic implementation choices"),
-        ("\U0001F4DD","Performance-based depth","CAS-005 is heavy on PBQs \u2014 we drill them harder than anyone")],
-    overview_eyebrow="What this course is",
-    overview_head=("Where security stops","being the SOC."),
-    overview_p1="SecurityX (CAS-005, formerly CASP+) is CompTIA's most advanced practitioner credential \u2014 the cert that proves you can design, govern and integrate security across an entire enterprise, not just operate it from a console.",
-    overview_p2="At Nexperts, SecurityX is delivered in our architecture studio. Each day blends a deep technical session with a real architectural decision \u2014 designing IAM federation across two M&A entities, hardening an OT segment, picking the right crypto for a regulated workload, building a third-party risk register.",
-    overview_quote="SecurityX is not a 'study harder' cert. It is a 'think harder' cert. The exam wants you to design \u2014 not recall \u2014 controls that hold up at audit.",
-    overview_p3="The 2026 SecurityX (CAS-005) update doubled down on cloud-native security, supply-chain risk, AI/ML security overlays and OT/ICS integration. We cover all four with hands-on architectural decisions.",
-    who_for=[
-        ("\U0001F3DB\ufe0f","Senior security engineers","5+ years in security ready to step up to architecture and senior-engineering roles."),
-        ("\U0001F510","Security architects","Already designing controls, want the formal expert credential and the architectural toolkit."),
-        ("\U0001F4BC","Security managers","Owning security outcomes for a business unit. SecurityX sharpens the architectural lens."),
-        ("\U0001F4DA","CISO-track candidates","On the path to leadership. SecurityX + CISM or CISSP is the strongest mid-career duo."),
-        ("\U0001F31F","Security+ / CySA+ veterans","Several years of operational experience. SecurityX is the senior-level next step."),
-        ("\U0001F308","DoD / federal contractors","SecurityX is approved under DoD 8140 III \u2014 mandatory in many federal and contractor roles.")],
-    prereqs=[
-        "10 years general IT experience with 5 years in security (CompTIA recommendation)",
-        "CompTIA Security+ and CySA+ or PenTest+ strongly advised",
-        "Working knowledge of cloud (AWS / Azure) and on-prem environments",
-        "Comfortable with risk frameworks (NIST, ISO 27001) at conceptual level"],
-    prereqs_note="Don't meet the experience bar yet? Ask about our CySA+ \u2192 SecurityX bridge programme.",
-    curriculum_eyebrow="Course Curriculum",
-    curriculum_head=("Four domains.","One architect's toolkit."),
-    curriculum_intro="SecurityX is structured into Governance / Risk / Compliance, Security Architecture, Security Engineering, and Security Operations. We deliver in architectural-decision order, so each module ends with a real design exercise.",
-    modules=[
-        ("01","Governance, Risk & Compliance",[
-            "Risk methodologies \u2014 quantitative and qualitative",
-            "Policy, standards, procedures and guidelines hierarchy",
-            "Supply-chain risk management and vendor assessments",
-            "Privacy frameworks \u2014 GDPR, PDPA, CCPA mapping",
-            "Compliance frameworks \u2014 ISO 27001, NIST CSF, PCI DSS",
-            "Lab: Build a third-party risk register for 12 vendors"]),
-        ("02","Security Architecture",[
-            "Layered enterprise architecture \u2014 defence in depth",
-            "Cloud architectures \u2014 IaaS, PaaS, SaaS, hybrid, multi-cloud",
-            "Zero Trust architectures \u2014 ZTNA, micro-segmentation",
-            "OT / ICS / SCADA architectural overlay",
-            "Software architecture security \u2014 secure SDLC integration",
-            "Lab: Design a Zero Trust overlay for a 3-region enterprise"]),
-        ("03","Security Engineering & Cryptography",[
-            "Identity federation \u2014 SAML, OIDC, OAuth 2.1",
-            "PKI design \u2014 hierarchies, key rotation, HSMs",
-            "Cryptographic implementation choices \u2014 in-flight, at-rest",
-            "Hardware roots of trust and TPM-based attestation",
-            "Quantum-resistant cryptography readiness planning",
-            "Lab: Replace legacy PKI with a modern hierarchy"]),
-        ("04","Security Operations & Incident Response",[
-            "Threat-intelligence integration into operations",
-            "Incident response playbooks \u2014 design and exercise",
-            "Digital forensics readiness and chain of custody",
-            "Vulnerability management at enterprise scale",
-            "Threat-hunting framework integration",
-            "Lab: Tabletop a multi-region ransomware incident"])],
-    labs_eyebrow="Hands-On Architecture Studio",
-    labs_head=("9 design sessions.","Real enterprise scenarios."),
-    labs_intro="SecurityX labs are architectural decision sessions. You receive a real-world brief, deliver a design under timer, and defend it in a peer-review session led by the instructor.",
-    labs=[
-        ("01","Third-Party Risk Register","Build a third-party risk register for 12 vendors with realistic supply-chain exposure.","lt-recon","GRC"),
-        ("02","Zero Trust Overlay","Design a Zero Trust overlay for an enterprise spanning HQ + 4 regions + cloud.","lt-defend","Architecture"),
-        ("03","Cloud Migration Risk Review","Review a cloud-migration plan. Identify the security risks. Propose mitigations.","lt-recon","Cloud"),
-        ("04","OT Network Segmentation","Design segmentation for a manufacturing OT/ICS environment with Purdue-model overlay.","lt-defend","OT"),
-        ("05","Identity Federation Design","Design federated SSO for a post-merger entity with two legacy directories.","lt-recon","Identity"),
-        ("06","PKI Modernisation","Replace a legacy 2010-era PKI with a modern hierarchy and quantum-readiness path.","lt-defend","Crypto"),
-        ("07","Crypto Implementation Choice","Pick crypto suites for 5 workloads (regulated finance, OT, web, mobile, archive).","lt-attack","Crypto"),
-        ("08","Ransomware Tabletop","Lead a 90-minute tabletop on a multi-region ransomware incident with executive press loop.","lt-forensic","IR"),
-        ("09","Architecture Review Board","Defend your portfolio of designs in a peer architecture-review board.","lt-defend","Review")],
-    labs_footer="+ 11 micro-tasks. All architectural designs reviewed and annotated by the instructor.",
-    exam_eyebrow="Exam Information",
-    exam_head=("One exam.","Loaded with PBQs."),
-    exam_intro="SecurityX (CAS-005) is up to 90 questions over 165 minutes. The exam is dense with performance-based questions and multi-step scenarios that require architectural decision-making, not recall.",
-    exam_main=dict(name="CompTIA SecurityX (CAS-005) Exam",rows=[
-        ("Questions","Up to 90 (heavy PBQ + scenario)"),
-        ("Duration","165 minutes"),
-        ("Passing score",'<span class="pass-highlight">Pass / Fail (no scaled score)</span>'),
-        ("Format","Pearson VUE / Online proctored"),
-        ("Validity","3 years (CE renewal)"),
-        ("Industry avg pass rate",'<span class="fail-note">~64% first attempt</span>'),
-        ("Nexperts pass rate",'<span class="pass-highlight">92% first attempt</span>')]),
-    exam_optional=dict(name="Architectural Decision Drill",rows=[
-        ("Drill length","6-hour structured drill"),
-        ("Format","Whiteboard \u2014 you design, peers review"),
-        ("Items practised","20 architectural decisions"),
-        ("Common gotchas","Choosing 'good' over 'best' in trade-off questions"),
-        ("Strategy","Read the constraints before the technologies"),
-        ("Outcome","Decision-question score uplift averages +24%"),
-        ("Walkthrough","Past PBQ archive provided")]),
-    mock_title="Our 3-Mock Programme",
-    mock_programme=[
-        ("01","Diagnostic Mock","End of day 1. Maps weak knowledge areas. Average score: 54%."),
-        ("02","PBQ-Heavy Mock","Mid-course. 60% PBQs and architectural scenarios. Average score: 70%."),
-        ("03","Final Clearance","Full timed simulation. Pass-grade clearance before booking. Average score: 82%.")],
-    pass_rate=92,
-    pass_head_html='92% of our SecurityX candidates<br>pass <em>on first attempt.</em>',
-    pass_intro="SecurityX has the toughest content of any CompTIA cert. The global first-attempt rate sits around 64%. We hit 92% by spending two-thirds of class time on architectural decision-making, not slide review.",
-    pass_pills=["Architecture studio","20 design drills","92% first attempt","DoD 8140 III approved"],
-    pass_compare=[
-        ("Industry average: ~64%","Most candidates revise the technology stack but never practise architectural decision-making under timer. The exam asks them to weigh trade-offs in 60 seconds, and they freeze."),
-        ("Nexperts: 92%","We run an architecture studio. You design under timer. You defend under peer review. By exam day, decision-making feels routine.")],
-    next_eyebrow="Your Senior-Security Path",
-    next_head=("SecurityX is the senior","practitioner credential."),
-    next_steps_intro="SecurityX stacks with CISM or CISSP for the management lens, or pivots into specialty paths in cloud security (CCSP) or AI security (SecAI+).",
-    next_steps=[
-        ("Before this","Security+ + CySA+ + experience","SecurityX assumes 5+ years in security. You'll have the foundations.","View CySA+ \u2192"),
-        ("You are here","CompTIA SecurityX","Vendor-neutral expert practitioner credential \u2014 architecture, governance, engineering and operations.","Currently viewing \u2192"),
-        ("Recommended next","CISM, CISSP or CCSP","CISM or CISSP for security leadership; CCSP for cloud-security depth.","View CISM \u2192")],
-    path_name="security architect",
-    path_chips=[("Security+","prev"),("CySA+","prev"),("SecurityX","you"),("CISM","next"),("CISSP","prev")],
-    salary_html='Expected salary range after SecurityX: <strong style="color:#86efac">RM 14,000 \u2013 RM 22,000/month</strong> for senior security architect and lead security engineer roles.',
-    reviews_eyebrow="Student Reviews",
-    reviews_head=("What our SecurityX","graduates say."),
-    reviews_summary=("4.7",80,17,3,84),
-    reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","Toughest CompTIA cert by a mile, and Nexperts treats it that way. The architecture studio approach is genuinely the best cert prep I've experienced.","rav-b","DR","Daniel Rajan","Lead Security Engineer \u00b7 Maybank","\u2713 Passed first attempt"),
-        ("\u2605\u2605\u2605\u2605\u2605","Came in as a Security+ holder with 6 years experience. SecurityX showed me how much I'd been operating tactically without the architectural lens. Career-defining course.","rav-m","NA","Nor Aishah","Senior Security Architect \u00b7 PETRONAS Digital","\u2713 Passed first attempt"),
-        ("\u2605\u2605\u2605\u2605","The OT/ICS segmentation lab was the highlight. Most security courses ignore OT completely. We took the Purdue-model patterns straight back to my company's manufacturing arm.","rav-g","KW","Khairil Wan","Security Manager \u00b7 Sime Darby Plantation","\u2713 Passed first attempt"),
-        ("\u2605\u2605\u2605\u2605\u2605","Mock-3 simulation was harder than the real exam. The architecture review board peer session was uncomfortable in the best possible way. Cleared the exam first attempt.","rav-a","BH","Brendan Heng","Cybersecurity Architect \u00b7 IHH Healthcare","\u2713 Passed first attempt")],
-    price="RM 6,300", price_orig="RM 7,000", price_save="Save 10%",
-    price_note="Per person \u00b7 Includes architecture studio, courseware",
-    sidebar_meta=[
-        ("Duration","5 days / 40 hrs"),
-        ("Next intake","19 May 2026"),
-        ("Format","On-site \u00b7 Hybrid \u00b7 Virtual"),
-        ("Level","Expert"),
-        ("Language","English"),
-        ("Cert body","CompTIA"),
-        ("Exam",'<span class="smeta-badge">Not included</span>')],
-    whats_included=[
-        "CompTIA SecurityX (CAS-005) official courseware",
-        "Exam fee not included — arrange separately",
-        "Architecture studio access (90 days)",
-        "3 timed mock exams + decision drill",
-        "Reference architecture pattern library",
-        "Risk register and audit templates",
-        "Post-course instructor access (30 days)",
-        "CompTIA digital badge via Credly"],
-    verify_items=[
-        "Verifiable on CompTIA Marketplace",
-        "Digital badge via Credly",
-        "ANSI / ISO 17024 accredited \u00b7 DoD 8140 III approved",
-        "LinkedIn certificate integration"],
-    guarantee_text="Follow our programme and clear the mock threshold before booking. Dedicated exam coaching and instructor support included.",
-))
+BATCH.append(_SECURITYX)
 
 
 # ============================================================================

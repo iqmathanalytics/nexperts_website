@@ -93,6 +93,8 @@
       "ai marketing generative ai content campaigns audience research brand marketing essentials",
     "comptia-secai-plus":
       "comptia secai+ secai cy0-001 ai security llm cybersecurity governance threat detection automation",
+    "comptia-securityx":
+      "comptia securityx cas-005 casp+ enterprise security architecture engineering hybrid cloud governance",
     coasp:
       "offensive ai security coasp prompt injection llm agentic adversarial ec-council 312-52",
     "cc-certified-in-cybersecurity":
