@@ -57,7 +57,10 @@ STATIC_PAGES = [
     "blog/cybersecurity-courses-malaysia-students.html",
     "blog/how-to-become-ethical-hacker-malaysia.html",
     "blog/capm-vs-pmp-malaysia.html",
+    "blog/ccna-vs-ccnp-malaysia.html",
+    "blog/ceh-certification-cost-malaysia.html",
     "blog/how-to-become-a-data-analyst-in-malaysia.html",
+    "blog/isc2-cc-exam-guide.html",
 ]
 
 ROOT_PAGES_HOME = ["index.html"]

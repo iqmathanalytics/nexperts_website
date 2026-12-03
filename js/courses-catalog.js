@@ -91,6 +91,8 @@
     "claude-ai-productivity-90-minutes": "ai claude automation workplace",
     "comptia-ai-for-marketing-essentials":
       "ai marketing generative ai content campaigns audience research brand marketing essentials",
+    "comptia-secai-plus":
+      "comptia secai+ secai cy0-001 ai security llm cybersecurity governance threat detection automation",
     coasp:
       "offensive ai security coasp prompt injection llm agentic adversarial ec-council 312-52",
     "cc-certified-in-cybersecurity":

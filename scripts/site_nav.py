@@ -65,8 +65,20 @@ ADDON_SECTIONS: list[tuple[str, list[tuple[str, str]]]] = [
                 "/blog/capm-vs-pmp-malaysia",
             ),
             (
+                "CCNA vs CCNP in Malaysia",
+                "/blog/ccna-vs-ccnp-malaysia",
+            ),
+            (
+                "CEH Certification Cost in Malaysia",
+                "/blog/ceh-certification-cost-malaysia",
+            ),
+            (
                 "Become a Data Analyst in Malaysia",
                 "/blog/how-to-become-a-data-analyst-in-malaysia",
+            ),
+            (
+                "ISC2 CC Exam Guide 2026",
+                "/blog/isc2-cc-exam-guide",
             ),
         ],
     ),

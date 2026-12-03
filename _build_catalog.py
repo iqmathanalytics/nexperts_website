@@ -250,12 +250,12 @@ CARDS = [
     ("comptia","cert","CompTIA","Cert","CompTIA Linux+",             "Linux administration for cloud, security and operational environments.","Intermediate",    4.8,138,6420),
     ("comptia","cert","CompTIA","Cert","CompTIA Cloud+",             "Vendor-neutral cloud infrastructure, security and automation cert.","Intermediate",        4.7,112,4960),
     ("comptia","cert","CompTIA","Cert","CompTIA Tech+",              "Digital literacy and tech fundamentals for any business professional.","Entry",            4.8,156,8240),
-    ("comptia","spec","CompTIA","New 2026","CompTIA SecAI+",         "Secure and govern AI in cybersecurity operations. First cert of its kind.","Intermediate", 4.9,46, 1840),
+    ("comptia","spec","CompTIA","AI 2027","CompTIA SecAI+",         "AI cybersecurity — secure AI systems, LLM threats, SOC automation and AI governance (CY0-001).","Intermediate", 4.9,46, 1840),
     ("comptia","skill","CompTIA","AI 2026","CompTIA AI for Marketing Essentials","Apply generative AI to campaign planning, audience research, content and marketing analysis.","Beginner",4.8,12,420),
 
     # ---- EC-Council ----
     ("eccouncil","cert","EC-Council","Cert","CEH v13 AI",            "Certified Ethical Hacker \u2014 flagship offensive security cert, AI-integrated.","Intermediate", 4.9,612,24180),
-    ("eccouncil","cert","EC-Council","AI 2027","Certified Offensive AI Security Professional","Authorized AI security assessment and defensive hardening (COASP / 312-52).","Advanced",4.8,18,640),
+    ("eccouncil","cert","EC-Council","AI 2027","Certified Offensive AI Security Professional","5-day COASP training — LLM security, prompt injection, agentic AI risks and AI incident response.","Advanced",4.8,18,640),
     ("eccouncil","cert","EC-Council","Cert","CPENT AI",              "Certified Penetration Testing Professional \u2014 advanced real-world attack labs.","Advanced",   4.8,118,3640),
     ("eccouncil","cert","EC-Council","Cert","CHFI v11",              "Computer Hacking Forensic Investigator \u2014 digital forensics and evidence.","Intermediate",  4.8,94, 4320),
     ("eccouncil","cert","EC-Council","Cert","Certified SOC Analyst (CSA)","SOC operations, threat monitoring, alert triage and incident reporting.","Entry\u2013Mid",4.8,168,9620),

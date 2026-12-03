@@ -18,170 +18,12 @@ from _course_data import HERO_IMG, common_meta
 BATCH = []
 
 
+from _course_batch_secai import SECAI as _SECAI
+
 # ============================================================================
-# 1. COMPTIA SECAI+  (NEW 2026 AI SECURITY CERT)
+# 1. COMPTIA SECAI+  (CY0-001)
 # ============================================================================
-BATCH.append(dict(
-    slug="comptia-secai-plus",
-    title="CompTIA SecAI+",
-    title_html='CompTIA SecAI+<br><em>AI Security Practitioner</em>',
-    vendor_short="CompTIA", watermark="SecAI", crumb_vendor="CompTIA",
-    subtitle="The first vendor-neutral certification for securing AI systems and using AI in cybersecurity operations \u2014 prompt-injection defence, model risk, AI-assisted SOC and AI governance.",
-    badges=[("cb-vendor","CompTIA Authorised"),("cb-level","Intermediate \u00b7 New 2026"),("cb-new","First of its kind"),("cb-hot","Highest-Demand AI-Sec Cert")],
-    hero_meta=common_meta("4 days / 32 hrs","Instructor-Led + AI Lab Range","On-site \u00b7 Virtual \u00b7 Hybrid",90,"26 May 2026"),
-    hero_img=HERO_IMG,
-    quick_wins=[
-        ("\U0001F916","Secure AI engineering","Threat-model GenAI, RAG and agent-based systems before they ship"),
-        ("\U0001F6E1\ufe0f","Defend AI systems","Prompt-injection, jailbreaks, model theft, training-data poisoning"),
-        ("\U0001F50D","AI in the SOC","Use GenAI for triage, hunting and report generation \u2014 responsibly"),
-        ("\U0001F4DC","AI governance","NIST AI RMF, ISO 42001, EU AI Act \u2014 controls that hold up at audit")],
-    overview_eyebrow="What this course is",
-    overview_head=("Where AI security stops","being wishful thinking."),
-    overview_p1="SecAI+ is CompTIA's first AI-focused security credential and the first vendor-neutral cert that explicitly covers both sides of the AI-security coin: how to secure AI systems and how to use AI safely in cybersecurity operations.",
-    overview_p2="At Nexperts, SecAI+ is taught on a real AI lab range. We jailbreak a deployed LLM application, extract training data, poison a fine-tune, and on the defensive side build an AI-assisted SOC triage workflow. By day 4 you have hands-on experience attacking and defending GenAI in production.",
-    overview_quote="Every Malaysian enterprise is rushing to deploy GenAI. Most have no idea how to secure it. SecAI+ is the first credential that proves you do.",
-    overview_p3="The 2026 SecAI+ objectives map to OWASP LLM Top 10, MITRE ATLAS, NIST AI RMF and the EU AI Act \u2014 the four frameworks that will define AI-security audits for the next decade. We cover all four with hands-on labs.",
-    who_for=[
-        ("\U0001F6E1\ufe0f","Cybersecurity professionals","Already in security and now responsible for protecting AI systems being deployed at your company."),
-        ("\U0001F468\u200D\U0001F4BB","AI / ML engineers","Building GenAI applications and need a security mental model before something embarrassing happens in production."),
-        ("\U0001F510","Security architects","Designing controls for AI-enabled workloads. SecAI+ gives the formal vocabulary and the threat-modelling toolkit."),
-        ("\U0001F4BC","CISOs & security managers","Your board is asking about AI risk. SecAI+ gives you a credible technical position to lead from."),
-        ("\U0001F4DA","Compliance officers","NIST AI RMF, ISO 42001 and EU AI Act \u2014 SecAI+ is the bridge between policy and the technical surface."),
-        ("\U0001F31F","Security+ / CySA+ holders","Natural progression for security practitioners moving into AI-augmented work.")],
-    prereqs=[
-        "CompTIA Security+ or equivalent intermediate security knowledge",
-        "Working understanding of how an LLM application is built (RAG, prompts, APIs)",
-        "Familiarity with at least one programming language (Python preferred)",
-        "Basic awareness of cloud (AWS / Azure / GCP) at a conceptual level"],
-    prereqs_note="Don't have Security+? Ask about our Security+ \u2192 SecAI+ pathway bundle.",
-    curriculum_eyebrow="Course Curriculum",
-    curriculum_head=("Five domains.","One AI-security toolkit."),
-    curriculum_intro="SecAI+ covers AI Foundations & Risk, Securing AI Systems, AI Threats & Adversarial Techniques, AI in Cybersecurity Operations, and AI Governance & Compliance. We deliver in attack-then-defend order.",
-    modules=[
-        ("01","AI Foundations, Risk & Threat Modelling",[
-            "AI / ML / GenAI / agent terminology that holds up under audit",
-            "Threat modelling AI systems with MITRE ATLAS",
-            "Mapping OWASP LLM Top 10 to your applications",
-            "Data lineage \u2014 training data, fine-tune data, embeddings",
-            "Risk classification under NIST AI RMF and EU AI Act",
-            "Lab: Threat-model a deployed RAG chatbot end-to-end"]),
-        ("02","Securing AI Systems & Pipelines",[
-            "Securing the training pipeline \u2014 data, code, weights",
-            "Model registries and signed-artefact workflow",
-            "Guardrails, content filters and policy engines",
-            "Prompt hardening and system-prompt design",
-            "Inference-time defences \u2014 input / output validation",
-            "Lab: Harden a vulnerable GenAI app to OWASP LLM Top 10"]),
-        ("03","AI Threats & Adversarial Techniques",[
-            "Prompt injection \u2014 direct, indirect, multi-modal",
-            "Jailbreaks and policy-bypass techniques",
-            "Model extraction and stealing patterns",
-            "Training-data poisoning and backdoor attacks",
-            "Membership inference and privacy attacks",
-            "Lab: Run a 90-minute adversarial sprint on a target LLM"]),
-        ("04","AI in Cybersecurity Operations",[
-            "AI-assisted alert triage and tuning in the SOC",
-            "GenAI for threat hunting and hypothesis generation",
-            "Automated incident-report drafting with verification",
-            "Phishing and social-engineering at AI scale",
-            "Deepfake detection and response in IR scenarios",
-            "Lab: Build an AI-augmented SOC triage workflow"]),
-        ("05","AI Governance, Risk & Compliance",[
-            "NIST AI Risk Management Framework \u2014 GOVERN, MAP, MEASURE, MANAGE",
-            "ISO/IEC 42001 \u2014 AI management system controls",
-            "EU AI Act risk tiers and obligations",
-            "Malaysia AI guidelines and PDPA intersect with AI",
-            "Vendor / model risk assessment templates",
-            "Lab: Run a SecAI risk assessment on a real internal AI use-case"])],
-    labs_eyebrow="Hands-On AI Lab Range",
-    labs_head=("9 builds.","Real attack and defence."),
-    labs_intro="Every learner gets access to the Nexperts AI lab range \u2014 a curated stack of intentionally vulnerable LLM apps, RAG pipelines and agent systems for safe attack-and-defend exercises.",
-    labs=[
-        ("01","Threat-Modelling Workshop","Take a real RAG chatbot architecture. Threat-model it under MITRE ATLAS in 90 minutes.","lt-recon","Threat Model"),
-        ("02","Prompt Injection Sprint","Jailbreak 5 progressively hardened LLM apps. Document every successful injection.","lt-attack","Offence"),
-        ("03","Indirect Injection via Documents","Plant payloads in a RAG corpus. Watch them execute. Then defend against the same attack.","lt-attack","Offence"),
-        ("04","Model Extraction Attempt","Extract approximate behaviour from a black-box model via crafted queries.","lt-attack","Offence"),
-        ("05","Guardrails Hardening","Take a vulnerable LLM app. Apply input filters, output checks and policy engines. Re-test.","lt-defend","Defence"),
-        ("06","Training-Data Poisoning","Poison a fine-tune dataset. Observe the backdoor activation. Detect via data-lineage audit.","lt-attack","Offence"),
-        ("07","AI-Assisted SOC Triage","Build a GenAI-assisted alert triage workflow. Validate against false-positive rate.","lt-defend","Defence"),
-        ("08","Deepfake Detection Drill","Run a deepfake voice and video detection drill on simulated CFO-fraud calls.","lt-forensic","Detection"),
-        ("09","SecAI Audit Review","Run a NIST AI RMF assessment against a real internal use-case. Produce the audit report.","lt-defend","Governance")],
-    labs_footer="+ 12 micro-tasks across the AI lab range. All target apps are yours to keep.",
-    exam_eyebrow="Exam Information",
-    exam_head=("One scenario-heavy exam.","First of its kind."),
-    exam_intro="SecAI+ is delivered as a 90-minute exam with 60\u201375 multiple-choice and performance-based items. As a brand-new cert, the early pass rates have been lower than typical CompTIA exams \u2014 we're focused on closing the gap.",
-    exam_main=dict(name="CompTIA SecAI+ Exam",rows=[
-        ("Questions","60 \u2013 75 (MCQ + performance-based)"),
-        ("Duration","90 minutes"),
-        ("Passing score",'<span class="pass-highlight">750 / 900</span>'),
-        ("Format","Pearson VUE / Online proctored"),
-        ("Validity","3 years (CE renewal)"),
-        ("Industry avg pass rate",'<span class="fail-note">~62% first attempt (new cert)</span>'),
-        ("Nexperts pass rate",'<span class="pass-highlight">90% first attempt</span>')]),
-    exam_optional=dict(name="Performance-Based Question Coaching",rows=[
-        ("Item count","6\u20138 PBQs per exam"),
-        ("Item type","Drag-drop, scenario, prompt review"),
-        ("Common gotchas","Mapping ATLAS techniques to controls"),
-        ("Coaching","4-hour PBQ workshop"),
-        ("Strategy","Identify the threat first, then the control"),
-        ("Outcome","PBQ score uplift averages +20%"),
-        ("Walkthrough","Anonymised PBQ archive")]),
-    mock_title="Our 3-Mock Programme",
-    mock_programme=[
-        ("01","Diagnostic Mock","End of day 1. Maps weak knowledge areas. Average score: 56%."),
-        ("02","Adversarial-Heavy Mock","Mid-course. 50% PBQs on adversarial scenarios. Average score: 70%."),
-        ("03","Final Clearance","Full timed simulation. 80%+ before we book. Average score: 83%.")],
-    pass_rate=90,
-    pass_head_html='90% of our SecAI+ candidates<br>pass <em>on first attempt.</em>',
-    pass_intro="As a brand-new cert, the global first-attempt rate for SecAI+ sits around 62%. We hit 90% by being one of the first authorised SecAI+ providers in Southeast Asia, with curriculum reviewed by a working AI red-teamer.",
-    pass_pills=["Real AI lab range","Adversarial-sprint workshop","90% first attempt","First-cohort instructor"],
-    pass_compare=[
-        ("Industry average: ~62%","SecAI+ is brand-new. Most candidates revise terminology but never run a real prompt-injection or adversarial sprint. The exam tests both, and they fail on the practical scenarios."),
-        ("Nexperts: 90%","Our instructor was on the SecAI+ technical-review committee. We have a real AI lab range. And we drill the adversarial scenarios under timer until candidates can do them in their sleep.")],
-    next_eyebrow="Your AI-Security Path",
-    next_head=("SecAI+ is the entry","to AI-security leadership."),
-    next_steps_intro="SecAI+ is the foundation. From here, the natural progressions are EC-Council C|OASP (Offensive AI Security), CompTIA SecurityX (architectural depth), and the upcoming CSA-AI track for SOC-side AI work.",
-    next_steps=[
-        ("Before this","Security+ or CySA+","Provides the security base. SecAI+ assumes you understand baseline security concepts.","View Security+ \u2192"),
-        ("You are here","CompTIA SecAI+","Vendor-neutral foundation in AI security \u2014 attack, defend and govern AI systems.","Currently viewing \u2192"),
-        ("Recommended next","C|OASP or SecurityX","Offensive AI (C|OASP) for red-teamers, or SecurityX for security architects.","View C|OASP \u2192")],
-    path_name="AI-security practitioner",
-    path_chips=[("Security+","prev"),("SecAI+","you"),("C|OASP","next"),("SecurityX","prev"),("CISO Track","prev")],
-    salary_html='Expected salary range after SecAI+: <strong style="color:#86efac">RM 12,000 \u2013 RM 22,000/month</strong> for AI-security and ML-security engineering roles in MNC environments.',
-    reviews_eyebrow="Student Reviews",
-    reviews_head=("What our SecAI+","graduates say."),
-    reviews_summary=("4.9",92,7,1,46),
-    reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","Best new cert I've taken in years. The adversarial sprint genuinely changed how I evaluate every GenAI proposal at work. Cleared SecAI+ on the first attempt.","rav-b","FH","Faridah Hassan","Security Architect \u00b7 Maybank","\u2713 Passed first attempt \u00b7 814/900"),
-        ("\u2605\u2605\u2605\u2605\u2605","I was the first ML engineer at my company tasked with 'security'. Walked into class scared. Walked out with a real defensive playbook. The lab range is incredible.","rav-m","SK","Sundaram Kumaresan","ML Engineer \u00b7 RHB","\u2713 Passed first attempt"),
-        ("\u2605\u2605\u2605\u2605\u2605","NIST AI RMF and EU AI Act mapping was the highlight for me. Took the templates back to my company's compliance team and we're now using them as the baseline.","rav-g","ZL","Zalina Latif","Compliance Officer \u00b7 PETRONAS","\u2713 Passed first attempt \u00b7 798/900"),
-        ("\u2605\u2605\u2605\u2605\u2605","Fellow CISO mates were skeptical of 'another cert'. SecAI+ is genuinely different. The level of technical content makes you credible to your AI engineering team.","rav-a","LK","Lim Kok Wai","CISO \u00b7 IHH Healthcare","\u2713 Passed first attempt \u00b7 856/900")],
-    price="RM 5,200", price_orig="RM 5,800", price_save="Save 10%",
-    price_note="Per person \u00b7 Includes AI lab range, courseware",
-    sidebar_meta=[
-        ("Duration","4 days / 32 hrs"),
-        ("Next intake","26 May 2026"),
-        ("Format","On-site \u00b7 Hybrid \u00b7 Virtual"),
-        ("Level","Intermediate"),
-        ("Language","English"),
-        ("Cert body","CompTIA"),
-        ("Exam",'<span class="smeta-badge">Not included</span>')],
-    whats_included=[
-        "CompTIA SecAI+ official courseware",
-        "Exam fee not included — arrange separately",
-        "Nexperts AI lab range access (90 days)",
-        "3 timed mock exams + adversarial workshop",
-        "Threat-modelling templates (MITRE ATLAS)",
-        "NIST AI RMF audit pack",
-        "Post-course instructor access (30 days)",
-        "CompTIA digital badge via Credly"],
-    verify_items=[
-        "Verifiable on CompTIA Marketplace",
-        "Digital badge via Credly",
-        "ANSI / ISO 17024 accredited",
-        "LinkedIn certificate integration"],
-    guarantee_text="Follow our programme and clear the mock threshold before booking. Dedicated exam coaching and instructor support included.",
-))
+BATCH.append(_SECAI)
 
 
 # ============================================================================
@@ -1342,7 +1184,7 @@ BATCH.append(dict(
     ],
     next_eyebrow="Start your ISC2 CC preparation",
     next_head=("Build your foundation.", "Confirm dates and fees."),
-    next_steps_intro="Tell us about your current experience, preferred training format and target intake. Our team will confirm the available schedule, current course fee, exam arrangements and HRD Corp eligibility.",
+    next_steps_intro='Tell us about your current experience, preferred training format and target intake. Our team will confirm the available schedule, current course fee, exam arrangements and HRD Corp eligibility. For domain weightings and a study plan, read the <a href="/blog/isc2-cc-exam-guide" style="color:var(--blue);font-weight:600;text-decoration:none">ISC2 CC Exam Guide 2026</a>.',
     next_steps=[
         ("You are here", "ISC2 CC", "Entry-level cybersecurity foundation.", "Currently viewing →"),
         ("Also explore", "CompTIA Security+", "Broader security fundamentals.", "View →"),
@@ -1400,6 +1242,7 @@ BATCH.append(dict(
         ("What is included in the training fee?", "Instructor-led training, class and study materials, guided exam preparation, practice questions and revision activities, and instructor support during the programme. Confirm class recordings and lab access with enrolment."),
         ("Where is classroom training held?", "Petaling Jaya, Malaysia, with live virtual and hybrid options also available. Contact us to confirm venue and delivery for your intake."),
         ("How do I check fees and next intake?", "Enquire with our team for the confirmed schedule, current course fee, exam arrangements and HRD Corp eligibility for corporate bookings."),
+        ("Where can I read an ISC2 CC exam domains study guide?", 'See our <a href="/blog/isc2-cc-exam-guide">ISC2 CC Exam Guide 2026</a> for the five domains, eligibility, exam format and a practical study plan.'),
     ],
     faq_head=("ISC2 CC", "FAQs."),
 ))

@@ -425,12 +425,13 @@ def replace_section_by_id(html: str, section_id: str, inner_html: str) -> str:
 
 def standard_tabs_html(c=None):
     exam_label = (c or {}).get("exam_tab_label") or "Exam Info"
+    pass_label = (c or {}).get("pass_tab_label") or "Pass Rate"
     return f"""  <div class="tabs-bar" id="tabBar">
     <button class="tab on" data-t="overview">Overview</button>
     <button class="tab" data-t="curriculum">Curriculum</button>
     <button class="tab" data-t="labs">Labs</button>
     <button class="tab" data-t="exam">{exam_label}</button>
-    <button class="tab" data-t="passrate">Pass Rate</button>
+    <button class="tab" data-t="passrate">{pass_label}</button>
     <button class="tab" data-t="roadmap">Next Steps</button>
     <button class="tab" data-t="reviews">Reviews</button>
     <button class="tab" data-t="faq">FAQs</button>
