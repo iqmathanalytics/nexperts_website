@@ -67,6 +67,11 @@ P1 = {
     "CompTIA SecurityX": "comptia-securityx",
     "CompTIA Linux+": "comptia-linux-plus",
     "CompTIA AI for Marketing Essentials": "comptia-ai-for-marketing-essentials",
+    "CompTIA AI Essentials": "comptia-ai-essentials",
+    "CompTIA AI for Sales Essentials": "comptia-ai-for-sales-essentials",
+    "CompTIA AI Fundamentals": "comptia-ai-fundamentals",
+    "CompTIA DataAI": "comptia-dataai",
+    "CompTIA DataAI (DY0-001)": "comptia-dataai",
     "Certified SOC Analyst (CSA)": "certified-soc-analyst-csa",
     "CCISO": "cciso",
     "CTIA": "ctia",
@@ -251,7 +256,11 @@ CARDS = [
     ("comptia","cert","CompTIA","Cert","CompTIA Cloud+",             "Vendor-neutral cloud infrastructure, security and automation cert.","Intermediate",        4.7,112,4960),
     ("comptia","cert","CompTIA","Cert","CompTIA Tech+",              "Digital literacy and tech fundamentals for any business professional.","Entry",            4.8,156,8240),
     ("comptia","spec","CompTIA","AI 2027","CompTIA SecAI+",         "AI cybersecurity — secure AI systems, LLM threats, SOC automation and AI governance (CY0-001).","Intermediate", 4.9,46, 1840),
+    ("comptia","spec","CompTIA","DY0-001","CompTIA DataAI",          "Advanced data science certification — math, modeling, ML, operations and specialised applications.","Expert", 4.8,22,920),
     ("comptia","skill","CompTIA","AI 2026","CompTIA AI for Marketing Essentials","Apply generative AI to campaign planning, audience research, content and marketing analysis.","Beginner",4.8,12,420),
+    ("comptia","skill","CompTIA","AI 2026","CompTIA AI Essentials","Practical generative AI for everyday workplace tasks — prompting, drafting and responsible use.","Beginner",4.8,10,360),
+    ("comptia","skill","CompTIA","AI 2026","CompTIA AI for Sales Essentials","AI-assisted selling — account research, outreach, discovery and pipeline preparation.","Beginner",4.8,8,280),
+    ("comptia","skill","CompTIA","AI Literacy","CompTIA AI Fundamentals","Foundational AI literacy, prompting, output evaluation and responsible practical application.","Foundational",4.8,14,510),
 
     # ---- EC-Council ----
     ("eccouncil","cert","EC-Council","Cert","CEH v13 AI",            "Certified Ethical Hacker \u2014 flagship offensive security cert, AI-integrated.","Intermediate", 4.9,612,24180),

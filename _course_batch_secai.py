@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """CompTIA SecAI+ (CY0-001) course batch entry."""
-from _course_data import HERO_IMG
+# Inline hero path to avoid circular import via _course_data → phase2b → this module.
+HERO_IMG = "../image/people-taking-part-high-protocol-event.jpg"
 from _course_schema_loader import schema_markup_for_slug
 
 SECAI = dict(
@@ -28,7 +29,7 @@ SECAI = dict(
         ("💻", "Format", "Instructor-Led + Hands-On Labs", None),
         ("🌐", "Delivery", "Classroom · Virtual · Corporate Onsite", None),
         ("📜", "Exam", "CY0-001 (confirm voucher)", None),
-        ("📅", "Next intake", "Contact us", None),
+        ("📅", "Next intake", "25–29 Jan 2027 (tentative)", None),
     ],
     hero_img=HERO_IMG,
     quick_wins=[
@@ -42,7 +43,7 @@ SECAI = dict(
     overview_p1="Companies are increasingly integrating AI into daily operations, from internal chatbots and automated workflows to customer-facing applications. Traditional cybersecurity controls alone may not adequately address the security risks introduced by artificial intelligence.",
     overview_p2="CompTIA SecAI+ (CY0-001) is a vendor-neutral certification for cybersecurity and IT professionals who want to secure AI environments while leveraging AI to strengthen organisational cyber defences. At Nexperts Academy, training focuses on practical AI security — LLMs, machine learning, prompt injection, adversarial AI, data protection, AI-assisted threat detection, security automation and AI governance.",
     overview_quote="SecAI+ bridges cybersecurity and AI — helping professionals understand how AI systems become security risks and how AI can strengthen existing security operations.",
-    overview_p3="Course fee: RM 7,350 per participant. Confirm examination vouchers, package inclusions, applicable SST, corporate group pricing and upcoming training dates with our consultants. HRD Corp claim assistance is available for eligible Malaysian employers, subject to programme and grant requirements.",
+    overview_p3="Malaysia course fee: RM 7,350 per participant (excluding 8% SST). Training only — examination voucher confirmed separately. Regional training fees: USA USD 1,995 · UAE AED 7,500 · UK GBP 1,595. Tentative intakes: 25–29 Jan · 22–26 Feb · 15–19 Mar 2027. Live instructor-led, Mon–Fri, 9:00 AM–5:00 PM local time. Dates are tentative and subject to confirmation. Corporate and private group training available on request.",
     overview_sections=[
         dict(
             eyebrow="What is CompTIA SecAI+ certification?",
@@ -301,10 +302,10 @@ SECAI = dict(
     price="RM 7,350",
     price_orig="",
     price_save="",
-    price_note="Per participant · Confirm SST, exam voucher inclusion and corporate pricing",
+    price_note="Excl. 8% SST · Training only · USA USD 1,995 · UAE AED 7,500 · UK GBP 1,595",
     sidebar_meta=[
         ("Duration", "5 days / 40 hours"),
-        ("Next intake", "Enquire for upcoming dates"),
+        ("Next intake", "25–29 Jan 2027 (tentative)"),
         ("Format", "Online · Classroom · Corporate Onsite"),
         ("Level", "Intermediate – Advanced"),
         ("Language", "English"),
@@ -340,7 +341,7 @@ SECAI = dict(
         ("Is CompTIA SecAI+ internationally recognised?", "CompTIA SecAI+ is a globally available, vendor-neutral certification issued by CompTIA. Its relevance to individual job opportunities depends on employer requirements."),
         ("Is CompTIA SecAI+ training HRDF claimable?", "Eligible Malaysian employers can contact Nexperts Academy for HRD Corp claim assistance, subject to programme eligibility and applicable approval requirements."),
         ("Is online CompTIA SecAI+ training available?", "Yes. Nexperts Academy offers instructor-led virtual training, classroom training and private corporate training options."),
-        ("How much does CompTIA SecAI+ training cost in Malaysia?", "The Nexperts Academy CompTIA SecAI+ training programme is priced at RM 7,350 per participant. Contact our training consultants to confirm examination voucher inclusion, applicable SST and corporate pricing."),
+        ("How much does CompTIA SecAI+ training cost in Malaysia?", "RM 7,350 per participant (excluding 8% SST), for training only. Regional fees: USA USD 1,995 · UAE AED 7,500 · UK GBP 1,595. Confirm voucher inclusion separately."),
         ("Can companies arrange private CompTIA SecAI+ training?", "Yes. Private corporate training can be arranged for cybersecurity teams, SOC teams, IT departments, AI engineers and governance professionals."),
         ("Does this certification replace CompTIA Security+?", "No. SecAI+ is an expansion certification that complements existing cybersecurity credentials. It is designed to extend cybersecurity knowledge into AI-specific security challenges."),
     ],

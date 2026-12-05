@@ -26,9 +26,9 @@ BATCH.append(dict(
     ],
     hero_meta=[
         ("⏱", "Duration", "1 day / 8 hrs", None),
-        ("💻", "Format", "Instructor-Led + Exercises", None),
-        ("🌐", "Delivery", "Classroom · Virtual · Hybrid", None),
-        ("📅", "Next intake", "Contact us", None),
+        ("💻", "Format", "Live Instructor-Led", None),
+        ("🌐", "Delivery", "Classroom · Virtual · Corporate Onsite", None),
+        ("📅", "Next intake", "14 Jan 2027 (tentative)", None),
     ],
     hero_img=HERO_IMG,
     quick_wins=[
@@ -42,7 +42,7 @@ BATCH.append(dict(
     overview_p1="Marketing teams face pressure to produce more content across channels while maintaining quality and measuring results. AI can speed up ideation and drafting, but unverified claims, generic copy and poorly interpreted data can damage trust.",
     overview_p2="At Nexperts Academy, CompTIA AI for Marketing Essentials connects concepts with practical workplace scenarios. Participants work through guided examples, discuss trade-offs and develop reusable methods for applying the skills in their own organisations.",
     overview_quote="A CompTIA learning offering focused on AI-powered content, campaigns and marketing analysis — applied skills rather than a standalone professional IT certification exam.",
-    overview_p3="Official competency recognition depends on the applicable CompTIA course and assessment package. Confirm CompCert licensing, access and award conditions with your training consultant before enrolment.",
+    overview_p3="Malaysia course fee: RM 1,200 per participant (excluding 8% SST). Training only. Regional training fees: USA USD 399 · UAE AED 1,495 · UK GBP 329. Tentative intakes: 14 Jan · 18 Feb · 18 Mar 2027. Live instructor-led, 9:00 AM–5:00 PM local time. Dates are tentative and subject to confirmation. Corporate and private group training available on request. Confirm CompCert licensing with your training consultant before enrolment.",
     who_for=[
         ("📣", "Marketing executives", "Apply AI to campaign planning, briefs and performance analysis with human editorial control."),
         ("📱", "Digital marketers", "Speed up ideation and drafting while keeping brand voice and accuracy checks."),
@@ -159,14 +159,14 @@ BATCH.append(dict(
     reviews=[
         ("★★★★★", "Verified course-specific testimonials will appear here after the first cohorts.", "rav-b", "NX", "Nexperts", "Academy", "✓ Pending"),
     ],
-    price="Contact for fee",
+    price="RM 1,200",
     price_orig="",
     price_save="",
-    price_note="Contact us for current pricing · Confirm SST and CompTIA package inclusions",
+    price_note="Excl. 8% SST · Training only · USA USD 399 · UAE AED 1,495 · UK GBP 329",
     sidebar_meta=[
         ("Duration", "1 day / 8 hrs"),
-        ("Next intake", "Contact us"),
-        ("Format", "Classroom · Virtual · Hybrid"),
+        ("Next intake", "14 Jan 2027 (tentative)"),
+        ("Format", "Live Instructor-Led"),
         ("Level", "Beginner"),
         ("Language", "English"),
         ("Provider", "CompTIA"),
@@ -184,12 +184,12 @@ BATCH.append(dict(
         ("What is CompTIA AI for Marketing Essentials?", "Apply generative AI to campaign planning, audience research, content development and marketing performance analysis while protecting brand consistency, accuracy and responsible data use."),
         ("Who should attend?", "Marketing executives, digital marketers, social media managers, content creators, brand and communications teams, and business owners."),
         ("What are the prerequisites?", "No programming required. Basic marketing and social media familiarity is helpful."),
-        ("What is the training duration?", "1 day / 8 hours (proposed instructor-led workshop). Confirm delivery mode at enrolment."),
+        ("What is the training duration?", "1 day / 8 hours. Live instructor-led training, 9:00 AM–5:00 PM local time."),
         ("What does the assessment involve?", "Course-level, problem-based competency assessment. Official CompCert eligibility and access must be confirmed with the licensed package."),
         ("Are practical exercises included?", "Yes. Guided exercises use approved generative AI tools and sample campaign analytics spreadsheets; image tools may be demonstrated subject to access."),
         ("Is online training available?", "Contact our consultants to confirm virtual and classroom availability."),
         ("Is HRD Corp claimable?", "Claim assistance is subject to employer and programme eligibility and approval."),
-        ("What is the course fee?", "Contact us for pricing. Confirm SST and package inclusions before booking."),
+        ("What is the course fee?", "RM 1,200 per participant in Malaysia (excluding 8% SST), for training only. Regional fees: USA USD 399 · UAE AED 1,495 · UK GBP 329."),
         ("Can my company arrange private training?", "Yes. Contact our training team to discuss group delivery and requirements."),
         ("Will I learn TikTok and Instagram content creation?", "The workshop includes social hooks, captions and channel-specific content planning; it is not a platform advertising certification."),
         ("Will AI run my ads automatically?", "No. The focus is campaign preparation, creative testing and analysis; live ad account integration is not included."),
@@ -200,6 +200,12 @@ BATCH.append(dict(
 
 from _course_batch_coasp import COASP as _COASP
 BATCH.append(_COASP)
+
+from _course_batch_comptia_ai_trio import BATCH as _COMPTIA_AI_TRIO
+BATCH.extend(_COMPTIA_AI_TRIO)
+
+from _course_batch_dataai import DATAAI as _DATAAI
+BATCH.append(_DATAAI)
 
 
 BATCH.append(dict(

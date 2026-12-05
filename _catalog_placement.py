@@ -94,6 +94,9 @@ SKILL_REMAP: dict[str, tuple[str, str, tuple[str, ...], str | None]] = {
     ),
     "AI Workflow Automation (No-Code)": ("nonvendor", "Non-Vendor", ("skill", "ai"), "AI 2026"),
     "CompTIA AI for Marketing Essentials": ("comptia", "CompTIA", ("skill", "ai"), "AI 2026"),
+    "CompTIA AI Essentials": ("comptia", "CompTIA", ("skill", "ai"), "AI 2026"),
+    "CompTIA AI for Sales Essentials": ("comptia", "CompTIA", ("skill", "ai"), "AI 2026"),
+    "CompTIA AI Fundamentals": ("comptia", "CompTIA", ("skill", "ai"), "AI Literacy"),
     "Certified Offensive AI Security Professional": ("eccouncil", "EC-Council", ("cert", "ai"), "AI 2027"),
     "COASP": ("eccouncil", "EC-Council", ("cert", "ai"), "AI 2027"),
     "AI Fundamentals": ("nonvendor", "Non-Vendor", ("skill", "ai"), "AI 2026"),
@@ -119,6 +122,7 @@ AI_VENDOR_CERT_EXTRA: dict[str, tuple[str, ...]] = {
     "AI-102: Azure AI Engineer": ("ai", "skill"),
     "AWS Machine Learning Specialty": ("ai", "skill"),
     "CompTIA SecAI+": ("ai", "skill"),
+    "CompTIA DataAI": ("ai", "skill"),
     "CPENT AI": ("ai", "skill"),
     "Cloud Digital Leader": ("ai", "skill"),
 }

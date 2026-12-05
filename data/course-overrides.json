@@ -1,6 +1,35 @@
 {
   "version": 2,
-  "courses": {},
+  "courses": {
+    "comptia-dataai": {
+      "price_uk": "£1,595",
+      "price_dubai": "AED 7,500"
+    },
+    "comptia-securityx": {
+      "price_uk": "£1,795",
+      "price_dubai": "AED 8,200"
+    },
+    "comptia-secai-plus": {
+      "price_uk": "£1,595",
+      "price_dubai": "AED 7,500"
+    },
+    "comptia-ai-essentials": {
+      "price_uk": "£249",
+      "price_dubai": "AED 1,095"
+    },
+    "comptia-ai-for-sales-essentials": {
+      "price_uk": "£329",
+      "price_dubai": "AED 1,495"
+    },
+    "comptia-ai-for-marketing-essentials": {
+      "price_uk": "£329",
+      "price_dubai": "AED 1,495"
+    },
+    "comptia-ai-fundamentals": {
+      "price_uk": "£899",
+      "price_dubai": "AED 3,995"
+    }
+  },
   "card_order": {},
   "brand_order": null,
   "custom_brands": {},
@@ -11,14 +40,18 @@
     "regions": {
       "my": {
         "label": "Malaysia",
-        "countries": ["MY"],
+        "countries": [
+          "MY"
+        ],
         "currency": "MYR",
         "symbol": "RM",
         "rate_from_myr": 1
       },
       "uk": {
         "label": "United Kingdom",
-        "countries": ["GB"],
+        "countries": [
+          "GB"
+        ],
         "currency": "GBP",
         "symbol": "£",
         "rate_from_myr": 0.18,
@@ -26,7 +59,9 @@
       },
       "dubai": {
         "label": "Dubai / UAE",
-        "countries": ["AE"],
+        "countries": [
+          "AE"
+        ],
         "currency": "AED",
         "symbol": "AED",
         "rate_from_myr": 0.85,
@@ -34,7 +69,9 @@
       },
       "india": {
         "label": "India",
-        "countries": ["IN"],
+        "countries": [
+          "IN"
+        ],
         "currency": "INR",
         "symbol": "₹",
         "rate_from_myr": 20,

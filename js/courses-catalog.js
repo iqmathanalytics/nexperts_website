@@ -91,10 +91,18 @@
     "claude-ai-productivity-90-minutes": "ai claude automation workplace",
     "comptia-ai-for-marketing-essentials":
       "ai marketing generative ai content campaigns audience research brand marketing essentials",
+    "comptia-ai-essentials":
+      "comptia ai essentials workplace generative ai prompting drafting responsible use every employee",
+    "comptia-ai-for-sales-essentials":
+      "comptia ai for sales essentials selling prospect research outreach discovery pipeline crm",
+    "comptia-ai-fundamentals":
+      "comptia ai fundamentals literacy prompting evaluation responsible ai education workplace",
     "comptia-secai-plus":
       "comptia secai+ secai cy0-001 ai security llm cybersecurity governance threat detection automation",
     "comptia-securityx":
       "comptia securityx cas-005 casp+ enterprise security architecture engineering hybrid cloud governance",
+    "comptia-dataai":
+      "comptia dataai datax dy0-001 data science machine learning modeling statistics mlops",
     coasp:
       "offensive ai security coasp prompt injection llm agentic adversarial ec-council 312-52",
     "cc-certified-in-cybersecurity":
