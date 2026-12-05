@@ -80,6 +80,10 @@ ADDON_SECTIONS: list[tuple[str, list[tuple[str, str]]]] = [
                 "ISC2 CC Exam Guide 2026",
                 "/blog/isc2-cc-exam-guide",
             ),
+            (
+                "CEH vs CompTIA Security+",
+                "/blog/ceh-vs-comptia-security-plus",
+            ),
         ],
     ),
     (

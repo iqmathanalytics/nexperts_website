@@ -61,6 +61,7 @@ STATIC_PAGES = [
     "blog/ceh-certification-cost-malaysia.html",
     "blog/how-to-become-a-data-analyst-in-malaysia.html",
     "blog/isc2-cc-exam-guide.html",
+    "blog/ceh-vs-comptia-security-plus.html",
 ]
 
 ROOT_PAGES_HOME = ["index.html"]
