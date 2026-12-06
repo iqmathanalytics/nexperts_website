@@ -202,6 +202,8 @@
     "eccouncil": [
       "ceh",
       "coasp",
+      "caiga",
+      "caipm",
       "cpent-ai",
       "chfi-v11",
       "certified-soc-analyst-csa",
@@ -780,6 +782,54 @@
       "duration": "5 days / 40 hrs",
       "next_intake": "18–22 Jan 2027",
       "price": "RM 9,240",
+      "price_original": "",
+      "price_save": ""
+    },
+    {
+      "slug": "caiga",
+      "brand": "eccouncil",
+      "category": "cert",
+      "categories": [
+        "cert",
+        "ai"
+      ],
+      "is_ai": true,
+      "vendor": "EC-Council",
+      "badge": "AI 2027",
+      "name": "Certified AI Governance Auditor",
+      "description": "Evidence-based AI governance auditing across controls, assurance and multi-standard methodology.",
+      "level": "Advanced",
+      "rating": 4.8,
+      "reviews": 12,
+      "enrolled": 480,
+      "has_detail_page": true,
+      "duration": "5 days / 40 hours",
+      "next_intake": "11–15 Jan 2027 (tentative)",
+      "price": "RM 7,900",
+      "price_original": "",
+      "price_save": ""
+    },
+    {
+      "slug": "caipm",
+      "brand": "eccouncil",
+      "category": "cert",
+      "categories": [
+        "cert",
+        "ai"
+      ],
+      "is_ai": true,
+      "vendor": "EC-Council",
+      "badge": "AI 2027",
+      "name": "Certified AI Program Manager",
+      "description": "Business-led AI adoption, roadmaps, governance guardrails and measurable transformation value.",
+      "level": "Intermediate",
+      "rating": 4.8,
+      "reviews": 10,
+      "enrolled": 420,
+      "has_detail_page": true,
+      "duration": "3 days / 24 hours",
+      "next_intake": "11–13 Jan 2027 (tentative)",
+      "price": "RM 4,900",
       "price_original": "",
       "price_save": ""
     },

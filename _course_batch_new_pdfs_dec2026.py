@@ -207,6 +207,9 @@ BATCH.extend(_COMPTIA_AI_TRIO)
 from _course_batch_dataai import DATAAI as _DATAAI
 BATCH.append(_DATAAI)
 
+from _course_batch_eccouncil_cai import BATCH as _EC_CAI
+BATCH.extend(_EC_CAI)
+
 
 BATCH.append(dict(
     slug="agentic-ai-engineering-5-day",

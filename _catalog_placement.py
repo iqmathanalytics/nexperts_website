@@ -99,6 +99,10 @@ SKILL_REMAP: dict[str, tuple[str, str, tuple[str, ...], str | None]] = {
     "CompTIA AI Fundamentals": ("comptia", "CompTIA", ("skill", "ai"), "AI Literacy"),
     "Certified Offensive AI Security Professional": ("eccouncil", "EC-Council", ("cert", "ai"), "AI 2027"),
     "COASP": ("eccouncil", "EC-Council", ("cert", "ai"), "AI 2027"),
+    "Certified AI Governance Auditor": ("eccouncil", "EC-Council", ("cert", "ai"), "AI 2027"),
+    "CAIGA": ("eccouncil", "EC-Council", ("cert", "ai"), "AI 2027"),
+    "Certified AI Program Manager": ("eccouncil", "EC-Council", ("cert", "ai"), "AI 2027"),
+    "CAIPM": ("eccouncil", "EC-Council", ("cert", "ai"), "AI 2027"),
     "AI Fundamentals": ("nonvendor", "Non-Vendor", ("skill", "ai"), "AI 2026"),
     "AI-Powered Data Analytics": ("nonvendor", "Non-Vendor", ("skill", "ai"), "AI 2026"),
     "Artificial Intelligence (AI) with Python Course Malaysia": (

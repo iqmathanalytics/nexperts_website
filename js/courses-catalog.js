@@ -105,6 +105,10 @@
       "comptia dataai datax dy0-001 data science machine learning modeling statistics mlops",
     coasp:
       "offensive ai security coasp prompt injection llm agentic adversarial ec-council 312-52",
+    caiga:
+      "caiga certified ai governance auditor ec-council 612-40 audit grc compliance assurance",
+    caipm:
+      "caipm certified ai program manager ec-council 312-41 adoption roadmap transformation value",
     "cc-certified-in-cybersecurity":
       "isc2 cc certified in cybersecurity entry level beginner foundation pearson hrd corp",
     ctia:

@@ -77,6 +77,10 @@ P1 = {
     "CTIA": "ctia",
     "Certified Offensive AI Security Professional": "coasp",
     "COASP": "coasp",
+    "Certified AI Governance Auditor": "caiga",
+    "CAIGA": "caiga",
+    "Certified AI Program Manager": "caipm",
+    "CAIPM": "caipm",
     "CC \u2014 Certified in Cybersecurity": "cc-certified-in-cybersecurity",
     "SSCP": "sscp",
     # Phase 2C
@@ -265,6 +269,8 @@ CARDS = [
     # ---- EC-Council ----
     ("eccouncil","cert","EC-Council","Cert","CEH v13 AI",            "Certified Ethical Hacker \u2014 flagship offensive security cert, AI-integrated.","Intermediate", 4.9,612,24180),
     ("eccouncil","cert","EC-Council","AI 2027","Certified Offensive AI Security Professional","5-day COASP training — LLM security, prompt injection, agentic AI risks and AI incident response.","Advanced",4.8,18,640),
+    ("eccouncil","cert","EC-Council","AI 2027","Certified AI Governance Auditor","Evidence-based AI governance auditing across controls, assurance and multi-standard methodology.","Advanced",4.8,12,480),
+    ("eccouncil","cert","EC-Council","AI 2027","Certified AI Program Manager","Business-led AI adoption, roadmaps, governance guardrails and measurable transformation value.","Intermediate",4.8,10,420),
     ("eccouncil","cert","EC-Council","Cert","CPENT AI",              "Certified Penetration Testing Professional \u2014 advanced real-world attack labs.","Advanced",   4.8,118,3640),
     ("eccouncil","cert","EC-Council","Cert","CHFI v11",              "Computer Hacking Forensic Investigator \u2014 digital forensics and evidence.","Intermediate",  4.8,94, 4320),
     ("eccouncil","cert","EC-Council","Cert","Certified SOC Analyst (CSA)","SOC operations, threat monitoring, alert triage and incident reporting.","Entry\u2013Mid",4.8,168,9620),

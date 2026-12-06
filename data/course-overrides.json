@@ -28,6 +28,14 @@
     "comptia-ai-fundamentals": {
       "price_uk": "£899",
       "price_dubai": "AED 3,995"
+    },
+    "caiga": {
+      "price_uk": "£1,595",
+      "price_dubai": "AED 7,500"
+    },
+    "caipm": {
+      "price_uk": "£995",
+      "price_dubai": "AED 4,500"
     }
   },
   "card_order": {},
