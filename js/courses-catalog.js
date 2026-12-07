@@ -1,9 +1,10 @@
 /**
  * Course catalog: nav mega-menu deep links + homepage search.
  *
- * Search matches keywords (not only exact course titles). Multi-word queries
- * use AND token matching, so "ai automation" finds "AI-Powered Workflow
- * Automation" and similar courses even when words are not adjacent.
+ * Search matches course titles only. Multi-word queries use AND token
+ * matching, so every typed word must appear in the title. Aliases,
+ * descriptions, vendors and topic keywords are ignored so a query like
+ * "ccna" returns CCNA courses rather than unrelated networking cards.
  */
 (function () {
   var STOPWORDS = {
@@ -34,87 +35,6 @@
     malaysia: 1,
     nexperts: 1,
     academy: 1,
-  };
-
-  // Student language → related terms found in titles/slugs/descriptions.
-  var ALIAS_GROUPS = [
-    [
-      "ai",
-      "artificial",
-      "intelligence",
-      "genai",
-      "generative",
-      "llm",
-      "llms",
-      "copilot",
-      "chatgpt",
-      "claude",
-    ],
-    [
-      "automation",
-      "automate",
-      "automated",
-      "automations",
-      "workflow",
-      "workflows",
-      "rpa",
-      "nocode",
-      "zapier",
-      "n8n",
-    ],
-    ["ethical", "hacking", "hacker", "ceh", "pentest", "penetration"],
-    ["cyber", "cybersecurity", "security", "infosec"],
-    ["cloud", "aws", "azure", "gcp", "google"],
-    ["data", "analytics", "analyst", "science", "sql", "bi", "powerbi"],
-    ["network", "networking", "ccna", "ccnp", "routing", "switching"],
-    ["devops", "docker", "kubernetes", "cka", "cicd", "terraform"],
-    ["project", "pmp", "capm", "agile", "scrum", "prince2", "itil"],
-    ["python", "django", "pandas", "coding", "programming", "scripting"],
-    ["agentic", "agents", "multiagent", "langgraph", "langchain", "rag"],
-  ];
-
-  // Curated extras for courses students ask for by topic, not formal title.
-  var EXTRA_BY_SLUG = {
-    "ai-workflow-automation-no-code":
-      "ai automation no code nocode zapier make n8n power automate workflow ai-powered workflow automation intelligent workflows rpa",
-    "generative-ai-workplace-productivity":
-      "ai automation business automation workplace productivity gen ai chatgpt",
-    "ai-powered-data-analytics": "ai analytics data analysis automation",
-    "python-for-it-automation": "python automation scripting devops it automation",
-    "salesforce-admin": "salesforce automation flow admin crm",
-    "microsoft-copilot": "ai copilot microsoft 365 automation productivity",
-    "prompt-engineering-certification": "ai prompt engineering chatgpt prompts",
-    "agentic-ai": "ai agents agentic automation multi agent langgraph",
-    "agentic-ai-engineering-5-day":
-      "agentic ai engineering intensive 5 day langgraph langchain rag fastapi docker langsmith hrd corp",
-    "chatgpt-masterclass": "ai chatgpt automation workplace",
-    "claude-ai-productivity-90-minutes": "ai claude automation workplace",
-    "comptia-ai-for-marketing-essentials":
-      "ai marketing generative ai content campaigns audience research brand marketing essentials",
-    "comptia-ai-essentials":
-      "comptia ai essentials workplace generative ai prompting drafting responsible use every employee",
-    "comptia-ai-for-sales-essentials":
-      "comptia ai for sales essentials selling prospect research outreach discovery pipeline crm",
-    "comptia-ai-fundamentals":
-      "comptia ai fundamentals literacy prompting evaluation responsible ai education workplace",
-    "comptia-secai-plus":
-      "comptia secai+ secai cy0-001 ai security llm cybersecurity governance threat detection automation",
-    "comptia-securityx":
-      "comptia securityx cas-005 casp+ enterprise security architecture engineering hybrid cloud governance",
-    "comptia-dataai":
-      "comptia dataai datax dy0-001 data science machine learning modeling statistics mlops",
-    coasp:
-      "offensive ai security coasp prompt injection llm agentic adversarial ec-council 312-52",
-    caiga:
-      "caiga certified ai governance auditor ec-council 612-40 audit grc compliance assurance",
-    caipm:
-      "caipm certified ai program manager ec-council 312-41 adoption roadmap transformation value",
-    "cc-certified-in-cybersecurity":
-      "isc2 cc certified in cybersecurity entry level beginner foundation pearson hrd corp",
-    ctia:
-      "threat intelligence ctia osint threat hunting mitre att&ck diamond model soc intel analyst",
-    ceh: "ethical hacking ceh cybersecurity penetration",
-    "ceh-v13-ai": "ethical hacking ceh cybersecurity penetration",
   };
 
   function cardCats(card) {
@@ -203,75 +123,65 @@
       });
   }
 
-  function variantsFor(tok) {
-    for (var i = 0; i < ALIAS_GROUPS.length; i++) {
-      if (ALIAS_GROUPS[i].indexOf(tok) !== -1) return ALIAS_GROUPS[i];
-    }
-    return [tok];
+  function titleWords(title) {
+    return normalizeText(title)
+      .split(" ")
+      .filter(Boolean);
   }
 
-  function wordMatchesVariant(word, variant) {
-    if (!word || !variant) return false;
-    if (word === variant) return true;
-    // Prefix: "auto" → "automation"
-    if (word.indexOf(variant) === 0) return true;
-    // Longer keywords may match inside compound tokens ("workflow" in "workflows")
-    if (variant.length >= 3 && word.indexOf(variant) !== -1) return true;
-    if (word.length >= 3 && variant.indexOf(word) === 0) return true;
+  function titleHasPhrase(words, phrase) {
+    if (!phrase) return false;
+    var joined = " " + words.join(" ") + " ";
+    return joined.indexOf(" " + phrase + " ") !== -1;
+  }
+
+  function wordMatchesToken(word, tok) {
+    if (!word || !tok) return false;
+    if (word === tok) return true;
+    // Typeahead only: "ccn" can match "ccna", but "ccna" must not match "ccnp".
+    if (tok.length >= 2 && word.indexOf(tok) === 0) return true;
     return false;
   }
 
-  function tokenInWords(tok, words) {
-    var variants = variantsFor(tok);
-    for (var i = 0; i < variants.length; i++) {
-      for (var j = 0; j < words.length; j++) {
-        if (wordMatchesVariant(words[j], variants[i])) return true;
+  function compactTitleMatch(tok, words) {
+    if (!tok || tok.length < 3) return false;
+    for (var i = 0; i < words.length; i++) {
+      var acc = "";
+      for (var j = i; j < words.length; j++) {
+        acc += words[j];
+        if (j > i && (acc === tok || acc.indexOf(tok) === 0)) return true;
       }
     }
     return false;
   }
 
-  function cardSearchBlob(card) {
+  function tokenInTitle(tok, words) {
+    for (var i = 0; i < words.length; i++) {
+      if (wordMatchesToken(words[i], tok)) return true;
+    }
+    // Join split title words so "sdwan" still finds "SD-WAN".
+    return compactTitleMatch(tok, words);
+  }
+
+  function cardTitle(card) {
     var name = card.querySelector(".cname2");
-    var desc = card.querySelector(".cdesc2");
-    var slug = card.dataset.slug || "";
-    var extras = EXTRA_BY_SLUG[slug] || "";
-    var cats = cardCats(card).join(" ");
-    var aiTag = card.getAttribute("data-ai") === "1" ? " ai artificial intelligence" : "";
-    return (
-      (name ? name.textContent : "") +
-      " " +
-      (desc ? desc.textContent : "") +
-      " " +
-      (card.dataset.vendor || "") +
-      " " +
-      (card.dataset.brand || "") +
-      " " +
-      (card.dataset.level || "") +
-      " " +
-      slug.replace(/-/g, " ") +
-      " " +
-      cats +
-      aiTag +
-      " " +
-      extras
-    );
+    return name ? name.textContent : "";
   }
 
   function cardMatchesQuery(card, q) {
     q = (q || "").trim();
     if (!q) return true;
 
-    var blob = normalizeText(cardSearchBlob(card));
+    var title = normalizeText(cardTitle(card));
     var phrase = normalizeText(q);
-    if (phrase && blob.indexOf(phrase) !== -1) return true;
+    var words = titleWords(title);
+    if (phrase && titleHasPhrase(words, phrase)) return true;
 
     var tokens = tokenize(q);
-    if (!tokens.length) return blob.indexOf(phrase) !== -1;
+    if (!tokens.length) return titleHasPhrase(words, phrase);
 
-    var words = blob.split(" ").filter(Boolean);
     for (var i = 0; i < tokens.length; i++) {
-      if (!tokenInWords(tokens[i], words)) return false;
+      if (!tokenInTitle(tokens[i], words)) return false;
     }
     return true;
   }
@@ -325,7 +235,7 @@
         meta.textContent = "";
       } else if (visibleCards === 0) {
         meta.textContent =
-          "No courses match your search. Try another keyword or vendor.";
+          "No courses match your search. Try another course title.";
       } else {
         meta.textContent =
           visibleCards +
