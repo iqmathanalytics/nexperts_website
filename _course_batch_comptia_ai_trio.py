@@ -905,7 +905,7 @@ def _apply_offer(course, *, price, price_note, next_intake, duration=None, overv
 _apply_offer(
     AI_ESSENTIALS,
     price="RM 899",
-    price_note="Excl. 8% SST · Training only · USA USD 299 · UAE AED 1,095 · UK GBP 249",
+    price_note="Excl. 8% SST · Training only",
     next_intake="12 January 2027 (Tentative)",
     overview_p3="Course fee: RM 899 per participant (excluding 8% SST). Duration: 1 Day / 8 Hours. Training format: live instructor-led. Delivery: classroom, virtual and hybrid. Skill level: beginner / essentials. Provider: CompTIA. Language: English. Location: Malaysia and online. Next intake: 12 January 2027 (tentative). Training only. Regional training fees: USA USD 299 · UAE AED 1,095 · UK GBP 249. Tentative intakes: 12 January · 16 February · 16 March 2027. Training time: 9:00 AM – 5:00 PM local time. Dates are tentative and subject to confirmation. Enquire about CompTIA AI Essentials training.",
     faq_fee="The CompTIA AI Essentials training fee at Nexperts Academy is RM 899 per participant, excluding 8% SST. The fee covers training only. Regional training fees: USA USD 299 · UAE AED 1,095 · UK GBP 249. Contact our team to confirm the applicable course inclusions and payment arrangements.",
