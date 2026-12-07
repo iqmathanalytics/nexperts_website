@@ -441,7 +441,7 @@ CARDS = [
     ("anthropic","cert","Anthropic","New 2026","Claude Certified Associate - Foundations","Non-technical Claude foundations for everyday workplace use (CCAO-F).","Foundation",4.8,16,720),
     ("anthropic","cert","Anthropic","New 2026","Claude Certified Developer - Foundations","Developer foundations for building with Claude (CCDV-F).","Foundation",4.8,14,640),
     ("anthropic","cert","Anthropic","New 2026","Claude Certified Architect - Foundations","Architecture foundations for Claude solutions (CCAR-F).","Foundation",4.8,12,580),
-    ("anthropic","cert","Anthropic","New 2026","Claude Certified Architect - Professional","Professional Claude solution architecture (CCAR-P).","Professional",4.8,10,520),
+    ("anthropic","cert","Anthropic","New 2026","Claude Certified Architect - Professional","Enterprise AI architecture, Claude Code, MCP and production Claude solutions (CCAR-P).","Professional",4.8,10,520),
 ]
 
 # Normalize brands/cats (Skill Vendor split + AI dual placement)

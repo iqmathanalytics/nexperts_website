@@ -914,7 +914,7 @@ _apply_offer(
 _apply_offer(
     AI_SALES,
     price="RM 1,200",
-    price_note="Excl. 8% SST · Training only · USA USD 399 · UAE AED 1,495 · UK GBP 329",
+    price_note="Excl. 8% SST · Training only",
     next_intake="13 January 2027 (Tentative)",
     overview_p3="Course fee in Malaysia: RM 1,200 per participant (excluding 8% SST). Regional training fees: USA USD 399 · UAE AED 1,495 · UK GBP 329. Upcoming tentative intakes: 13 January 2027, 17 February 2027 and 17 March 2027. Training takes place from 9:00 AM to 5:00 PM local time. Classroom, virtual and hybrid options are available subject to schedule confirmation. Training dates are tentative and subject to confirmation. Corporate and private group training can be arranged on request.",
     faq_fee="RM 1,200 per participant in Malaysia (excluding 8% SST), for training only. Regional fees: USA USD 399 · UAE AED 1,495 · UK GBP 329.",
