@@ -113,6 +113,7 @@ _RETIRED = {
     "introduction-to-machine-learning",
     "ai-fundamentals-for-beginners",
     "gen-ai",
+    "caiga",
 }
 COURSES[:] = [c for c in COURSES if c.get("slug") not in _RETIRED]
 

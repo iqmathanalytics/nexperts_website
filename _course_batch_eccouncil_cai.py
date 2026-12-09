@@ -418,10 +418,10 @@ CAIPM = dict(
     next_steps=[
         ("Before this", "Programme / transformation experience", "Develop delivery and change leadership foundations.", "View →"),
         ("You are here", "CAIPM (312-41)", "Business-led AI adoption, delivery and measurable value.", "Currently viewing →"),
-        ("Also explore", "CAIGA / SecAI+", "Complement with AI governance auditing or AI security credentials.", "Browse →"),
+        ("Also explore", "SecAI+ / AI security", "Complement with AI security and related governance credentials.", "Browse →"),
     ],
     path_name="AI programme management",
-    path_chips=[("Programme / PM", "prev"), ("CAIPM", "you"), ("CAIGA / AI security", "next")],
+    path_chips=[("Programme / PM", "prev"), ("CAIPM", "you"), ("AI security", "next")],
     salary_html="The course complements existing experience and does not guarantee employment or promotion.",
     reviews_eyebrow="Learner feedback",
     reviews_head=("Reviews", "coming soon."),
@@ -471,4 +471,4 @@ CAIPM = dict(
     faq_head=("CAIPM", "FAQs."),
 )
 
-BATCH = [CAIGA, CAIPM]
+BATCH = [CAIPM]  # CAIGA retired — kept above for reference only
