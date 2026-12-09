@@ -298,8 +298,8 @@ BATCH.append(dict(
 # 2. AWS Solutions Architect Associate (SAA)
 BATCH.append(dict(
     slug="aws-solutions-architect-associate",
-    seo_title="AWS Certified Solutions Architect Training Malaysia - Advanced Architecting on AWS",
-    seo_description="Prepare for AWS Certified Solutions Architect Associate (SAA-C03) in Malaysia. Learn secure, resilient, high-performing and cost-optimized AWS architecture with labs and exam prep.",
+    seo_title="AWS Solutions Architect Associate SAA-C03 Course Malaysia",
+    seo_description="Prepare for AWS Solutions Architect Associate (SAA-C03) in Malaysia with instructor-led labs on secure, resilient, cost-optimized architecture.",
     seo_keywords="AWS Solutions Architect Associate, SAA-C03, AWS certification Malaysia, AWS training Malaysia, Advanced Architecting on AWS, Architecting on AWS certification, AWS Skill Builder",
     canonical_path="/courses/aws-solutions-architect-associate",
     schema_markup=schema_markup_for_slug("aws-solutions-architect-associate"),

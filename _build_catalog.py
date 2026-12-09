@@ -438,7 +438,7 @@ CARDS = [
     ("gcp","cert","Google Cloud","New 2026","Generative AI Leader","Lead generative AI strategy and adoption on Google Cloud.","Foundation",4.8,22,1120),
     ("gcp","cert","Google Cloud","New 2026","Professional Machine Learning Engineer","Design and productionise ML solutions on Google Cloud.","Professional",4.8,34,1480),
     ("gcp","cert","Google Cloud","New 2026","Professional Data Engineer","Design reliable data processing systems on Google Cloud.","Professional",4.8,40,1720),
-    ("anthropic","cert","Anthropic","New 2026","Claude Certified Associate - Foundations","Non-technical Claude foundations for everyday workplace use (CCAO-F).","Foundation",4.8,16,720),
+    ("anthropic","cert","Anthropic","New 2026","Claude Certified Associate - Foundations","Prompting, Claude workflows, output evaluation and responsible AI for business users (CCAO-F).","Foundation",4.8,16,720),
     ("anthropic","cert","Anthropic","New 2026","Claude Certified Developer - Foundations","Developer foundations for building with Claude (CCDV-F).","Foundation",4.8,14,640),
     ("anthropic","cert","Anthropic","New 2026","Claude Certified Architect - Foundations","Architecture foundations for Claude solutions (CCAR-F).","Foundation",4.8,12,580),
     ("anthropic","cert","Anthropic","New 2026","Claude Certified Architect - Professional","Enterprise AI architecture, Claude Code, MCP and production Claude solutions (CCAR-P).","Professional",4.8,10,520),

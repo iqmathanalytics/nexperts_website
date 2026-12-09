@@ -643,8 +643,8 @@ BATCH.append(dict(
 # ============================================================================
 BATCH.append(dict(
     slug="hcispp",
-    seo_title="HCISPP Certification Training Malaysia | ISC2 Healthcare Information Security & Privacy Practitioner",
-    seo_description="Join HCISPP certification training in Malaysia. Master healthcare information security, privacy, HIPAA, PDPA, HL7 FHIR, risk management and ISC2 exam prep with instructor-led labs.",
+    seo_title="HCISPP Certification Training Malaysia | Nexperts Academy",
+    seo_description="HCISPP training in Malaysia for healthcare security and privacy. Cover HIPAA, PDPA, HL7 FHIR and risk management with ISC2 exam prep and labs.",
     seo_keywords="HCISPP, HCISPP Training Malaysia, ISC2 HCISPP, Healthcare Information Security and Privacy Practitioner, HIPAA, PDPA, healthcare cybersecurity, healthcare privacy, HL7 FHIR",
     canonical_path="/courses/hcispp",
     schema_markup=schema_markup_for_slug("hcispp"),

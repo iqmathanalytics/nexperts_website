@@ -23,8 +23,8 @@ BATCH = []
 # ============================================================================
 BATCH.append(dict(
     slug="ai-900",
-    seo_title="Microsoft Azure AI Fundamentals (AI-900) Training & Certification in Malaysia",
-    seo_description="Microsoft Azure AI Fundamentals (AI-900) training in Malaysia covering Azure AI services, machine learning, generative AI, Azure OpenAI, Azure AI Foundry, computer vision, NLP, Responsible AI and certification preparation.",
+    seo_title="AI-900 Azure AI Fundamentals Course Malaysia | Nexperts",
+    seo_description="Pass Microsoft AI-900 with instructor-led training in Malaysia. Cover Azure AI, machine learning, generative AI and Azure OpenAI with hands-on labs.",
     seo_keywords="AI-900, Azure AI Fundamentals, Microsoft Azure AI Fundamentals, AI-900 Training, AI-900 Course, Azure AI Certification, AI Training Malaysia",
     canonical_path="/courses/ai-900",
     schema_markup=schema_markup_for_slug("ai-900"),
