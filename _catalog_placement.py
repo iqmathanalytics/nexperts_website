@@ -101,6 +101,12 @@ SKILL_REMAP: dict[str, tuple[str, str, tuple[str, ...], str | None]] = {
     "COASP": ("eccouncil", "EC-Council", ("cert", "ai"), "AI 2027"),
     "Certified AI Program Manager": ("eccouncil", "EC-Council", ("cert", "ai"), "AI 2027"),
     "CAIPM": ("eccouncil", "EC-Council", ("cert", "ai"), "AI 2027"),
+    "Artificial Intelligence Essentials": ("eccouncil", "EC-Council", ("cert", "ai"), "AI Literacy"),
+    "AIE": ("eccouncil", "EC-Council", ("cert", "ai"), "AI Literacy"),
+    "Certified Responsible AI Governance & Ethics": ("eccouncil", "EC-Council", ("cert", "ai"), "AI 2027"),
+    "CRAGE": ("eccouncil", "EC-Council", ("cert", "ai"), "AI 2027"),
+    "CCISO": ("eccouncil", "EC-Council", ("cert",), "Cert"),
+    "Certified Chief Information Security Officer (CCISO v4)": ("eccouncil", "EC-Council", ("cert",), "Cert"),
     "AI Fundamentals": ("nonvendor", "Non-Vendor", ("skill", "ai"), "AI 2026"),
     "AI-Powered Data Analytics": ("nonvendor", "Non-Vendor", ("skill", "ai"), "AI 2026"),
     "Artificial Intelligence (AI) with Python Course Malaysia": (

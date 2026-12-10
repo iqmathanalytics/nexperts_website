@@ -1012,6 +1012,8 @@ BATCH.append(dict(
 # ============================================================================
 BATCH.append(dict(
     slug="aws-developer-associate",
+    seo_title="AWS Developer Associate DVA-C03 Training Malaysia | Nexperts",
+    seo_description="Prepare for AWS Certified Developer - Associate (DVA-C03) in Malaysia. Build and secure cloud apps with containers and Amazon Bedrock in hands-on labs.",
     title="AWS Developer Associate",
     title_html='AWS Developer Associate<br><em>DVA-C02</em>',
     vendor_short="AWS", watermark="DVA", crumb_vendor="AWS",

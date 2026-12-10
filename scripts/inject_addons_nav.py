@@ -62,6 +62,7 @@ STATIC_PAGES = [
     "blog/how-to-become-a-data-analyst-in-malaysia.html",
     "blog/isc2-cc-exam-guide.html",
     "blog/ceh-vs-comptia-security-plus.html",
+    "blog/how-to-become-soc-analyst-malaysia.html",
 ]
 
 ROOT_PAGES_HOME = ["index.html"]

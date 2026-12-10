@@ -84,6 +84,10 @@ ADDON_SECTIONS: list[tuple[str, list[tuple[str, str]]]] = [
                 "CEH vs CompTIA Security+",
                 "/blog/ceh-vs-comptia-security-plus",
             ),
+            (
+                "Become a SOC Analyst in Malaysia",
+                "/blog/how-to-become-soc-analyst-malaysia",
+            ),
         ],
     ),
     (

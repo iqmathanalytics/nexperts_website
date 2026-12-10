@@ -285,6 +285,8 @@ BATCH.append(dict(
 # ============================================================================
 BATCH.append(dict(
     slug="aws-security-specialty",
+    seo_title="AWS Security Specialty SCS-C03 Training Malaysia | Nexperts",
+    seo_description="Prepare for AWS Certified Security - Specialty (SCS-C03) in Malaysia. Cover detection, incident response and generative AI security with hands-on labs.",
     title="AWS Security Specialty",
     title_html='AWS Security Specialty<br><em>SCS-C02</em>',
     vendor_short="AWS", watermark="SCS", crumb_vendor="AWS",

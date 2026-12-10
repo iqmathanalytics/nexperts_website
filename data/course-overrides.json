@@ -32,6 +32,18 @@
     "caipm": {
       "price_uk": "£995",
       "price_dubai": "AED 4,500"
+    },
+    "aie": {
+      "price_uk": "£329",
+      "price_dubai": "AED 1,495"
+    },
+    "crage": {
+      "price_uk": "£995",
+      "price_dubai": "AED 4,500"
+    },
+    "cciso": {
+      "price_uk": "£1,995",
+      "price_dubai": "AED 9,300"
     }
   },
   "card_order": {},

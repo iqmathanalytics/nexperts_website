@@ -210,6 +210,9 @@ BATCH.append(_DATAAI)
 from _course_batch_eccouncil_cai import BATCH as _EC_CAI
 BATCH.extend(_EC_CAI)
 
+from _course_batch_eccouncil_aie_crage_cciso import BATCH as _EC_AIE_CRAGE_CCISO
+BATCH.extend(_EC_AIE_CRAGE_CCISO)
+
 
 BATCH.append(dict(
     slug="agentic-ai-engineering-5-day",
