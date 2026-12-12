@@ -348,7 +348,7 @@ CARDS = [
     ("peoplecert","cert","PeopleCert","Cert","ISO 27001 Lead Implementer","Implement an ISO 27001 ISMS at depth \u2014 governance, risk and audit-ready controls.","Advanced",4.9,76,2640),
 
     # ---- PMI ----
-    ("pmi","cert","PMI","Cert","PMP",  "Project Management Professional \u2014 global gold standard. 25% average salary boost.","Advanced",4.9,184,8920),
+    ("pmi","cert","PMI","Cert","PMP",  "PMP certification training \u2014 35-hour project management course with practical case simulations.","Advanced",4.8,12,480),
     ("pmi","cert","PMI","Cert","CAPM", "Certified Associate in Project Management \u2014 entry-level PM certification.","Entry",          4.8,128,5640),
 
     # ---- Scrum Alliance ----
@@ -366,7 +366,7 @@ CARDS = [
 
     # ---- ISACA ----
     ("isaca","cert","ISACA","Cert","CISM",  "Certified Information Security Manager \u2014 governance, risk and security leadership.","Advanced",4.9,118,3840),
-    ("isaca","cert","ISACA","Cert","CISA",  "Certified Information Systems Auditor \u2014 IT audit, control and compliance.","Advanced",        4.8,94, 3260),
+    ("isaca","cert","ISACA","Cert","CISA",  "CISA certification training — IT audit simulations, five exam domains and structured exam preparation.","Advanced",        4.8,12, 480),
     ("isaca","cert","ISACA","Cert","CRISC", "Certified in Risk and Information Systems Control \u2014 enterprise IT risk.","Advanced",         4.8,68, 2240),
     ("isaca","cert","ISACA","Cert","CGEIT", "Certified in Governance of Enterprise IT \u2014 C-suite and board-level credential.","Executive", 4.9,38, 1180),
     ("isaca","cert","ISACA","Cert","CDPSE", "Certified Data Privacy Solutions Engineer \u2014 privacy by design and PDPA depth.","Advanced",   4.8,52, 1640),

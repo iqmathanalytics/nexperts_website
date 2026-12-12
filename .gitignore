@@ -18,6 +18,10 @@ Thumbs.db
 
 # Local secrets (Netlify CLI loads this for `netlify dev`)
 .env
+hunter-leads/.env
+
+# Hunter lead exports (PII)
+hunter-leads/exports/
 
 # Local Netlify folder
 .netlify
