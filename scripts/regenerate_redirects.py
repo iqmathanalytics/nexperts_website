@@ -121,8 +121,6 @@ LEGACY_REQUESTED_MAP: dict[str, str] = {
     "/courses/gen-ai": "/courses/generative-ai-workplace-productivity",
     "/courses/introduction-to-machine-learning": "/courses/ai-machine-learning-course-malaysia",
     "/courses/ai-fundamentals-for-beginners": "/courses/artificial-intelligence-ai-course-malaysia",
-    "/courses/caiga": "/courses/caipm",
-    "/caiga": "/courses/caipm",
     "/agentic-ai": "/courses/agentic-ai",
     "/cyber-security-bootcamp": "/courses/cyber-security-bootcamp",
     "/android-development": "/courses/android-development",
