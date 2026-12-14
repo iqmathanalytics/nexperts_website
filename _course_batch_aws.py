@@ -576,6 +576,8 @@ BATCH.append(dict(
 # 3. AWS Solutions Architect Professional (SAP)
 BATCH.append(dict(
     slug="aws-solutions-architect-professional",
+    seo_title="AWS Solutions Architect Training Malaysia | Nexperts Academy",
+    seo_description="Prepare for AWS Certified Solutions Architect - Professional (SAP-C03) in Malaysia. Design resilient, secure, AI-ready architectures with hands-on labs.",
     title="AWS Solutions Architect Professional",
     title_html='AWS Solutions Architect Professional<br><em>SAP-C02</em>',
     vendor_short="AWS", watermark="SAP", crumb_vendor="AWS",

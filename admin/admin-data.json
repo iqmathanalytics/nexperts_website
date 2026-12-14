@@ -1937,17 +1937,17 @@
       "vendor": "Cisco",
       "badge": "Cert",
       "name": "CCNP Collaboration",
-      "description": "Cisco voice, video, contact-centre and collaboration deployment at depth.",
+      "description": "Prepare for CCNP Collaboration with 350-801 CLCOR training and Cisco UC labs.",
       "level": "Professional",
       "rating": 4.7,
       "reviews": 52,
       "enrolled": 1620,
       "has_detail_page": true,
-      "duration": "8 days / 64 hrs",
-      "next_intake": "19 May 2026",
-      "price": "RM 8,000",
-      "price_original": "RM 9,200",
-      "price_save": "Save 13%"
+      "duration": "8 days / 64 hours",
+      "next_intake": "1 February 2027 (subject to confirmation)",
+      "price": "Enquire",
+      "price_original": "",
+      "price_save": ""
     },
     {
       "slug": "devnet-associate",

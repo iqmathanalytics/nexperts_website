@@ -1193,6 +1193,8 @@ BATCH.append(_ms_course(
 # 6. DP-203 Data Engineer
 BATCH.append(_ms_course(
     slug="dp-203",
+    seo_title="DP-700 Fabric Data Engineer Training Malaysia | Nexperts",
+    seo_description="Prepare for Microsoft DP-700 Fabric Data Engineer in Malaysia. Build data pipelines and lakehouses in Microsoft Fabric with hands-on labs and exam prep.",
     title="DP-203: Data Engineer",
     title_html='DP-203: Azure Data<br><em>Engineer Associate</em>',
     watermark="DP-203",

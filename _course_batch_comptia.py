@@ -607,6 +607,8 @@ BATCH.append(dict(
 # 4. CompTIA CySA+
 BATCH.append(dict(
     slug="comptia-cysa-plus",
+    seo_title="CompTIA CySA+ CS0-004 Training Malaysia | Nexperts Academy",
+    seo_description="Prepare for CompTIA CySA+ CS0-004 in Malaysia. Practise SOC tasks like threat detection, vulnerability management and incident response in hands-on labs.",
     title="CompTIA CySA+",
     title_html='CompTIA CySA+<br><em>CS0-003</em>',
     vendor_short="CompTIA", watermark="CySA", crumb_vendor="CompTIA",

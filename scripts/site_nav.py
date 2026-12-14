@@ -88,6 +88,10 @@ ADDON_SECTIONS: list[tuple[str, list[tuple[str, str]]]] = [
                 "Become a SOC Analyst in Malaysia",
                 "/blog/how-to-become-soc-analyst-malaysia",
             ),
+            (
+                "Become a DevOps Engineer in Malaysia",
+                "/blog/how-to-become-devops-engineer-malaysia",
+            ),
         ],
     ),
     (

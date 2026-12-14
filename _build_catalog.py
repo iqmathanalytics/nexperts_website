@@ -327,7 +327,7 @@ CARDS = [
     ("cisco","cert","Cisco","Cert","CCNA",            "Routing, switching, automation and AI-driven networking. Industry standard.","Associate",   4.9,231,12940),
     ("cisco","cert","Cisco","Cert","CCNP Enterprise", "Advanced enterprise networking \u2014 routing, switching and SD-WAN.","Professional",       4.9,107,3840),
     ("cisco","cert","Cisco","Cert","CCNP Security",   "Cisco firewall, VPN, identity and threat defense solutions.","Professional",                 4.8,78, 2580),
-    ("cisco","cert","Cisco","Cert","CCNP Collaboration","Cisco voice, video, contact-centre and collaboration deployment at depth.","Professional", 4.7,52, 1620),
+    ("cisco","cert","Cisco","Cert","CCNP Collaboration","Prepare for CCNP Collaboration with 350-801 CLCOR training and Cisco UC labs.","Professional", 4.7,52, 1620),
     ("cisco","cert","Cisco","Cert","DevNet Associate", "Cisco network programmability \u2014 APIs, automation and infrastructure as code.","Associate",4.8,86, 3240),
     ("cisco","cert","Cisco","Cert","CCNP SPCOR","Service provider core networking \u2014 MPLS, segment routing and WAN-scale routing.","Professional",4.8,92, 3180),
     ("cisco","cert","Cisco","Cert","CCNP DCCOR","Data center core \u2014 NX-OS, ACI foundations and modern DC operations.","Professional",4.8,78, 2840),

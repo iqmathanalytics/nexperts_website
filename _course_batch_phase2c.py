@@ -619,6 +619,8 @@ BATCH.append(dict(
 # ============================================================================
 BATCH.append(dict(
     slug="aws-machine-learning-specialty",
+    seo_title="AWS Machine Learning Engineer Associate Training Malaysia",
+    seo_description="Prepare for AWS Certified Machine Learning Engineer - Associate in Malaysia. Build, deploy and operate ML solutions on AWS with hands-on labs.",
     title="AWS Machine Learning Specialty",
     title_html='AWS ML Specialty<br><em>MLS-C01</em>',
     vendor_short="AWS", watermark="MLS", crumb_vendor="AWS",

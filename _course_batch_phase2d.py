@@ -22,6 +22,8 @@ BATCH = []
 # ============================================================================
 BATCH.append(dict(
     slug="az-500",
+    seo_title="SC-500 Cloud & AI Security Engineer Training Malaysia",
+    seo_description="Prepare for Microsoft SC-500 Cloud and AI Security Engineer in Malaysia. Secure identity, networks and workloads in Azure with hands-on labs and exam prep.",
     title="AZ-500: Azure Security Engineer",
     title_html='AZ-500<br><em>Azure Security Engineer</em>',
     vendor_short="Microsoft", watermark="AZ-500", crumb_vendor="Microsoft",
@@ -844,182 +846,1193 @@ BATCH.append(dict(
 
 
 # ============================================================================
+#==============================================================================
 # 6. CCNP COLLABORATION  (350-801 CLCOR + concentration)
-# ============================================================================
+#==============================================================================
 BATCH.append(dict(
     slug="ccnp-collaboration",
+    seo_title="CCNP Collaboration Training in Malaysia | Nexperts Academy",
+    seo_description=(
+        "Prepare for CCNP Collaboration certification in Malaysia with 350-801 CLCOR training, "
+        "Cisco UC labs and concentration exam preparation at Nexperts Academy."
+    ),
+    seo_keywords=(
+        "CCNP Collaboration Training Malaysia, 350-801 CLCOR, Cisco Collaboration, "
+        "CCNP Collaboration certification, Cisco UC training Malaysia, Nexperts Academy"
+    ),
+    canonical_path="/courses/ccnp-collaboration",
     title="CCNP Collaboration",
-    title_html='CCNP Collaboration<br><em>CLCOR + concentration</em>',
-    vendor_short="Cisco", watermark="CCNP-C", crumb_vendor="Cisco",
-    subtitle="Cisco's senior collaboration professional credential. Voice, video, contact centre, Webex and unified communications across the Cisco collaboration portfolio. Core (350-801 CLCOR) + concentration.",
-    badges=[("cb-vendor","Cisco Authorised"),("cb-level","Professional \u00b7 Collab"),("cb-new","350-801 CLCOR + Conc"),("cb-hot","High-Demand UC Cert")],
-    hero_meta=common_meta("8 days / 64 hrs","Instructor-Led + Cisco UC Lab","On-site \u00b7 Virtual \u00b7 Hybrid",87,"19 May 2026"),
+    title_html="CCNP Collaboration Training in Malaysia",
+    hidden_course_title="CCNP Collaboration",
+    vendor_short="Cisco",
+    watermark="CCNP-C",
+    crumb_vendor="Cisco",
+    subtitle=(
+        "Develop advanced Cisco collaboration skills with CCNP Collaboration training "
+        "from Nexperts Academy in Malaysia."
+    ),
+    badges=[
+        ("cb-vendor", "Cisco"),
+        ("cb-level", "Professional"),
+        ("cb-new", "350-801 CLCOR"),
+        ("cb-hot", "Collaboration"),
+    ],
+    hero_meta=[
+        ("⏱", "Duration", "8 days / 64 hours", None),
+        ("💻", "Format", "Instructor-led with Cisco UC labs", None),
+        ("🌐", "Delivery", "Classroom · Virtual · Hybrid", None),
+        ("📅", "Next intake", "1 February 2027 (subject to confirmation)", None),
+        ("📜", "Exam", "Vouchers not included", None),
+    ],
     hero_img=HERO_IMG,
     quick_wins=[
-        ("\U0001F4DE","Voice infrastructure","CUCM, IM&P, dial plan design, route patterns, CSS / partitions"),
-        ("\U0001F4F9","Video & meetings","Cisco Meeting Server, Webex Meetings, Webex Rooms, Devices"),
-        ("\u2601\ufe0f","Cloud calling","Webex Calling, Webex Contact Center, hybrid services"),
-        ("\U0001F510","Security & QoS","Secure Calling (SRTP, TLS), QoS, Expressway, MRA")],
-    overview_eyebrow="What this course is",
-    overview_head=("Where Cisco collab stops","being CUCM."),
-    overview_p1="CCNP Collaboration is Cisco's senior collaboration professional credential. It validates that you can design, implement and operate the Cisco collaboration portfolio at depth \u2014 voice, video, meetings, contact centre and Webex Calling.",
-    overview_p2="At Nexperts, CCNP Collaboration is delivered over 8 days against a real Cisco UC lab \u2014 CUCM, IM&P, Unity Connection, Expressway, CMS and a Webex Calling tenant. By day 8 you've built a full call-control deployment, integrated Webex Calling hybrid, deployed MRA and run a real contact-centre scenario.",
-    overview_quote="CCNP Collab is the cert that filters phone-pluggers from collaboration architects. The portfolio is broad and the protocols are old-school \u2014 SIP, H.323, MGCP, SCCP. We make sure you understand them, not just memorise them.",
-    overview_p3="The 2026 CCNP Collaboration update sharpened the focus on Webex Calling, Webex Contact Center, hybrid services, and the new Webex Devices. We cover all four with hands-on labs.",
+        ("01", "Develop Cisco Unified Communications skills", "Call control, dial plans, endpoints, messaging, gateways and collaboration applications."),
+        ("02", "Understand on-premises and hybrid collaboration", "Explore how Cisco collaboration infrastructure integrates with cloud and hybrid services."),
+        ("03", "Work with Cisco Webex technologies", "Webex Calling, Meetings, collaboration devices and cloud-based services in the pathway."),
+        ("04", "Prepare for professional certification", "Focus on 350-801 CLCOR and choose one concentration examination."),
+    ],
+    overview_eyebrow="CCNP Collaboration Training Malaysia",
+    overview_head=("Cisco collaboration.", "Core plus concentration."),
+    overview_p1=(
+        "The Cisco Certified Network Professional (CCNP) Collaboration certification validates your "
+        "ability to implement and manage Cisco collaboration technologies across on-premises, cloud "
+        "and hybrid environments."
+    ),
+    overview_p2=(
+        "This professional certification pathway covers unified communications, call control, voice "
+        "gateways, collaboration applications, Webex services, media technologies and Quality of "
+        "Service (QoS)."
+    ),
+    overview_quote=(
+        "The CCNP Collaboration certification requires candidates to pass the core examination, "
+        "350-801 CLCOR, and one concentration examination of their choice."
+    ),
+    overview_p3=(
+        "Nexperts Academy offers instructor-led CCNP Collaboration certification training with "
+        "practical Cisco Unified Communications (UC) lab activities, structured examination "
+        "preparation and case-based learning. Contact the team to confirm concentration coverage, "
+        "lab access, course fee and schedule."
+    ),
+    overview_sections=[
+        dict(
+            eyebrow="CCNP Collaboration Course Details",
+            eyebrow_class="g",
+            intro="Key details for the current Nexperts Academy course listing.",
+            bullets=[
+                "Certification: Cisco Certified Network Professional (CCNP) Collaboration",
+                "Core examination: 350-801 CLCOR",
+                "Concentration examination: Choose one eligible CCNP Collaboration concentration",
+                "Duration: 8 days (64 hours)",
+                "Format: Instructor-led training with Cisco UC lab activities",
+                "Delivery: Classroom, virtual and hybrid",
+                "Level: Professional",
+                "Language: English",
+                "Next intake: 1 February 2027 (subject to confirmation)",
+                "Examination vouchers: Not included in the current course offering",
+            ],
+        ),
+        dict(
+            eyebrow="What Is CCNP Collaboration Certification?",
+            eyebrow_class="m",
+            intro=(
+                "CCNP Collaboration is a professional-level Cisco certification designed for networking "
+                "and collaboration professionals who implement, operate and troubleshoot enterprise "
+                "collaboration solutions."
+            ),
+            paragraphs=[
+                "The certification demonstrates knowledge of Cisco collaboration technologies, including call control, collaboration infrastructure, endpoints, voice gateways, cloud services, hybrid services and collaboration applications.",
+                "Professionals pursuing CCNP Collaboration develop the ability to work with enterprise unified communications environments and support business communication through voice, video, meetings and contact centre technologies.",
+                "Passing the core and concentration examinations awards the CCNP Collaboration certification. Candidates also earn the corresponding Cisco Certified Specialist credentials for examinations successfully completed.",
+            ],
+            skill_groups=[
+                ("Certification pathway", [
+                    "Core exam: 350-801 CLCOR — Implementing and Operating Cisco Collaboration Core Technologies",
+                    "One CCNP Collaboration concentration examination selected from Cisco's available options",
+                ]),
+            ],
+        ),
+        dict(
+            eyebrow="Why Choose CCNP Collaboration Training with Nexperts Academy?",
+            eyebrow_class="g",
+            intro=(
+                "Enterprise communication environments combine voice infrastructure, video collaboration, "
+                "cloud calling, contact centre services and network technologies. Professionals need the "
+                "ability to configure, integrate and troubleshoot these components."
+            ),
+            paragraphs=[
+                "Nexperts Academy's CCNP Collaboration training focuses on the technical knowledge and practical activities required to work with Cisco collaboration solutions.",
+            ],
+            skill_groups=[
+                ("Develop Cisco Unified Communications skills", [
+                    "Understand call control, dial plans, endpoints, messaging, gateways and collaboration applications.",
+                ]),
+                ("Understand on-premises and hybrid collaboration", [
+                    "Explore how Cisco collaboration infrastructure integrates with cloud and hybrid services.",
+                ]),
+                ("Work with Cisco Webex technologies", [
+                    "Learn about Webex Calling, Webex Meetings, collaboration devices and cloud-based services covered by the pathway.",
+                ]),
+                ("Strengthen troubleshooting capabilities", [
+                    "Develop an understanding of voice, video, call-routing, connectivity, signalling and media-quality troubleshooting.",
+                ]),
+                ("Practise with Cisco collaboration labs", [
+                    "Build familiarity with CUCM, IM and Presence, Unity Connection, Expressway and Webex services where included in the selected lab configuration.",
+                ]),
+                ("Prepare for professional certification", [
+                    "Understand the CCNP Collaboration core exam and available concentration choices. Develop a focused preparation plan based on the selected examination.",
+                ]),
+            ],
+        ),
+        dict(
+            eyebrow="CCNP Collaboration Certification Pathway",
+            eyebrow_class="m",
+            intro="To achieve CCNP Collaboration, candidates must pass one core examination and one concentration examination.",
+            subtitle="1. Core Exam: 350-801 CLCOR",
+            paragraphs=[
+                "Implementing and Operating Cisco Collaboration Core Technologies. The 350-801 CLCOR exam assesses knowledge of the core technologies used to implement and operate Cisco collaboration solutions.",
+                "Passing 350-801 CLCOR also awards the Cisco Certified Specialist - Collaboration Core certification.",
+            ],
+            skill_groups=[
+                ("Key CLCOR areas", [
+                    "Collaboration infrastructure and design",
+                    "Collaboration protocols and endpoints",
+                    "Cisco IOS XE gateways and media resources",
+                    "Call control technologies",
+                    "Quality of Service (QoS)",
+                    "Collaboration applications",
+                    "On-premises, cloud and hybrid collaboration environments",
+                ]),
+            ],
+        ),
+        dict(
+            eyebrow="2. Select One Concentration Examination",
+            eyebrow_class="g",
+            intro="After the core examination, choose one concentration based on your technical interests and professional responsibilities. Candidates should select the concentration that best matches their career goals and practical experience.",
+            skill_groups=[
+                ("300-815 CLACC: Implementing Cisco Advanced Call Control On-Premises", [
+                    "Advanced call-control architecture",
+                    "Cisco Unified Communications Manager",
+                    "Dial-plan design and configuration",
+                    "Signalling and media protocols",
+                    "Voice gateways",
+                    "Session border controller technologies",
+                    "Mobility services",
+                    "Cisco Unified Communications Manager Express and Survivable Remote Site Telephony",
+                    "Specialist credential: Collaboration Call Control & Mobility Implementation",
+                ]),
+                ("300-820 CLHCT: Implementing Cisco Collaboration Hybrid and Cloud Technologies", [
+                    "Cisco Webex Suite",
+                    "Cloud calling and meeting technologies",
+                    "Collaboration devices and cloud management",
+                    "Hybrid collaboration services",
+                    "Cloud administration and security",
+                    "APIs and programmability",
+                    "Collaboration service configuration and management",
+                    "Specialist credential: Collaboration Cloud & Edge Implementation",
+                ]),
+                ("300-830 CLCCE: Implementing Cisco Collaboration Cloud Customer Experience", [
+                    "Webex Contact Center architecture",
+                    "Telephony and call routing",
+                    "Contact centre tenant configuration",
+                    "Reporting and administration",
+                    "Digital channels",
+                    "Advanced contact centre features",
+                    "AI-related capabilities in customer experience environments",
+                    "Specialist credential: Collaboration Cloud Customer Experience",
+                ]),
+            ],
+        ),
+    ],
+    overview_sections_after_who=[
+        dict(
+            eyebrow="CCNP Collaboration Certification Requirements",
+            eyebrow_class="m",
+            intro=(
+                "Cisco does not specify mandatory formal prerequisites for the CCNP Collaboration core "
+                "and concentration examinations. However, candidates should have a practical understanding "
+                "of networking, collaboration technologies and enterprise communication environments before "
+                "starting professional-level training."
+            ),
+            bullets=[
+                "Familiarity with Cisco networking technologies",
+                "Knowledge of TCP/IP and enterprise network fundamentals",
+                "Understanding of voice and video communication concepts",
+                "Basic knowledge of SIP, RTP and other collaboration protocols",
+                "Familiarity with Cisco Unified Communications Manager",
+                "Experience with dial plans and voice infrastructure",
+            ],
+            paragraphs=[
+                "A CCNA qualification or equivalent professional networking experience can provide a useful foundation. Knowledge of CUCM, voice gateways and collaboration infrastructure is also beneficial.",
+                "These are recommended preparation considerations, not formal Cisco examination eligibility requirements.",
+            ],
+        ),
+        dict(
+            eyebrow="Career Opportunities After CCNP Collaboration Certification",
+            eyebrow_class="g",
+            intro="The CCNP Collaboration certification can support professionals working in enterprise communication and unified collaboration environments.",
+            bullets=[
+                "Cisco Collaboration Engineer",
+                "Unified Communications Engineer",
+                "Voice Engineer",
+                "Collaboration Network Engineer",
+                "Cisco UC Administrator",
+                "Collaboration Solutions Architect",
+                "Webex Solutions Engineer",
+                "Contact Centre Solutions Engineer",
+                "Collaboration Technical Consultant",
+                "Network and Communications Specialist",
+            ],
+            paragraphs=[
+                "The certification demonstrates knowledge of Cisco collaboration technologies. Job opportunities and seniority depend on practical experience, technical skills and employer requirements.",
+            ],
+        ),
+        dict(
+            eyebrow="CCNP Collaboration Training in Malaysia with Nexperts Academy",
+            eyebrow_class="m",
+            intro=(
+                "Nexperts Academy offers instructor-led CCNP Collaboration training for networking and "
+                "unified communications professionals in Malaysia. The programme is structured around the "
+                "Cisco Collaboration Core examination and the selected concentration pathway."
+            ),
+            paragraphs=[
+                "The eight-day training programme provides 64 hours of instruction and practical learning activities using Cisco collaboration technologies, subject to the confirmed lab configuration.",
+                "The next planned intake is 1 February 2027, subject to confirmation by the Nexperts Academy sales team.",
+                "Contact the training team to confirm the concentration covered, lab access, course fee, exam voucher availability and training schedule.",
+            ],
+            skill_groups=[
+                ("Classroom training", [
+                    "Participate in instructor-led sessions and practical Cisco collaboration exercises at an available training location.",
+                ]),
+                ("Virtual training", [
+                    "Join scheduled instructor-led classes remotely.",
+                ]),
+                ("Hybrid training", [
+                    "Explore available arrangements combining classroom and virtual participation.",
+                ]),
+            ],
+        ),
+        dict(
+            eyebrow="Enquire About CCNP Collaboration Training with Nexperts Academy",
+            eyebrow_class="g",
+            intro=(
+                "Develop your Cisco unified communications and collaboration expertise through structured "
+                "CCNP Collaboration training in Malaysia."
+            ),
+            paragraphs=[
+                "Learn the core collaboration technologies, practise with Cisco UC lab environments and prepare for the 350-801 CLCOR core examination and your selected concentration.",
+                "Contact Nexperts Academy to discuss the next intake, concentration options, training fees, lab arrangements and examination registration.",
+            ],
+        ),
+    ],
     who_for=[
-        ("\U0001F4DE","UC engineers","Already operating Cisco UC. CCNP Collab is the senior credential."),
-        ("\U0001F31F","CCNP Enterprise holders","Lateral move into collaboration depth."),
-        ("\u2699\ufe0f","Voice architects","Designing UC for MY enterprises. CCNP-C sharpens technical depth."),
-        ("\U0001F4BC","Pre-sales engineers","Selling Webex / UC to MY customers. CCNP-C raises credibility."),
-        ("\U0001F468\u200D\U0001F4BB","Network engineers","Pivoting into collaboration. CCNA + CCNP-C is the recognised pathway."),
-        ("\u2601\ufe0f","Webex specialists","From cloud-only Webex backgrounds. CCNP-C bridges to on-prem and hybrid.")],
+        ("📞", "Unified Communications Engineers", "Configure, maintain and troubleshoot Cisco unified communications infrastructure."),
+        ("🎙", "Voice Engineers", "Work with enterprise voice platforms, gateways, dial plans and call-routing systems."),
+        ("🏗", "Collaboration Architects", "Design and implement enterprise voice, video and hybrid collaboration solutions."),
+        ("🖧", "Network Engineers", "Expand technical expertise into Cisco collaboration technologies."),
+        ("☁", "Webex Specialists", "Work with Webex Calling, Meetings, collaboration devices and hybrid communication services."),
+        ("💼", "Pre-Sales and Technical Consultants", "Evaluate, design and propose Cisco collaboration solutions to organisations."),
+        ("🏢", "Enterprise IT Professionals", "Support enterprise communication infrastructure, collaboration applications and related network services."),
+    ],
     prereqs=[
-        "CCNA (or equivalent 3+ years of professional networking experience)",
-        "Working knowledge of CUCM, dial plan and SIP",
-        "Comfortable with VoIP fundamentals \u2014 codecs, RTP, SDP",
-        "Familiarity with Cisco IOS gateways and Expressway helpful"],
-    prereqs_note="Don't have CCNA? Ask about our CCNA \u2192 CCNP Collaboration bridge programme.",
-    curriculum_eyebrow="Course Curriculum",
-    curriculum_head=("Core + concentration.","Full Cisco Collab portfolio."),
-    curriculum_intro="CCNP Collaboration requires you to pass the CLCOR core (350-801) plus one concentration exam. We cover CLCOR plus the most-popular concentration \u2014 CLCEI (300-810 Implementing Cisco Collaboration Applications).",
+        "No mandatory formal Cisco prerequisites for the CCNP Collaboration examinations",
+        "Recommended: networking fundamentals, voice and video concepts, SIP/RTP familiarity",
+        "Recommended: CUCM, dial plans and voice infrastructure experience",
+        "CCNA or equivalent professional networking experience can provide a useful foundation",
+    ],
+    prereqs_note="These are recommended preparation considerations, not formal Cisco examination eligibility requirements.",
+    curriculum_eyebrow="What Will You Learn in CCNP Collaboration Training?",
+    curriculum_head=("Core collaboration technologies.", "Pathway-aligned learning."),
+    curriculum_intro=(
+        "Nexperts Academy's CCNP Collaboration training covers core collaboration technologies and "
+        "practical Cisco UC concepts aligned with the certification pathway. The exact depth of contact "
+        "centre training depends on the selected concentration and the lab package."
+    ),
     modules=[
-        ("01","Infrastructure & Design",[
-            "CUCM cluster design and database replication",
-            "IM & Presence services and clustering",
-            "Unity Connection messaging architecture",
-            "Cisco Meeting Server (CMS) deployment",
-            "Centralised vs distributed call processing",
-            "Lab: Stand up a CUCM 14SU3 cluster with IM&P"]),
-        ("02","Call Control & Dial Plan",[
-            "Dial plan design \u2014 CSS, partitions, route patterns",
-            "Translation patterns and digit manipulation",
-            "Class of service and access lists",
-            "SIP trunking with ITSPs",
-            "Globalised dial plan with E.164",
-            "Lab: Build a 3-site dial plan with class of service"]),
-        ("03","Endpoints, Codecs & QoS",[
-            "Endpoint registration \u2014 SIP, SCCP migration",
-            "Codecs \u2014 G.711, G.729, OPUS, AAC-LD",
-            "QoS marking, queueing and policing",
-            "Webex Devices and Webex Rooms",
-            "Hybrid services \u2014 calendar, directory, calling",
-            "Lab: Apply QoS for voice + video across a 3-site WAN"]),
-        ("04","Webex Calling & Cloud",[
-            "Webex Calling architecture and provisioning",
-            "Local Gateway design and SBC integration",
-            "Hybrid Calling \u2014 expressway, ITSP",
-            "Webex Contact Center essentials",
-            "Webex Control Hub administration",
-            "Lab: Provision Webex Calling for a 200-user org with LGW"]),
-        ("05","Mobility, Security & Operations",[
-            "Mobile Remote Access (MRA) via Expressway",
-            "Single Sign-On with SAML and Okta / Entra",
-            "Secure calling \u2014 SRTP, TLS, mixed mode",
-            "Disaster recovery and backup",
-            "Real-time monitoring with RTMT",
-            "Lab: Deploy MRA via Expressway pair with SSO"]),
-        ("06","CLCOR Exam Drill",[
-            "Domain-by-domain blueprint walkthrough",
-            "Question style and pacing",
-            "Common-trap items and reading strategy",
-            "Final clearance mock at 80%+",
-            "Lab: Full CLCOR practice exam with debrief",
-            "Concentration prep: CLCEI (300-810)"])],
-    labs_eyebrow="Hands-On Cisco UC Lab",
-    labs_head=("11 builds.","Real CUCM + Webex."),
-    labs_intro="Every learner gets access to the Nexperts Cisco UC lab \u2014 CUCM, IM&P, Unity Connection, Expressway, CMS and a Webex Control Hub tenant. Every lab maps to a CLCOR or CLCEI blueprint domain.",
+        ("01", "Collaboration Infrastructure and Design", [
+            "Cisco collaboration architecture",
+            "On-premises, cloud and hybrid deployment models",
+            "Cisco collaboration infrastructure",
+            "Collaboration system sizing and bandwidth requirements",
+            "Voice and video codecs",
+            "High availability and disaster recovery",
+            "Collaboration security",
+            "QoS design considerations",
+            "Expressway and Cisco Unified Border Element",
+        ]),
+        ("02", "Collaboration Protocols and Endpoints", [
+            "Session Initiation Protocol (SIP)",
+            "Session Description Protocol (SDP)",
+            "Real-time Transport Protocol (RTP)",
+            "Secure Real-time Transport Protocol (SRTP)",
+            "Signalling and media flows",
+            "Cisco collaboration endpoints",
+            "Endpoint registration and configuration",
+            "Directory and authentication integration",
+            "Endpoint troubleshooting",
+        ]),
+        ("03", "Cisco Voice Gateways and Media Resources", [
+            "Cisco IOS XE voice gateways",
+            "Voice gateway configuration",
+            "Dial peers and call routing",
+            "Media resource configuration",
+            "Voice gateway troubleshooting",
+            "Session Border Controller concepts",
+            "PSTN connectivity",
+            "Voice infrastructure security",
+        ]),
+        ("04", "Cisco Unified Communications and Call Control", [
+            "Cisco Unified Communications Manager",
+            "Dial-plan design",
+            "Route patterns and route lists",
+            "Calling search spaces and partitions",
+            "Call permissions",
+            "Cisco IM and Presence",
+            "Cisco Unity Connection",
+            "Call-routing configuration",
+            "Unified communications troubleshooting",
+        ]),
+        ("05", "Webex Calling and Hybrid Collaboration", [
+            "Webex Calling architecture",
+            "Webex cloud collaboration services",
+            "Hybrid collaboration infrastructure",
+            "Call routing and dial plans",
+            "Webex Control Hub",
+            "Collaboration device management",
+            "Security and access management",
+            "Cloud and hybrid service administration",
+        ]),
+        ("06", "Collaboration Applications and Contact Centre Technologies", [
+            "Cisco Webex Meetings",
+            "Webex collaboration devices",
+            "Webex Contact Center concepts",
+            "Contact centre call flows",
+            "Digital customer communication channels",
+            "Collaboration application integration",
+            "Contact centre reporting and administration",
+            "Depth depends on selected concentration and lab package",
+        ]),
+        ("07", "Media and Quality of Service", [
+            "Voice and video media flows",
+            "QoS marking and classification",
+            "Network congestion considerations",
+            "Latency, jitter and packet loss",
+            "QoS trust boundaries",
+            "Media troubleshooting",
+            "Collaboration performance monitoring",
+        ]),
+    ],
+    labs_eyebrow="Practical Cisco Collaboration Labs",
+    labs_head=("Cisco UC practice.", "Lab-config dependent."),
+    labs_intro=(
+        "The CCNP Collaboration training programme includes practical learning activities designed to "
+        "reinforce key collaboration technologies. Where supported by the selected lab environment, "
+        "activities include the labs below. Additional Webex Contact Center practical activities can be "
+        "aligned to the 300-830 CLCCE concentration where that training option is provided."
+    ),
     labs=[
-        ("01","CUCM Cluster Stand-Up","Stand up a CUCM cluster with IM&P + database replication.","lt-recon","Infra"),
-        ("02","Dial Plan Design","Build a 3-site dial plan with CSS, partitions and class of service.","lt-recon","Dial"),
-        ("03","SIP Trunking","Configure SIP trunk to ITSP with E.164 globalisation.","lt-recon","Trunk"),
-        ("04","QoS for Voice + Video","Apply DSCP marking + queueing across a 3-site WAN. Validate jitter.","lt-defend","QoS"),
-        ("05","MRA via Expressway","Deploy Expressway pair (E + C). Configure MRA with SSO.","lt-defend","Mobility"),
-        ("06","Cisco Meeting Server","Deploy CMS for a 50-participant scheduled meeting. Validate join flows.","lt-recon","Meetings"),
-        ("07","Unity Connection","Configure Unity Connection with single inbox, voicemail policies.","lt-recon","Voicemail"),
-        ("08","Webex Calling Hybrid","Provision Webex Calling for 200 users with Local Gateway.","lt-recon","Webex"),
-        ("09","Webex Contact Center","Build a contact-centre flow with skills-based routing in Webex CC.","lt-recon","CC"),
-        ("10","Secure Calling","Enable SRTP + TLS in mixed mode. Validate signalling and media.","lt-defend","Security"),
-        ("11","RTMT Monitoring","Build an RTMT alert profile for production CUCM.","lt-defend","Ops")],
-    labs_footer="+ 14 micro-tasks across CUCM admin, Expressway CLI, CMS API and Webex Control Hub.",
-    exam_eyebrow="Exam Information",
-    exam_head=("Two exams.","CLCOR + concentration."),
-    exam_intro="CCNP Collaboration requires you to pass the CLCOR core (350-801, 120 minutes) plus one concentration exam. Most candidates pick CLCEI (300-810 Implementing Cisco Collaboration Applications).",
-    exam_main=dict(name="CLCOR (350-801) Core Exam",rows=[
-        ("Questions","90 \u2013 110 (multiple formats)"),
-        ("Duration","120 minutes"),
-        ("Passing score",'<span class="pass-highlight">~825 / 1000 (varies)</span>'),
-        ("Format","Pearson VUE / Online proctored"),
-        ("Validity","3 years (recertification)"),
-        ("Industry avg pass rate",'<span class="fail-note">~55% first attempt</span>'),
-        ("Nexperts pass rate",'<span class="pass-highlight">87% first attempt</span>')]),
-    exam_optional=dict(name="CLCEI (300-810) Concentration",rows=[
-        ("Questions","60 \u2013 70 (multiple formats)"),
-        ("Duration","90 minutes"),
-        ("Coverage","Implementing Cisco Collaboration Applications"),
-        ("Recommended","Most-popular concentration in MY"),
-        ("Strategy","Drill IM&P, Unity Connection workflows"),
-        ("Validity","3 years"),
-        ("Outcome","CCNP Collab awarded after both exams pass")]),
-    mock_title="Our 4-Mock Programme (Core + Conc)",
+        ("01", "Cisco Unified Communications Manager Configuration", "Explore CUCM configuration and understand how to manage users, endpoints, devices and calling services.", "lt-recon", "CUCM"),
+        ("02", "Dial-Plan and Call-Routing Implementation", "Work with route patterns, route lists, partitions and calling search spaces to understand enterprise call routing.", "lt-recon", "Dial plan"),
+        ("03", "IM and Presence Integration", "Explore Cisco IM and Presence configuration and its relationship with unified communications.", "lt-recon", "IM&P"),
+        ("04", "Cisco Unity Connection Integration", "Understand voicemail integration, user configuration and communication workflows within a Cisco UC environment.", "lt-recon", "Unity"),
+        ("05", "Expressway and Mobile Remote Access", "Explore Expressway-related components and remote access considerations for enterprise collaboration environments.", "lt-defend", "Expressway"),
+        ("06", "Webex Calling and Hybrid Services", "Understand the integration of cloud calling and hybrid collaboration capabilities with enterprise communication infrastructure.", "lt-recon", "Webex"),
+        ("07", "Voice and Media Troubleshooting", "Review signalling, media flows and QoS-related issues affecting voice and video communication.", "lt-defend", "QoS"),
+        ("08", "Collaboration Service Scenario", "Evaluate an enterprise collaboration scenario involving infrastructure, call routing, cloud services and troubleshooting.", "lt-attack", "Scenario"),
+    ],
+    labs_footer="+ Confirm the exact lab set, materials and package inclusions with enrolment. Activities depend on the selected lab configuration and concentration option.",
+    exam_tab_label="Exam Info",
+    exam_eyebrow="CCNP Collaboration Exam Details",
+    exam_head=("Core plus concentration.", "Two examinations required."),
+    exam_intro=(
+        "The CCNP Collaboration certification requires candidates to pass both the core examination and "
+        "one concentration examination. Exam prices are Cisco's published US prices and may be subject to "
+        "change, taxes or applicable booking conditions. Examination fees are separate from the Nexperts "
+        "Academy training fee. Confirm examination voucher arrangements before enrolling."
+    ),
+    exam_main=dict(
+        name="Core examination — 350-801 CLCOR",
+        rows=[
+            ("Examination name", "Implementing and Operating Cisco Collaboration Core Technologies"),
+            ("Exam code", "350-801 CLCOR"),
+            ("Duration", "120 minutes"),
+            ("Published exam price", "US$400"),
+            ("Language", "English"),
+            ("Prerequisites", "None (formal)"),
+            ("Result", "Pass/Fail"),
+            ("Specialist credential", "Cisco Certified Specialist - Collaboration Core"),
+        ],
+    ),
+    exam_optional=dict(
+        name="Concentration examination — choose one",
+        rows=[
+            ("Options", "300-815 CLACC · 300-820 CLHCT · 300-830 CLCCE"),
+            ("Duration", "90 minutes"),
+            ("Published exam price", "US$300"),
+            ("Language", "English"),
+            ("Prerequisites", "None (formal)"),
+            ("Result", "Pass/Fail"),
+            ("Outcome", "CCNP Collaboration after core + one concentration"),
+        ],
+    ),
+    mock_title="Examination preparation",
     mock_programme=[
-        ("01","CLCOR Diagnostic","End of day 4. Sets the CLCOR baseline. Average 58%."),
-        ("02","CLCOR Clearance","Mid-course. Full timed CLCOR simulation. 80%+ before booking."),
-        ("03","CLCEI Diagnostic","End of day 6. Sets the CLCEI baseline. Average 64%."),
-        ("04","CLCEI Clearance","End of day 8. Full timed CLCEI simulation. 80%+ before booking.")],
-    pass_rate=87,
-    pass_head_html='87% of our CCNP Collab candidates<br>pass <em>CLCOR on first attempt.</em>',
-    pass_intro="The Cisco global first-attempt rate for CLCOR sits around 55% \u2014 the toughest of the CCNP family. We hit 87% by spending 60% of class time in the lab and gating booking on a clearance mock. CLCEI first-attempt rate is 90%.",
-    pass_pills=["Real Cisco UC lab","Dual-mock programme","87% CLCOR first attempt","90% CLCEI first attempt"],
+        ("01", "Core pathway review", "Structured coverage of 350-801 CLCOR topics and collaboration workflows."),
+        ("02", "Concentration focus", "Align revision to the selected concentration examination."),
+        ("03", "Scenario and lab practice", "Reinforce call control, hybrid services and troubleshooting activities."),
+    ],
+    pass_tab_label="Exam Preparation",
+    pass_rate=0,
+    pass_head_html="Prepare with Cisco UC labs.<br><em>No pass-rate claims.</em>",
+    pass_intro=(
+        "We do not publish unverified pass rates for CCNP Collaboration. Outcomes depend on attendance, "
+        "lab practice, examination preparation and the concentration pathway you select."
+    ),
+    pass_pills=["Instructor-led", "Cisco UC labs", "CLCOR focus", "Concentration choice"],
     pass_compare=[
-        ("Industry average: ~55%","Most candidates revise theory but never operate CUCM, Expressway or Webex. The exam is broad and the protocols are unforgiving \u2014 SIP / SCCP / SRTP / TLS at depth."),
-        ("Nexperts: 87%","We give learners real lab access for 8 days, plus 30 days post-course. We drill the CLCOR blueprint and gate on a clearance mock. By exam day, the workflows are reflexive.")],
-    next_eyebrow="Your Cisco Collab Path",
-    next_head=("CCNP Collab pairs with","CCIE Collab and Webex specialty."),
-    next_steps_intro="CCNP Collab is the senior individual-contributor credential. From here, candidates aim at CCIE Collaboration (the full lab cert) or stack with Webex specialist tracks.",
+        ("Theory-only exam prep", "Limited exposure to CUCM, dial plans, Expressway, Webex and media troubleshooting."),
+        ("Nexperts CCNP Collaboration pathway", "Instructor-led training with Cisco UC lab activities and structured examination preparation."),
+    ],
+    next_eyebrow="Your Cisco collaboration path",
+    next_head=("From CCNP Collaboration", "to related Cisco tracks."),
+    next_steps_intro=(
+        "Your next step depends on your role. Some professionals continue toward CCIE Collaboration. "
+        "Others deepen Webex, contact centre or enterprise networking skills."
+    ),
     next_steps=[
-        ("Before this","CCNA","Required base Cisco credential. Most candidates have CCNA + 2\u20133 years voice experience.","View CCNA \u2192"),
-        ("You are here","CCNP Collaboration","Senior Cisco collaboration \u2014 CUCM, video, meetings, Webex, contact centre.","Currently viewing \u2192"),
-        ("Recommended next","CCIE Collaboration or Webex Spec.","CCIE Collab (8-hour lab) or Webex specialist tracks.","View CCNP Enterprise \u2192")],
+        ("Useful foundation", "CCNA / networking experience", "Recommended networking and collaboration foundations.", "View →"),
+        ("You are here", "CCNP Collaboration", "Core CLCOR plus one concentration examination.", "Currently viewing →"),
+        ("Also explore", "CCNP Enterprise / CCIE Collab", "Enterprise networking depth or expert-level collaboration.", "Browse →"),
+    ],
     path_name="Cisco collaboration",
-    path_chips=[("CCNA","prev"),("CCNP-C","you"),("CCIE-C","next"),("Webex Spec","prev"),("CCNP-Ent","prev")],
-    salary_html='Expected salary range after CCNP Collaboration: <strong style="color:#86efac">RM 10,500 \u2013 RM 16,500/month</strong> for senior UC engineer roles in MY MNCs and integrators.',
-    reviews_eyebrow="Student Reviews",
-    reviews_head=("What our CCNP Collab","engineers say."),
-    reviews_summary=("4.7",78,18,4,52),
+    path_chips=[("Networking foundations", "prev"), ("CCNP Collab", "you"), ("CCIE / Webex depth", "next")],
+    salary_html=(
+        "The certification demonstrates knowledge of Cisco collaboration technologies. Job opportunities "
+        "and seniority depend on practical experience, technical skills and employer requirements."
+    ),
+    reviews_eyebrow="Learner feedback",
+    reviews_head=("Reviews", "coming soon."),
+    reviews_summary=("—", 0, 0, 0, 0),
     reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","Most current Cisco collab content I've seen anywhere. Webex Calling + LGW lab is exactly what's selling in MY today. We won an RFP after I cleared the cert.","rav-b","JL","Jeremy Lim","Senior UC Engineer \u00b7 NTT MY","\u2713 CLCOR + CLCEI first attempt"),
-        ("\u2605\u2605\u2605\u2605","Dial plan design is the only single drill that maps to my actual job. We migrated 4 sites onto a globalised E.164 plan after the course.","rav-m","SD","Saiful Daud","UC Architect \u00b7 Maxis","\u2713 CLCOR first attempt"),
-        ("\u2605\u2605\u2605\u2605\u2605","Coming from cloud-only Webex. CCNP Collab gave me the on-prem and hybrid depth I was missing. Lab access for 30 days post-course was crucial.","rav-g","KP","Kavitha Panchavarnam","Webex Specialist \u00b7 Telekom MY","\u2713 CLCOR first attempt"),
-        ("\u2605\u2605\u2605\u2605","8 days is intense but the labs are unmatched. Cisco Meeting Server + Webex Contact Center labs were the highlights.","rav-a","HS","Hassan Suleiman","Network Engineer \u00b7 PETRONAS Digital","\u2713 CLCOR + CLCEI first attempt")],
-    price="RM 8,000", price_orig="RM 9,200", price_save="Save 13%",
-    price_note="Per person \u00b7 Includes Cisco UC lab, courseware",
+        ("★★★★★", "Verified CCNP Collaboration participant testimonials will appear here after the first soft-claim cohorts.", "rav-b", "NX", "Nexperts", "Academy", "✓ Pending"),
+    ],
+    price="Enquire",
+    price_orig="",
+    price_save="",
+    price_note=(
+        "Training fees confirmed at enrolment · Cisco exam fees published separately · "
+        "Examination vouchers not included in the current offering"
+    ),
     sidebar_meta=[
-        ("Duration","8 days / 64 hrs"),
-        ("Next intake","19 May 2026"),
-        ("Format","On-site \u00b7 Hybrid \u00b7 Virtual"),
-        ("Level","Professional"),
-        ("Language","English"),
-        ("Cert body","Cisco"),
-        ("Exam",'<span class="smeta-badge">Not included</span>')],
+        ("Duration", "8 days / 64 hours"),
+        ("Next intake", "1 February 2027 (subject to confirmation)"),
+        ("Format", "Instructor-led with Cisco UC labs"),
+        ("Delivery", "Classroom · Virtual · Hybrid"),
+        ("Level", "Professional"),
+        ("Language", "English"),
+        ("Cert body", "Cisco"),
+        ("Exam", '<span class="smeta-badge">Not included</span>'),
+    ],
     whats_included=[
-        "Cisco official courseware (CLCOR + CLCEI)",
-        "Exam fee not included — arrange separately",
-        "Cisco UC lab access (8 days + 30 days post)",
-        "4 timed mock exams across CLCOR + CLCEI",
-        "CUCM + Expressway + CMS reference templates",
-        "Webex Calling LGW deployment playbook",
-        "Post-course instructor access (45 days)",
-        "Cisco digital badge via Credly"],
+        "Instructor-led CCNP Collaboration pathway coverage",
+        "Practical Cisco Unified Communications lab activities (subject to lab configuration)",
+        "Structured preparation for 350-801 CLCOR",
+        "Guidance on concentration examination choices",
+        "Classroom, virtual and hybrid delivery options",
+        "Examination vouchers not included in the current course offering",
+    ],
     verify_items=[
-        "Verifiable on Cisco Certification Tracker",
-        "Digital badge via Credly / Cisco",
-        "Industry-standard credential",
-        "LinkedIn certificate integration"],
-    guarantee_text="Follow our programme and clear the mock threshold before booking. Dedicated exam coaching and instructor support included.",
+        "Official CCNP Collaboration certification is awarded by Cisco upon passing the required examinations",
+        "Training completion is distinct from certification",
+        "Confirm course fee, lab access, concentration coverage and voucher arrangements before enrolment",
+    ],
+    guarantee_text=(
+        "Attend sessions and complete guided lab activities — we support your examination preparation plan. "
+        "Exam booking and vouchers are confirmed separately."
+    ),
+    faqs=[
+        (
+            "What is CCNP Collaboration certification?",
+            "CCNP Collaboration is a professional Cisco certification that validates expertise in implementing and managing Cisco collaboration technologies, including voice, video, unified communications, call control, cloud and hybrid services.",
+        ),
+        (
+            "How do I get CCNP Collaboration certified?",
+            "You must pass the 350-801 CLCOR core examination and one eligible concentration examination: 300-815 CLACC, 300-820 CLHCT or 300-830 CLCCE.",
+        ),
+        (
+            "What is the 350-801 CLCOR exam?",
+            "350-801 CLCOR is the Implementing and Operating Cisco Collaboration Core Technologies examination. It covers collaboration infrastructure, design, protocols, endpoints, gateways, call control, QoS and collaboration applications.",
+        ),
+        (
+            "What are the CCNP Collaboration concentration exams?",
+            "Cisco currently lists three concentration examinations: 300-815 CLACC (Implementing Cisco Advanced Call Control On-Premises), 300-820 CLHCT (Implementing Cisco Collaboration Hybrid and Cloud Technologies), and 300-830 CLCCE (Implementing Cisco Collaboration Cloud Customer Experience). Candidates select one concentration examination to complete the CCNP Collaboration certification requirements.",
+        ),
+        (
+            "What are the prerequisites for CCNP Collaboration?",
+            "Cisco does not specify formal prerequisites for the CCNP Collaboration examinations. However, knowledge of Cisco networking, voice infrastructure, collaboration protocols and enterprise communication systems is recommended.",
+        ),
+        (
+            "Is CCNA required for CCNP Collaboration?",
+            "No. CCNA is not a mandatory formal prerequisite for the CCNP Collaboration examinations. However, CCNA-level networking knowledge or equivalent professional experience can help candidates prepare for the professional-level topics.",
+        ),
+        (
+            "How long does CCNP Collaboration training take?",
+            "The Nexperts Academy programme is planned as eight days of instructor-led training, covering 64 hours. The exact schedule and concentration-specific training coverage should be confirmed before enrolment.",
+        ),
+        (
+            "How much does the CCNP Collaboration exam cost?",
+            "Cisco's published US examination prices are US$400 for the 350-801 CLCOR core examination and US$300 for the selected concentration examination. These are examination fees and are separate from the training fee.",
+        ),
+        (
+            "What is the difference between CCNP Collaboration and CCNP Enterprise?",
+            "CCNP Collaboration focuses on enterprise communication technologies such as unified communications, voice, video, call control, Webex services and hybrid collaboration. CCNP Enterprise focuses on enterprise networking technologies, including routing, switching, network design and automation.",
+        ),
+        (
+            "Is CCNP Collaboration suitable for network engineers?",
+            "Yes. Network engineers with a good understanding of networking fundamentals can expand their expertise into voice, video, collaboration infrastructure and cloud-based communication solutions.",
+        ),
+        (
+            "What is the difference between CLACC, CLHCT and CLCCE?",
+            "CLACC focuses on advanced on-premises call control and mobility. CLHCT focuses on hybrid and cloud collaboration technologies. CLCCE focuses on cloud customer experience and Webex Contact Center technologies.",
+        ),
+        (
+            "How long is CCNP Collaboration certification valid?",
+            "Cisco professional-level certifications are valid for three years. Candidates must meet Cisco's recertification requirements before the certification expires.",
+        ),
+        (
+            "Does Nexperts Academy include the CCNP Collaboration exam voucher?",
+            "The current course listing indicates that examination vouchers are not included. Contact Nexperts Academy to confirm the current package, examination costs and registration arrangements.",
+        ),
+        (
+            "Can I attend CCNP Collaboration training online?",
+            "Yes. Nexperts Academy lists classroom, virtual and hybrid delivery options. Contact the team to confirm the delivery arrangement for the next available intake.",
+        ),
+    ],
+    faq_head=("CCNP Collaboration", "FAQs."),
 ))
 
 
-# ============================================================================
+#==============================================================================
+BATCH.append({'slug': 'ccnp-collaboration',
+ 'seo_title': 'CCNP Collaboration Training in Malaysia | Nexperts Academy',
+ 'seo_description': 'Prepare for CCNP Collaboration certification in Malaysia with 350-801 CLCOR '
+                    'training, Cisco UC labs and concentration exam preparation at Nexperts '
+                    'Academy.',
+ 'seo_keywords': 'CCNP Collaboration Training Malaysia, 350-801 CLCOR, Cisco Collaboration, CCNP '
+                 'Collaboration certification, Cisco UC training Malaysia, Nexperts Academy',
+ 'canonical_path': '/courses/ccnp-collaboration',
+ 'title': 'CCNP Collaboration',
+ 'title_html': 'CCNP Collaboration Training in Malaysia',
+ 'hidden_course_title': 'CCNP Collaboration',
+ 'vendor_short': 'Cisco',
+ 'watermark': 'CCNP-C',
+ 'crumb_vendor': 'Cisco',
+ 'subtitle': 'Develop advanced Cisco collaboration skills with CCNP Collaboration training from '
+             'Nexperts Academy in Malaysia.',
+ 'badges': [('cb-vendor', 'Cisco'),
+            ('cb-level', 'Professional'),
+            ('cb-new', '350-801 CLCOR'),
+            ('cb-hot', 'Collaboration')],
+ 'hero_meta': [('⏱', 'Duration', '8 days / 64 hours', None),
+               ('💻', 'Format', 'Instructor-led with Cisco UC labs', None),
+               ('🌐', 'Delivery', 'Classroom · Virtual · Hybrid', None),
+               ('📅', 'Next intake', '1 February 2027 (subject to confirmation)', None),
+               ('📜', 'Exam', 'Vouchers not included', None)],
+ 'hero_img': '../image/people-taking-part-high-protocol-event.jpg',
+ 'quick_wins': [('01',
+                 'Develop Cisco Unified Communications skills',
+                 'Call control, dial plans, endpoints, messaging, gateways and collaboration '
+                 'applications.'),
+                ('02',
+                 'Understand on-premises and hybrid collaboration',
+                 'Explore how Cisco collaboration infrastructure integrates with cloud and hybrid '
+                 'services.'),
+                ('03',
+                 'Work with Cisco Webex technologies',
+                 'Webex Calling, Meetings, collaboration devices and cloud-based services in the '
+                 'pathway.'),
+                ('04',
+                 'Prepare for professional certification',
+                 'Focus on 350-801 CLCOR and choose one concentration examination.')],
+ 'overview_eyebrow': 'CCNP Collaboration Training Malaysia',
+ 'overview_head': ('Cisco collaboration.', 'Core plus concentration.'),
+ 'overview_p1': 'The Cisco Certified Network Professional (CCNP) Collaboration certification '
+                'validates your ability to implement and manage Cisco collaboration technologies '
+                'across on-premises, cloud and hybrid environments.',
+ 'overview_p2': 'This professional certification pathway covers unified communications, call '
+                'control, voice gateways, collaboration applications, Webex services, media '
+                'technologies and Quality of Service (QoS).',
+ 'overview_quote': 'The CCNP Collaboration certification requires candidates to pass the core '
+                   'examination, 350-801 CLCOR, and one concentration examination of their choice.',
+ 'overview_p3': 'Nexperts Academy offers instructor-led CCNP Collaboration certification training '
+                'with practical Cisco Unified Communications (UC) lab activities, structured '
+                'examination preparation and case-based learning. Contact the team to confirm '
+                'concentration coverage, lab access, course fee and schedule.',
+ 'overview_sections': [{'eyebrow': 'CCNP Collaboration Course Details',
+                        'eyebrow_class': 'g',
+                        'intro': 'Key details for the current Nexperts Academy course listing.',
+                        'bullets': ['Certification: Cisco Certified Network Professional (CCNP) '
+                                    'Collaboration',
+                                    'Core examination: 350-801 CLCOR',
+                                    'Concentration examination: Choose one eligible CCNP '
+                                    'Collaboration concentration',
+                                    'Duration: 8 days (64 hours)',
+                                    'Format: Instructor-led training with Cisco UC lab activities',
+                                    'Delivery: Classroom, virtual and hybrid',
+                                    'Level: Professional',
+                                    'Language: English',
+                                    'Next intake: 1 February 2027 (subject to confirmation)',
+                                    'Examination vouchers: Not included in the current course '
+                                    'offering']},
+                       {'eyebrow': 'What Is CCNP Collaboration Certification?',
+                        'eyebrow_class': 'm',
+                        'intro': 'CCNP Collaboration is a professional-level Cisco certification '
+                                 'designed for networking and collaboration professionals who '
+                                 'implement, operate and troubleshoot enterprise collaboration '
+                                 'solutions.',
+                        'paragraphs': ['The certification demonstrates knowledge of Cisco '
+                                       'collaboration technologies, including call control, '
+                                       'collaboration infrastructure, endpoints, voice gateways, '
+                                       'cloud services, hybrid services and collaboration '
+                                       'applications.',
+                                       'Professionals pursuing CCNP Collaboration develop the '
+                                       'ability to work with enterprise unified communications '
+                                       'environments and support business communication through '
+                                       'voice, video, meetings and contact centre technologies.',
+                                       'Passing the core and concentration examinations awards the '
+                                       'CCNP Collaboration certification. Candidates also earn the '
+                                       'corresponding Cisco Certified Specialist credentials for '
+                                       'examinations successfully completed.'],
+                        'skill_groups': [('Certification pathway',
+                                          ['Core exam: 350-801 CLCOR — Implementing and Operating '
+                                           'Cisco Collaboration Core Technologies',
+                                           'One CCNP Collaboration concentration examination '
+                                           "selected from Cisco's available options"])]},
+                       {'eyebrow': 'Why Choose CCNP Collaboration Training with Nexperts Academy?',
+                        'eyebrow_class': 'g',
+                        'intro': 'Enterprise communication environments combine voice '
+                                 'infrastructure, video collaboration, cloud calling, contact '
+                                 'centre services and network technologies. Professionals need the '
+                                 'ability to configure, integrate and troubleshoot these '
+                                 'components.',
+                        'paragraphs': ["Nexperts Academy's CCNP Collaboration training focuses on "
+                                       'the technical knowledge and practical activities required '
+                                       'to work with Cisco collaboration solutions.'],
+                        'skill_groups': [('Develop Cisco Unified Communications skills',
+                                          ['Understand call control, dial plans, endpoints, '
+                                           'messaging, gateways and collaboration applications.']),
+                                         ('Understand on-premises and hybrid collaboration',
+                                          ['Explore how Cisco collaboration infrastructure '
+                                           'integrates with cloud and hybrid services.']),
+                                         ('Work with Cisco Webex technologies',
+                                          ['Learn about Webex Calling, Webex Meetings, '
+                                           'collaboration devices and cloud-based services covered '
+                                           'by the pathway.']),
+                                         ('Strengthen troubleshooting capabilities',
+                                          ['Develop an understanding of voice, video, '
+                                           'call-routing, connectivity, signalling and '
+                                           'media-quality troubleshooting.']),
+                                         ('Practise with Cisco collaboration labs',
+                                          ['Build familiarity with CUCM, IM and Presence, Unity '
+                                           'Connection, Expressway and Webex services where '
+                                           'included in the selected lab configuration.']),
+                                         ('Prepare for professional certification',
+                                          ['Understand the CCNP Collaboration core exam and '
+                                           'available concentration choices. Develop a focused '
+                                           'preparation plan based on the selected '
+                                           'examination.'])]},
+                       {'eyebrow': 'CCNP Collaboration Certification Pathway',
+                        'eyebrow_class': 'm',
+                        'intro': 'To achieve CCNP Collaboration, candidates must pass one core '
+                                 'examination and one concentration examination.',
+                        'subtitle': '1. Core Exam: 350-801 CLCOR',
+                        'paragraphs': ['Implementing and Operating Cisco Collaboration Core '
+                                       'Technologies. The 350-801 CLCOR exam assesses knowledge of '
+                                       'the core technologies used to implement and operate Cisco '
+                                       'collaboration solutions.',
+                                       'Passing 350-801 CLCOR also awards the Cisco Certified '
+                                       'Specialist - Collaboration Core certification.'],
+                        'skill_groups': [('Key CLCOR areas',
+                                          ['Collaboration infrastructure and design',
+                                           'Collaboration protocols and endpoints',
+                                           'Cisco IOS XE gateways and media resources',
+                                           'Call control technologies',
+                                           'Quality of Service (QoS)',
+                                           'Collaboration applications',
+                                           'On-premises, cloud and hybrid collaboration '
+                                           'environments'])]},
+                       {'eyebrow': '2. Select One Concentration Examination',
+                        'eyebrow_class': 'g',
+                        'intro': 'After the core examination, choose one concentration based on '
+                                 'your technical interests and professional responsibilities. '
+                                 'Candidates should select the concentration that best matches '
+                                 'their career goals and practical experience.',
+                        'skill_groups': [('300-815 CLACC: Implementing Cisco Advanced Call Control '
+                                          'On-Premises',
+                                          ['Advanced call-control architecture',
+                                           'Cisco Unified Communications Manager',
+                                           'Dial-plan design and configuration',
+                                           'Signalling and media protocols',
+                                           'Voice gateways',
+                                           'Session border controller technologies',
+                                           'Mobility services',
+                                           'Cisco Unified Communications Manager Express and '
+                                           'Survivable Remote Site Telephony',
+                                           'Specialist credential: Collaboration Call Control & '
+                                           'Mobility Implementation']),
+                                         ('300-820 CLHCT: Implementing Cisco Collaboration Hybrid '
+                                          'and Cloud Technologies',
+                                          ['Cisco Webex Suite',
+                                           'Cloud calling and meeting technologies',
+                                           'Collaboration devices and cloud management',
+                                           'Hybrid collaboration services',
+                                           'Cloud administration and security',
+                                           'APIs and programmability',
+                                           'Collaboration service configuration and management',
+                                           'Specialist credential: Collaboration Cloud & Edge '
+                                           'Implementation']),
+                                         ('300-830 CLCCE: Implementing Cisco Collaboration Cloud '
+                                          'Customer Experience',
+                                          ['Webex Contact Center architecture',
+                                           'Telephony and call routing',
+                                           'Contact centre tenant configuration',
+                                           'Reporting and administration',
+                                           'Digital channels',
+                                           'Advanced contact centre features',
+                                           'AI-related capabilities in customer experience '
+                                           'environments',
+                                           'Specialist credential: Collaboration Cloud Customer '
+                                           'Experience'])]}],
+ 'overview_sections_after_who': [{'eyebrow': 'CCNP Collaboration Certification Requirements',
+                                  'eyebrow_class': 'm',
+                                  'intro': 'Cisco does not specify mandatory formal prerequisites '
+                                           'for the CCNP Collaboration core and concentration '
+                                           'examinations. However, candidates should have a '
+                                           'practical understanding of networking, collaboration '
+                                           'technologies and enterprise communication environments '
+                                           'before starting professional-level training.',
+                                  'bullets': ['Familiarity with Cisco networking technologies',
+                                              'Knowledge of TCP/IP and enterprise network '
+                                              'fundamentals',
+                                              'Understanding of voice and video communication '
+                                              'concepts',
+                                              'Basic knowledge of SIP, RTP and other collaboration '
+                                              'protocols',
+                                              'Familiarity with Cisco Unified Communications '
+                                              'Manager',
+                                              'Experience with dial plans and voice '
+                                              'infrastructure'],
+                                  'paragraphs': ['A CCNA qualification or equivalent professional '
+                                                 'networking experience can provide a useful '
+                                                 'foundation. Knowledge of CUCM, voice gateways '
+                                                 'and collaboration infrastructure is also '
+                                                 'beneficial.',
+                                                 'These are recommended preparation '
+                                                 'considerations, not formal Cisco examination '
+                                                 'eligibility requirements.']},
+                                 {'eyebrow': 'Career Opportunities After CCNP Collaboration '
+                                             'Certification',
+                                  'eyebrow_class': 'g',
+                                  'intro': 'The CCNP Collaboration certification can support '
+                                           'professionals working in enterprise communication and '
+                                           'unified collaboration environments.',
+                                  'bullets': ['Cisco Collaboration Engineer',
+                                              'Unified Communications Engineer',
+                                              'Voice Engineer',
+                                              'Collaboration Network Engineer',
+                                              'Cisco UC Administrator',
+                                              'Collaboration Solutions Architect',
+                                              'Webex Solutions Engineer',
+                                              'Contact Centre Solutions Engineer',
+                                              'Collaboration Technical Consultant',
+                                              'Network and Communications Specialist'],
+                                  'paragraphs': ['The certification demonstrates knowledge of '
+                                                 'Cisco collaboration technologies. Job '
+                                                 'opportunities and seniority depend on practical '
+                                                 'experience, technical skills and employer '
+                                                 'requirements.']},
+                                 {'eyebrow': 'CCNP Collaboration Training in Malaysia with '
+                                             'Nexperts Academy',
+                                  'eyebrow_class': 'm',
+                                  'intro': 'Nexperts Academy offers instructor-led CCNP '
+                                           'Collaboration training for networking and unified '
+                                           'communications professionals in Malaysia. The '
+                                           'programme is structured around the Cisco Collaboration '
+                                           'Core examination and the selected concentration '
+                                           'pathway.',
+                                  'paragraphs': ['The eight-day training programme provides 64 '
+                                                 'hours of instruction and practical learning '
+                                                 'activities using Cisco collaboration '
+                                                 'technologies, subject to the confirmed lab '
+                                                 'configuration.',
+                                                 'The next planned intake is 1 February 2027, '
+                                                 'subject to confirmation by the Nexperts Academy '
+                                                 'sales team.',
+                                                 'Contact the training team to confirm the '
+                                                 'concentration covered, lab access, course fee, '
+                                                 'exam voucher availability and training '
+                                                 'schedule.'],
+                                  'skill_groups': [('Classroom training',
+                                                    ['Participate in instructor-led sessions and '
+                                                     'practical Cisco collaboration exercises at '
+                                                     'an available training location.']),
+                                                   ('Virtual training',
+                                                    ['Join scheduled instructor-led classes '
+                                                     'remotely.']),
+                                                   ('Hybrid training',
+                                                    ['Explore available arrangements combining '
+                                                     'classroom and virtual participation.'])]},
+                                 {'eyebrow': 'Enquire About CCNP Collaboration Training with '
+                                             'Nexperts Academy',
+                                  'eyebrow_class': 'g',
+                                  'intro': 'Develop your Cisco unified communications and '
+                                           'collaboration expertise through structured CCNP '
+                                           'Collaboration training in Malaysia.',
+                                  'paragraphs': ['Learn the core collaboration technologies, '
+                                                 'practise with Cisco UC lab environments and '
+                                                 'prepare for the 350-801 CLCOR core examination '
+                                                 'and your selected concentration.',
+                                                 'Contact Nexperts Academy to discuss the next '
+                                                 'intake, concentration options, training fees, '
+                                                 'lab arrangements and examination '
+                                                 'registration.']}],
+ 'who_for': [('📞',
+              'Unified Communications Engineers',
+              'Configure, maintain and troubleshoot Cisco unified communications infrastructure.'),
+             ('🎙',
+              'Voice Engineers',
+              'Work with enterprise voice platforms, gateways, dial plans and call-routing '
+              'systems.'),
+             ('🏗',
+              'Collaboration Architects',
+              'Design and implement enterprise voice, video and hybrid collaboration solutions.'),
+             ('🖧',
+              'Network Engineers',
+              'Expand technical expertise into Cisco collaboration technologies.'),
+             ('☁',
+              'Webex Specialists',
+              'Work with Webex Calling, Meetings, collaboration devices and hybrid communication '
+              'services.'),
+             ('💼',
+              'Pre-Sales and Technical Consultants',
+              'Evaluate, design and propose Cisco collaboration solutions to organisations.'),
+             ('🏢',
+              'Enterprise IT Professionals',
+              'Support enterprise communication infrastructure, collaboration applications and '
+              'related network services.')],
+ 'prereqs': ['No mandatory formal Cisco prerequisites for the CCNP Collaboration examinations',
+             'Recommended: networking fundamentals, voice and video concepts, SIP/RTP familiarity',
+             'Recommended: CUCM, dial plans and voice infrastructure experience',
+             'CCNA or equivalent professional networking experience can provide a useful '
+             'foundation'],
+ 'prereqs_note': 'These are recommended preparation considerations, not formal Cisco examination '
+                 'eligibility requirements.',
+ 'curriculum_eyebrow': 'What Will You Learn in CCNP Collaboration Training?',
+ 'curriculum_head': ('Core collaboration technologies.', 'Pathway-aligned learning.'),
+ 'curriculum_intro': "Nexperts Academy's CCNP Collaboration training covers core collaboration "
+                     'technologies and practical Cisco UC concepts aligned with the certification '
+                     'pathway. The exact depth of contact centre training depends on the selected '
+                     'concentration and the lab package.',
+ 'modules': [('01',
+              'Collaboration Infrastructure and Design',
+              ['Cisco collaboration architecture',
+               'On-premises, cloud and hybrid deployment models',
+               'Cisco collaboration infrastructure',
+               'Collaboration system sizing and bandwidth requirements',
+               'Voice and video codecs',
+               'High availability and disaster recovery',
+               'Collaboration security',
+               'QoS design considerations',
+               'Expressway and Cisco Unified Border Element']),
+             ('02',
+              'Collaboration Protocols and Endpoints',
+              ['Session Initiation Protocol (SIP)',
+               'Session Description Protocol (SDP)',
+               'Real-time Transport Protocol (RTP)',
+               'Secure Real-time Transport Protocol (SRTP)',
+               'Signalling and media flows',
+               'Cisco collaboration endpoints',
+               'Endpoint registration and configuration',
+               'Directory and authentication integration',
+               'Endpoint troubleshooting']),
+             ('03',
+              'Cisco Voice Gateways and Media Resources',
+              ['Cisco IOS XE voice gateways',
+               'Voice gateway configuration',
+               'Dial peers and call routing',
+               'Media resource configuration',
+               'Voice gateway troubleshooting',
+               'Session Border Controller concepts',
+               'PSTN connectivity',
+               'Voice infrastructure security']),
+             ('04',
+              'Cisco Unified Communications and Call Control',
+              ['Cisco Unified Communications Manager',
+               'Dial-plan design',
+               'Route patterns and route lists',
+               'Calling search spaces and partitions',
+               'Call permissions',
+               'Cisco IM and Presence',
+               'Cisco Unity Connection',
+               'Call-routing configuration',
+               'Unified communications troubleshooting']),
+             ('05',
+              'Webex Calling and Hybrid Collaboration',
+              ['Webex Calling architecture',
+               'Webex cloud collaboration services',
+               'Hybrid collaboration infrastructure',
+               'Call routing and dial plans',
+               'Webex Control Hub',
+               'Collaboration device management',
+               'Security and access management',
+               'Cloud and hybrid service administration']),
+             ('06',
+              'Collaboration Applications and Contact Centre Technologies',
+              ['Cisco Webex Meetings',
+               'Webex collaboration devices',
+               'Webex Contact Center concepts',
+               'Contact centre call flows',
+               'Digital customer communication channels',
+               'Collaboration application integration',
+               'Contact centre reporting and administration',
+               'Depth depends on selected concentration and lab package']),
+             ('07',
+              'Media and Quality of Service',
+              ['Voice and video media flows',
+               'QoS marking and classification',
+               'Network congestion considerations',
+               'Latency, jitter and packet loss',
+               'QoS trust boundaries',
+               'Media troubleshooting',
+               'Collaboration performance monitoring'])],
+ 'labs_eyebrow': 'Practical Cisco Collaboration Labs',
+ 'labs_head': ('Cisco UC practice.', 'Lab-config dependent.'),
+ 'labs_intro': 'The CCNP Collaboration training programme includes practical learning activities '
+               'designed to reinforce key collaboration technologies. Where supported by the '
+               'selected lab environment, activities include the labs below. Additional Webex '
+               'Contact Center practical activities can be aligned to the 300-830 CLCCE '
+               'concentration where that training option is provided.',
+ 'labs': [('01',
+           'Cisco Unified Communications Manager Configuration',
+           'Explore CUCM configuration and understand how to manage users, endpoints, devices and '
+           'calling services.',
+           'lt-recon',
+           'CUCM'),
+          ('02',
+           'Dial-Plan and Call-Routing Implementation',
+           'Work with route patterns, route lists, partitions and calling search spaces to '
+           'understand enterprise call routing.',
+           'lt-recon',
+           'Dial plan'),
+          ('03',
+           'IM and Presence Integration',
+           'Explore Cisco IM and Presence configuration and its relationship with unified '
+           'communications.',
+           'lt-recon',
+           'IM&P'),
+          ('04',
+           'Cisco Unity Connection Integration',
+           'Understand voicemail integration, user configuration and communication workflows '
+           'within a Cisco UC environment.',
+           'lt-recon',
+           'Unity'),
+          ('05',
+           'Expressway and Mobile Remote Access',
+           'Explore Expressway-related components and remote access considerations for enterprise '
+           'collaboration environments.',
+           'lt-defend',
+           'Expressway'),
+          ('06',
+           'Webex Calling and Hybrid Services',
+           'Understand the integration of cloud calling and hybrid collaboration capabilities with '
+           'enterprise communication infrastructure.',
+           'lt-recon',
+           'Webex'),
+          ('07',
+           'Voice and Media Troubleshooting',
+           'Review signalling, media flows and QoS-related issues affecting voice and video '
+           'communication.',
+           'lt-defend',
+           'QoS'),
+          ('08',
+           'Collaboration Service Scenario',
+           'Evaluate an enterprise collaboration scenario involving infrastructure, call routing, '
+           'cloud services and troubleshooting.',
+           'lt-attack',
+           'Scenario')],
+ 'labs_footer': '+ Confirm the exact lab set, materials and package inclusions with enrolment. '
+                'Activities depend on the selected lab configuration and concentration option.',
+ 'exam_tab_label': 'Exam Info',
+ 'exam_eyebrow': 'CCNP Collaboration Exam Details',
+ 'exam_head': ('Core plus concentration.', 'Two examinations required.'),
+ 'exam_intro': 'The CCNP Collaboration certification requires candidates to pass both the core '
+               "examination and one concentration examination. Exam prices are Cisco's published "
+               'US prices and may be subject to change, taxes or applicable booking conditions. '
+               'Examination fees are separate from the Nexperts Academy training fee. Confirm '
+               'examination voucher arrangements before enrolling.',
+ 'exam_main': {'name': 'Core examination — 350-801 CLCOR',
+               'rows': [('Examination name',
+                         'Implementing and Operating Cisco Collaboration Core Technologies'),
+                        ('Exam code', '350-801 CLCOR'),
+                        ('Duration', '120 minutes'),
+                        ('Published exam price', 'US$400'),
+                        ('Language', 'English'),
+                        ('Prerequisites', 'None (formal)'),
+                        ('Result', 'Pass/Fail'),
+                        ('Specialist credential',
+                         'Cisco Certified Specialist - Collaboration Core')]},
+ 'exam_optional': {'name': 'Concentration examination — choose one',
+                   'rows': [('Options', '300-815 CLACC · 300-820 CLHCT · 300-830 CLCCE'),
+                            ('Duration', '90 minutes'),
+                            ('Published exam price', 'US$300'),
+                            ('Language', 'English'),
+                            ('Prerequisites', 'None (formal)'),
+                            ('Result', 'Pass/Fail'),
+                            ('Outcome', 'CCNP Collaboration after core + one concentration')]},
+ 'mock_title': 'Examination preparation',
+ 'mock_programme': [('01',
+                     'Core pathway review',
+                     'Structured coverage of 350-801 CLCOR topics and collaboration workflows.'),
+                    ('02',
+                     'Concentration focus',
+                     'Align revision to the selected concentration examination.'),
+                    ('03',
+                     'Scenario and lab practice',
+                     'Reinforce call control, hybrid services and troubleshooting activities.')],
+ 'pass_tab_label': 'Exam Preparation',
+ 'pass_rate': 0,
+ 'pass_head_html': 'Prepare with Cisco UC labs.<br><em>No pass-rate claims.</em>',
+ 'pass_intro': 'We do not publish unverified pass rates for CCNP Collaboration. Outcomes depend on '
+               'attendance, lab practice, examination preparation and the concentration pathway '
+               'you select.',
+ 'pass_pills': ['Instructor-led', 'Cisco UC labs', 'CLCOR focus', 'Concentration choice'],
+ 'pass_compare': [('Theory-only exam prep',
+                   'Limited exposure to CUCM, dial plans, Expressway, Webex and media '
+                   'troubleshooting.'),
+                  ('Nexperts CCNP Collaboration pathway',
+                   'Instructor-led training with Cisco UC lab activities and structured '
+                   'examination preparation.')],
+ 'next_eyebrow': 'Your Cisco collaboration path',
+ 'next_head': ('From CCNP Collaboration', 'to related Cisco tracks.'),
+ 'next_steps_intro': 'Your next step depends on your role. Some professionals continue toward CCIE '
+                     'Collaboration. Others deepen Webex, contact centre or enterprise networking '
+                     'skills.',
+ 'next_steps': [('Useful foundation',
+                 'CCNA / networking experience',
+                 'Recommended networking and collaboration foundations.',
+                 'View →'),
+                ('You are here',
+                 'CCNP Collaboration',
+                 'Core CLCOR plus one concentration examination.',
+                 'Currently viewing →'),
+                ('Also explore',
+                 'CCNP Enterprise / CCIE Collab',
+                 'Enterprise networking depth or expert-level collaboration.',
+                 'Browse →')],
+ 'path_name': 'Cisco collaboration',
+ 'path_chips': [('Networking foundations', 'prev'),
+                ('CCNP Collab', 'you'),
+                ('CCIE / Webex depth', 'next')],
+ 'salary_html': 'The certification demonstrates knowledge of Cisco collaboration technologies. Job '
+                'opportunities and seniority depend on practical experience, technical skills and '
+                'employer requirements.',
+ 'reviews_eyebrow': 'Learner feedback',
+ 'reviews_head': ('Reviews', 'coming soon.'),
+ 'reviews_summary': ('—', 0, 0, 0, 0),
+ 'reviews': [('★★★★★',
+              'Verified CCNP Collaboration participant testimonials will appear here after the '
+              'first soft-claim cohorts.',
+              'rav-b',
+              'NX',
+              'Nexperts',
+              'Academy',
+              '✓ Pending')],
+ 'price': 'Enquire',
+ 'price_orig': '',
+ 'price_save': '',
+ 'price_note': 'Training fees confirmed at enrolment · Cisco exam fees published separately · '
+               'Examination vouchers not included in the current offering',
+ 'sidebar_meta': [('Duration', '8 days / 64 hours'),
+                  ('Next intake', '1 February 2027 (subject to confirmation)'),
+                  ('Format', 'Instructor-led with Cisco UC labs'),
+                  ('Delivery', 'Classroom · Virtual · Hybrid'),
+                  ('Level', 'Professional'),
+                  ('Language', 'English'),
+                  ('Cert body', 'Cisco'),
+                  ('Exam', '<span class="smeta-badge">Not included</span>')],
+ 'whats_included': ['Instructor-led CCNP Collaboration pathway coverage',
+                    'Practical Cisco Unified Communications lab activities (subject to lab '
+                    'configuration)',
+                    'Structured preparation for 350-801 CLCOR',
+                    'Guidance on concentration examination choices',
+                    'Classroom, virtual and hybrid delivery options',
+                    'Examination vouchers not included in the current course offering'],
+ 'verify_items': ['Official CCNP Collaboration certification is awarded by Cisco upon passing the '
+                  'required examinations',
+                  'Training completion is distinct from certification',
+                  'Confirm course fee, lab access, concentration coverage and voucher arrangements '
+                  'before enrolment'],
+ 'guarantee_text': 'Attend sessions and complete guided lab activities — we support your '
+                   'examination preparation plan. Exam booking and vouchers are confirmed '
+                   'separately.',
+ 'faqs': [('What is CCNP Collaboration certification?',
+           'CCNP Collaboration is a professional Cisco certification that validates expertise in '
+           'implementing and managing Cisco collaboration technologies, including voice, video, '
+           'unified communications, call control, cloud and hybrid services.'),
+          ('How do I get CCNP Collaboration certified?',
+           'You must pass the 350-801 CLCOR core examination and one eligible concentration '
+           'examination: 300-815 CLACC, 300-820 CLHCT or 300-830 CLCCE.'),
+          ('What is the 350-801 CLCOR exam?',
+           '350-801 CLCOR is the Implementing and Operating Cisco Collaboration Core Technologies '
+           'examination. It covers collaboration infrastructure, design, protocols, endpoints, '
+           'gateways, call control, QoS and collaboration applications.'),
+          ('What are the CCNP Collaboration concentration exams?',
+           'Cisco currently lists three concentration examinations: 300-815 CLACC (Implementing '
+           'Cisco Advanced Call Control On-Premises), 300-820 CLHCT (Implementing Cisco '
+           'Collaboration Hybrid and Cloud Technologies), and 300-830 CLCCE (Implementing Cisco '
+           'Collaboration Cloud Customer Experience). Candidates select one concentration '
+           'examination to complete the CCNP Collaboration certification requirements.'),
+          ('What are the prerequisites for CCNP Collaboration?',
+           'Cisco does not specify formal prerequisites for the CCNP Collaboration examinations. '
+           'However, knowledge of Cisco networking, voice infrastructure, collaboration protocols '
+           'and enterprise communication systems is recommended.'),
+          ('Is CCNA required for CCNP Collaboration?',
+           'No. CCNA is not a mandatory formal prerequisite for the CCNP Collaboration '
+           'examinations. However, CCNA-level networking knowledge or equivalent professional '
+           'experience can help candidates prepare for the professional-level topics.'),
+          ('How long does CCNP Collaboration training take?',
+           'The Nexperts Academy programme is planned as eight days of instructor-led training, '
+           'covering 64 hours. The exact schedule and concentration-specific training coverage '
+           'should be confirmed before enrolment.'),
+          ('How much does the CCNP Collaboration exam cost?',
+           "Cisco's published US examination prices are US$400 for the 350-801 CLCOR core "
+           'examination and US$300 for the selected concentration examination. These are '
+           'examination fees and are separate from the training fee.'),
+          ('What is the difference between CCNP Collaboration and CCNP Enterprise?',
+           'CCNP Collaboration focuses on enterprise communication technologies such as unified '
+           'communications, voice, video, call control, Webex services and hybrid collaboration. '
+           'CCNP Enterprise focuses on enterprise networking technologies, including routing, '
+           'switching, network design and automation.'),
+          ('Is CCNP Collaboration suitable for network engineers?',
+           'Yes. Network engineers with a good understanding of networking fundamentals can expand '
+           'their expertise into voice, video, collaboration infrastructure and cloud-based '
+           'communication solutions.'),
+          ('What is the difference between CLACC, CLHCT and CLCCE?',
+           'CLACC focuses on advanced on-premises call control and mobility. CLHCT focuses on '
+           'hybrid and cloud collaboration technologies. CLCCE focuses on cloud customer '
+           'experience and Webex Contact Center technologies.'),
+          ('How long is CCNP Collaboration certification valid?',
+           'Cisco professional-level certifications are valid for three years. Candidates must '
+           "meet Cisco's recertification requirements before the certification expires."),
+          ('Does Nexperts Academy include the CCNP Collaboration exam voucher?',
+           'The current course listing indicates that examination vouchers are not included. '
+           'Contact Nexperts Academy to confirm the current package, examination costs and '
+           'registration arrangements.'),
+          ('Can I attend CCNP Collaboration training online?',
+           'Yes. Nexperts Academy lists classroom, virtual and hybrid delivery options. Contact '
+           'the team to confirm the delivery arrangement for the next available intake.')],
+ 'faq_head': ('CCNP Collaboration', 'FAQs.')})
+
+
 # 7. DEVNET ASSOCIATE  (200-901)
 # ============================================================================
 BATCH.append(dict(

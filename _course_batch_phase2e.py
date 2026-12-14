@@ -827,6 +827,8 @@ BATCH.append(dict(
 # ============================================================================
 BATCH.append(dict(
     slug="pl-200",
+    seo_title="AB-410 Applications Builder Training Malaysia | Nexperts",
+    seo_description="Prepare for Microsoft AB-410 in Malaysia. Build business apps on Power Platform with hands-on labs and instructor-led exam preparation.",
     title="PL-200: Functional Consultant",
     title_html='PL-200<br><em>Power Platform Functional Consultant</em>',
     vendor_short="Microsoft", watermark="PL-200", crumb_vendor="Microsoft",

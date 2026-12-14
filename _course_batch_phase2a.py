@@ -1173,6 +1173,8 @@ BATCH.append(dict(
 # ============================================================================
 BATCH.append(dict(
     slug="aws-sysops-administrator",
+    seo_title="AWS CloudOps Engineer Associate SOA-C03 Training Malaysia",
+    seo_description="Prepare for AWS Certified CloudOps Engineer - Associate (SOA-C03) in Malaysia. Monitor and troubleshoot AWS workloads, including containers, with labs.",
     title="AWS SysOps Administrator",
     title_html='AWS SysOps Administrator<br><em>SOA-C02</em>',
     vendor_short="AWS", watermark="SOA", crumb_vendor="AWS",
