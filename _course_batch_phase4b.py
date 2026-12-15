@@ -218,6 +218,8 @@ BATCH.append(dict(
 
 BATCH.append(dict(
     slug="digital-marketing",
+    seo_title="Digital Marketing Course in Malaysia | Nexperts Academy",
+    seo_description="Digital marketing course in Malaysia. Learn SEO and social media marketing through hands-on practice with Nexperts Academy.",
     title="Digital Marketing Certification",
     title_html='Digital Marketing<br><em>Certification Course</em>',
     vendor_short="Skill", watermark="MKTG", crumb_vendor="Skill-Based",

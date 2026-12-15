@@ -502,6 +502,8 @@ BATCH.append(dict(
 # ============================================================================
 BATCH.append(dict(
     slug="dp-300",
+    seo_title="DP-300 Azure Database Administrator Training Malaysia",
+    seo_description="Prepare for DP-300 Azure Database Administrator in Malaysia. Manage, secure and optimise Azure SQL and SQL Server workloads with hands-on labs.",
     title="DP-300: Azure Database Administrator",
     title_html='DP-300<br><em>Azure Database Admin Associate</em>',
     vendor_short="Microsoft", watermark="DP-300", crumb_vendor="Microsoft",

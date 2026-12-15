@@ -348,6 +348,8 @@ BATCH.append(dict(
 # ============================================================================
 BATCH.append(dict(
     slug="certified-scrum-master-csm",
+    seo_title="Certified ScrumMaster (CSM) Training Malaysia | Nexperts",
+    seo_description="Become a Certified ScrumMaster (CSM) in Malaysia. Learn Scrum roles, events and artifacts in a Scrum Alliance course with exam guidance.",
     title="Certified ScrumMaster (CSM)",
     title_html='Certified ScrumMaster<br><em>CSM \u00b7 Scrum Alliance</em>',
     vendor_short="Scrum Alliance", watermark="CSM", crumb_vendor="Scrum Alliance",

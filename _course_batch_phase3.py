@@ -1429,6 +1429,8 @@ BATCH.append(dict(
 # ============================================================================
 BATCH.append(dict(
     slug="cct-cybersecurity-technician",
+    seo_title="EC-Council CCT Cybersecurity Technician Training Malaysia",
+    seo_description="Prepare for the EC-Council CCT in Malaysia. Learn cybersecurity fundamentals, network defence and security tools with hands-on labs.",
     title="CCT \u2014 Cybersecurity Technician",
     title_html='CCT<br><em>Cybersecurity Technician</em>',
     vendor_short="EC-Council", watermark="CCT", crumb_vendor="EC-Council",
