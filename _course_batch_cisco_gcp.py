@@ -167,6 +167,25 @@ BATCH.append(dict(
         "Recognised globally and across MY ISPs/telcos",
         "Stacks toward CCNP and CCIE"],
     guarantee_text="Follow our programme and clear the mock threshold before booking. Dedicated exam coaching and instructor support included.",
+    faq_head=("Frequently Asked Questions About", "CCNA."),
+    faqs=[
+        (
+            "Is CCNA suitable for beginners?",
+            "Yes. Beginners can study CCNA if they are comfortable with basic computer use and are willing to learn networking fundamentals. A background in Network+ or IT support can be helpful but is not compulsory.",
+        ),
+        (
+            "How long does CCNA training take?",
+            "The Nexperts Academy CCNA programme is delivered over five days or 40 hours. Additional self-study and examination practice are recommended before booking the Cisco examination.",
+        ),
+        (
+            "What is the difference between CCNA training and the CCNA examination?",
+            "CCNA training teaches the networking knowledge and practical skills required for the certification. The Cisco examination is a separate assessment and its examination fee is not included in the course fee.",
+        ),
+        (
+            "What can I do after CCNA?",
+            "After CCNA, learners can progress towards CCNP Enterprise, cloud networking, cybersecurity, network automation, DevOps or network engineering roles.",
+        ),
+    ],
 ))
 
 

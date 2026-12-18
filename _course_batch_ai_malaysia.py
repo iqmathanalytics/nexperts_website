@@ -217,17 +217,44 @@ BATCH.append(
             ("Cert body", "Nexperts Academy"),
             ("Exam", '<span class="smeta-badge">Capstone</span>'),
         ],
+        faq_head=("Frequently Asked Questions About", "AI Training."),
         faqs=[
-            ("Is this AI course suitable for beginners?", "Yes. The programme begins with Artificial Intelligence fundamentals and introduces the Python concepts required for later modules. Previous AI or Machine Learning experience is not required."),
-            ("Do I need programming experience?", "Previous programming knowledge is helpful but not mandatory. Essential Python concepts used during the programme are introduced as part of the training."),
-            ("Does this course cover Machine Learning?", "Yes. You work with supervised and unsupervised Machine Learning, regression, classification, clustering, model evaluation and practical projects."),
-            ("Does the course cover Deep Learning?", "Yes. The programme introduces neural networks and Deep Learning fundamentals, with practical exposure to a modern Deep Learning framework."),
-            ("Does this course include Generative AI?", "Yes. You cover Generative AI, Large Language Models, prompting, embeddings and practical LLM applications."),
-            ("Will I learn ChatGPT and other LLM technologies?", "The programme teaches the concepts and techniques used with modern Large Language Models, rather than focusing on a single product. Specific platforms may be used in the labs."),
-            ("Does the course cover AI agents?", "Yes. You are introduced to AI automation, tool calling, intelligent workflows and AI agents. Further specialisation is available in Agentic AI Engineering."),
-            ("Is this the same as the Agentic AI Engineering course?", "No. This course is broader: AI, Python, Machine Learning, Deep Learning, Generative AI and modern applications. Agentic AI Engineering is the advanced path for RAG systems, workflows and agents that run multi-step tasks."),
-            ("Will I receive a certificate?", "Yes. Participants who complete the programme requirements receive a Nexperts Academy Professional Certificate in Artificial Intelligence."),
-            ("Is the training available for companies?", "Yes. Instructor-led corporate AI training can be delivered for teams and organisations."),
+            (
+                "Is this AI course suitable for beginners?",
+                "Yes. No previous artificial intelligence or machine learning experience is required. Basic computer literacy is sufficient, and essential Python skills are introduced during the programme.",
+            ),
+            (
+                "What will I learn in an AI training course?",
+                "You will learn AI fundamentals, Python, data preparation, machine learning, deep learning concepts, generative AI, large language models, RAG, automation and an introduction to AI agents.",
+            ),
+            (
+                "Is this an online or classroom AI course?",
+                "The programme is available through classroom, live virtual and hybrid delivery formats.",
+            ),
+            (
+                "What is the difference between an AI course and a machine learning course?",
+                "An AI course provides a broader introduction to artificial intelligence, including machine learning, generative AI, automation and AI applications. A machine learning course usually focuses more deeply on training and evaluating predictive models.",
+            ),
+            (
+                "Is there a practical project?",
+                "Yes. Participants complete practical labs and a final capstone project involving areas such as machine learning, generative AI, RAG or automation.",
+            ),
+            (
+                "Do I need programming experience?",
+                "Previous programming knowledge is helpful but not mandatory. Essential Python concepts used during the programme are introduced as part of the training.",
+            ),
+            (
+                "Is this the same as the Agentic AI Engineering course?",
+                "No. This course is broader: AI, Python, Machine Learning, Deep Learning, Generative AI and modern applications. Agentic AI Engineering is the advanced path for RAG systems, workflows and agents that run multi-step tasks.",
+            ),
+            (
+                "Will I receive a certificate?",
+                "Yes. Participants who complete the programme requirements receive a Nexperts Academy Professional Certificate in Artificial Intelligence.",
+            ),
+            (
+                "Is the training available for companies?",
+                "Yes. Instructor-led corporate AI training can be delivered for teams and organisations.",
+            ),
         ],
         overview_sections=[
             {
@@ -251,6 +278,61 @@ BATCH.append(
                     "Neural-network fundamentals and NLP",
                     "Generative AI, LLM applications and RAG",
                     "AI automation, an introduction to AI agents, and a final capstone",
+                ],
+            },
+            {
+                "eyebrow": "AI Training Courses in Malaysia",
+                "paragraphs": [
+                    "Nexperts Academy provides practical AI training courses in Malaysia for beginners, working professionals, developers, analysts and business teams.",
+                    "The programme combines artificial intelligence fundamentals with Python, machine learning, generative AI, large language models, retrieval-augmented generation and AI automation.",
+                ],
+                "subtitle": "Participants can choose a learning path based on their goals:",
+                "bullets": [
+                    "AI fundamentals for beginners",
+                    "Python and machine learning training",
+                    "Applied machine learning projects",
+                    "Generative AI and LLM applications",
+                    "RAG and knowledge-based AI applications",
+                    "AI workflow automation",
+                    "Introduction to agentic AI",
+                    "AI training for business and professional teams",
+                ],
+                "footer": "The training is available through classroom, virtual and hybrid delivery formats. Participants complete practical labs and portfolio projects instead of learning only through theory.",
+            },
+            {
+                "eyebrow": "AI Course Fees, Duration and Delivery Options",
+                "paragraphs": [
+                    "The Nexperts Academy Artificial Intelligence with Python course is delivered over 40 hours.",
+                ],
+                "subtitle": "The programme is available through:",
+                "bullets": [
+                    "Instructor-led classroom training",
+                    "Live virtual training",
+                    "Hybrid training",
+                    "Guided practical labs",
+                    "Portfolio and capstone projects",
+                ],
+                "footer": (
+                    "The current course fee is RM4,500, excluding any applicable taxes or additional arrangements "
+                    "stated during enrolment. The programme is suitable for individuals who want to understand AI, "
+                    "build practical AI applications, improve their technical skills or prepare for further study in "
+                    "machine learning, generative AI and AI engineering."
+                ),
+            },
+            {
+                "eyebrow": "AI Training in Kuala Lumpur and Malaysia",
+                "paragraphs": [
+                    "Nexperts Academy provides AI training for learners in Kuala Lumpur, Petaling Jaya and other locations in Malaysia through classroom, virtual and hybrid formats.",
+                ],
+                "subtitle": "The course is suitable for individuals who want to:",
+                "bullets": [
+                    "Start learning artificial intelligence",
+                    "Build practical machine learning skills",
+                    "Use Python for AI and data projects",
+                    "Understand generative AI and large language models",
+                    "Automate business workflows",
+                    "Build a portfolio of AI projects",
+                    "Prepare for further AI or machine learning training",
                 ],
             },
             {

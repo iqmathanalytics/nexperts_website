@@ -397,17 +397,17 @@
       "vendor": "CompTIA",
       "badge": "Cert",
       "name": "CompTIA A+",
-      "description": "IT support foundation. Hardware, OS, troubleshooting, networking basics.",
+      "description": "Prepare for CompTIA A+ V15 with Core 1 and Core 2 IT support labs.",
       "level": "Foundation",
       "rating": 4.9,
       "reviews": 289,
       "enrolled": 18420,
       "has_detail_page": true,
-      "duration": "6 days / 48 hrs",
-      "next_intake": "5 May 2026",
-      "price": "RM 2,800",
-      "price_original": "RM 3,400",
-      "price_save": "Save 18%"
+      "duration": "6 days / 48 hours",
+      "next_intake": "Contact for confirmed schedule",
+      "price": "Enquire",
+      "price_original": "",
+      "price_save": ""
     },
     {
       "slug": "comptia-network-plus",

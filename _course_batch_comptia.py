@@ -8,164 +8,594 @@ BATCH = []
 # 1. CompTIA A+
 BATCH.append(dict(
     slug="comptia-a-plus",
+    seo_title="CompTIA A+ Certification Training Malaysia | Nexperts",
+    seo_description=(
+        "Get CompTIA A+ training in Malaysia with Core 1 (220-1201) and Core 2 (220-1202), "
+        "hands-on hardware, networking, operating systems and IT support labs."
+    ),
+    seo_keywords=(
+        "CompTIA A+ Certification Training Malaysia, 220-1201, 220-1202, CompTIA A+ V15, "
+        "IT support training Malaysia, Core 1 Core 2, Nexperts Academy"
+    ),
+    canonical_path="/courses/comptia-a-plus",
     title="CompTIA A+",
-    title_html='CompTIA A+<br><em>Core 1 &amp; Core 2</em>',
-    vendor_short="CompTIA", watermark="A+", crumb_vendor="CompTIA",
-    subtitle="The most trusted entry credential into IT. Hardware, operating systems, networking, virtualisation, mobile and security \u2014 the foundation every IT career builds on.",
-    badges=[("cb-vendor","CompTIA Authorized"),("cb-level","Foundation \u00b7 Entry"),("cb-new","2026 Objectives"),("cb-hot","Most Hired Entry Cert")],
-    hero_meta=common_meta("6 days / 48 hrs","Instructor-Led + Lab Kits","On-site \u00b7 Virtual \u00b7 Hybrid",96,"5 May 2026"),
+    title_html="CompTIA A+ Certification Training in Malaysia",
+    hidden_course_title="CompTIA A+",
+    vendor_short="CompTIA",
+    watermark="A+",
+    crumb_vendor="CompTIA",
+    subtitle=(
+        "Start your IT career with CompTIA A+ certification training from Nexperts Academy in Malaysia."
+    ),
+    badges=[
+        ("cb-vendor", "CompTIA"),
+        ("cb-level", "Foundation"),
+        ("cb-new", "V15 · 220-1201 / 220-1202"),
+        ("cb-hot", "A+"),
+    ],
+    hero_meta=[
+        ("⏱", "Duration", "6 days / 48 hours", None),
+        ("💻", "Format", "Instructor-led with practical lab activities", None),
+        ("🌐", "Delivery", "Classroom · Virtual · Hybrid", None),
+        ("📅", "Next intake", "Contact for confirmed schedule", None),
+        ("📜", "Exam", "Voucher inclusion to confirm", None),
+    ],
     hero_img=HERO_IMG,
     quick_wins=[
-        ("\U0001F527","Hardware mastery","Build, repair and diagnose desktops, laptops and mobile devices"),
-        ("\U0001F4BB","Multi-OS proficiency","Windows 11, macOS, Linux, iOS and Android \u2014 installs and support"),
-        ("\U0001F310","Networking & cloud basics","TCP/IP, wireless, virtualisation and SaaS troubleshooting"),
-        ("\U0001F6E1\uFE0F","Security fundamentals","Endpoint protection, identity, malware response and best practices")],
-    overview_eyebrow="What this course is",
-    overview_head=("Every IT career","starts with A+."),
-    overview_p1="CompTIA A+ is the world's most recognised starting credential for technology support roles. It validates that you can install, configure, troubleshoot and support hardware, software, mobile devices and networks across Windows, macOS and Linux.",
-    overview_p2="At Nexperts Academy, A+ isn't a slide-led grind. We run real teardowns of desktops and laptops, real network troubleshooting on a live lab, and walk you through the same support tickets we see graduates solve in their first month at MNCs in Cyberjaya and KL.",
-    overview_quote="A+ is not just a cert. It is the only one that proves you can sit in front of a broken machine and fix it before lunch.",
-    overview_p3="The 2026 update of A+ (Core 1 220-1101 and Core 2 220-1102) adds modern troubleshooting for cloud-managed endpoints, zero-trust identity flows, and the Windows 11 administrative model. You finish able to walk into any L1 or L2 support role and be productive on day one.",
+        ("01", "Build computer hardware knowledge", "Understand desktops, laptops, mobile devices, storage, power and peripherals."),
+        ("02", "Develop networking fundamentals", "Learn TCP/IP, wireless, IP addressing and SOHO network configuration."),
+        ("03", "Work with different operating systems", "Explore Windows, Linux, macOS and mobile OS installation and support."),
+        ("04", "Prepare for both CompTIA A+ examinations", "Study Core 1 (220-1201) and Core 2 (220-1202) with labs and mock assessments."),
+    ],
+    overview_eyebrow="CompTIA A+ Certification Training Malaysia",
+    overview_head=("IT support foundation.", "Hardware, OS, networking and security."),
+    overview_p1=(
+        "CompTIA A+ is an entry-level IT certification designed to validate the technical skills required for "
+        "IT support and technical support roles. It covers computer hardware, mobile devices, networking, "
+        "operating systems, security, troubleshooting and IT operational procedures."
+    ),
+    overview_p2=(
+        "The certification requires candidates to pass two examinations: Core 1 (220-1201) and Core 2 (220-1202). "
+        "Together, these exams assess the ability to install, configure, maintain, troubleshoot and support "
+        "computer systems and devices in professional environments."
+    ),
+    overview_quote=(
+        "Nexperts Academy provides instructor-led CompTIA A+ training in Malaysia through classroom, virtual "
+        "and hybrid delivery. The six-day programme includes 48 hours of training, practical IT support "
+        "activities, hardware exercises and structured examination preparation."
+    ),
+    overview_p3=(
+        "Whether you are a school leaver, diploma student, career switcher or aspiring IT support professional, "
+        "this CompTIA A+ course provides a structured foundation for developing practical IT support skills. "
+        "Contact the team to confirm the next intake, course fee, lab arrangements and examination voucher inclusions."
+    ),
+    overview_sections=[
+        dict(
+            eyebrow="CompTIA A+ Course Details",
+            eyebrow_class="g",
+            intro="Key details for the current Nexperts Academy course listing.",
+            bullets=[
+                "Certification: CompTIA A+",
+                "Certification version: V15",
+                "Core 1 examination: 220-1201",
+                "Core 2 examination: 220-1202",
+                "Duration: 6 days (48 hours)",
+                "Training format: Instructor-led training with practical lab activities",
+                "Delivery: Classroom, virtual and hybrid",
+                "Level: Foundation",
+                "Language: English (Bahasa Malaysia support subject to confirmation)",
+                "Recommended audience: Beginners and aspiring IT support professionals",
+                "Next intake: Contact Nexperts Academy for the confirmed schedule",
+                "Examination arrangements: Confirm the inclusion of both examination vouchers in the selected package",
+            ],
+        ),
+        dict(
+            eyebrow="What Is CompTIA A+ Certification?",
+            eyebrow_class="m",
+            intro=(
+                "CompTIA A+ is a professional entry-level IT certification that validates knowledge and practical "
+                "capabilities in hardware, networking, operating systems, security and troubleshooting."
+            ),
+            paragraphs=[
+                "It is designed for individuals who want to develop the technical skills required to support computers, mobile devices, software and enterprise IT environments.",
+                "Candidates must pass both examinations from the same certification series to earn the CompTIA A+ credential.",
+                "The certification is relevant to individuals preparing for IT support, helpdesk, desktop support, field service and technical support responsibilities.",
+            ],
+            skill_groups=[
+                ("Core 1 (220-1201)", [
+                    "Mobile devices, networking, hardware, virtualisation, cloud computing and hardware and network troubleshooting.",
+                ]),
+                ("Core 2 (220-1202)", [
+                    "Operating systems, security, software troubleshooting and operational procedures.",
+                ]),
+            ],
+        ),
+        dict(
+            eyebrow="Why Choose CompTIA A+ Training with Nexperts Academy?",
+            eyebrow_class="g",
+            intro=(
+                "Developing practical IT support skills requires an understanding of how computer hardware, "
+                "operating systems, networks and security controls work together."
+            ),
+            paragraphs=[
+                "Nexperts Academy's CompTIA A+ training combines structured instruction with practical activities designed to strengthen your understanding of common IT support tasks.",
+            ],
+            skill_groups=[
+                ("Build computer hardware knowledge", [
+                    "Understand the components of desktops, laptops and mobile devices. Learn how processors, memory, storage, motherboards, power supplies and peripherals work together.",
+                ]),
+                ("Develop networking fundamentals", [
+                    "Learn about TCP/IP, network devices, wireless technologies, IP addressing, network connectivity and small office network configuration.",
+                ]),
+                ("Work with different operating systems", [
+                    "Explore Windows, Linux, macOS and mobile operating systems. Understand system installation, configuration, user management and troubleshooting.",
+                ]),
+                ("Learn essential IT security practices", [
+                    "Develop an understanding of authentication, endpoint security, malware prevention, access control, data protection and basic security procedures.",
+                ]),
+                ("Strengthen troubleshooting skills", [
+                    "Learn to identify technical problems, investigate potential causes, implement suitable fixes and document support activities.",
+                ]),
+                ("Gain practical IT support experience", [
+                    "Participate in hands-on activities involving PC assembly, component replacement, operating system installations, networking and helpdesk ticket resolution.",
+                ]),
+                ("Prepare for both CompTIA A+ examinations", [
+                    "Study the current Core 1 and Core 2 examination objectives through domain-based instruction, practice questions and mock assessment activities.",
+                ]),
+            ],
+        ),
+        dict(
+            eyebrow="CompTIA A+ Core 1 and Core 2 Exam Weightage",
+            eyebrow_class="m",
+            intro=(
+                "Candidates should prepare for both examinations according to the current CompTIA A+ V15 examination blueprint. "
+                "Core 1 places significant emphasis on hardware and network troubleshooting. Core 2 gives equal weighting to "
+                "operating systems and security."
+            ),
+            comparison_table=dict(
+                headers=["Core 1 (220-1201) domain", "Weight", "Focus"],
+                rows=[
+                    ["Mobile Devices", "13%", "Hardware, connectivity and support"],
+                    ["Networking", "23%", "TCP/IP, wireless and SOHO networks"],
+                    ["Hardware", "25%", "Components, storage and peripherals"],
+                    ["Virtualization and Cloud Computing", "11%", "VMs, hypervisors and cloud models"],
+                    ["Hardware and Network Troubleshooting", "28%", "Diagnosis, repair and validation"],
+                    ["Total", "100%", "Core 1 blueprint"],
+                ],
+            ),
+            footer="Candidates should understand the objectives of both examinations and practise applying concepts to technical support scenarios.",
+        ),
+        dict(
+            eyebrow="Core 2 (220-1202) Domain Weightage",
+            eyebrow_class="g",
+            intro="Core 2 focuses on operating systems, security, software troubleshooting and operational procedures.",
+            comparison_table=dict(
+                headers=["Core 2 (220-1202) domain", "Weight", "Focus"],
+                rows=[
+                    ["Operating Systems", "28%", "Windows, Linux, macOS and mobile OS"],
+                    ["Security", "28%", "Authentication, malware and endpoint protection"],
+                    ["Software Troubleshooting", "23%", "OS, applications and remediation"],
+                    ["Operational Procedures", "21%", "Documentation, change and support workflows"],
+                    ["Total", "100%", "Core 2 blueprint"],
+                ],
+            ),
+        ),
+    ],
+    overview_sections_after_who=[
+        dict(
+            eyebrow="CompTIA A+ Training Prerequisites",
+            eyebrow_class="m",
+            intro=(
+                "CompTIA A+ is an entry-level certification, and no previous CompTIA certification is required. "
+                "CompTIA recommends approximately 12 months of hands-on experience in an IT support specialist role "
+                "for candidates preparing for the examinations. However, learners who are new to IT can begin "
+                "developing the required knowledge through structured training and practical exercises."
+            ),
+            bullets=[
+                "Have basic computer literacy",
+                "Are comfortable using Windows or macOS",
+                "Want to learn about computer hardware and software",
+                "Are interested in networking fundamentals",
+                "Want to understand operating systems and security",
+                "Are willing to participate in practical troubleshooting activities",
+            ],
+            paragraphs=[
+                "No previous professional IT certification is required to begin the training.",
+            ],
+        ),
+        dict(
+            eyebrow="Career Opportunities After CompTIA A+ Certification",
+            eyebrow_class="g",
+            intro="CompTIA A+ develops foundational knowledge relevant to entry-level IT support and technical service roles.",
+            bullets=[
+                "IT Support Specialist",
+                "Helpdesk Technician",
+                "Desktop Support Technician",
+                "Technical Support Specialist",
+                "Field Service Technician",
+                "Computer Support Technician",
+                "IT Service Desk Analyst",
+                "Junior Systems Support Technician",
+            ],
+            paragraphs=[
+                "Job requirements vary between employers. CompTIA A+ certification can demonstrate foundational IT knowledge, but practical experience and employer-specific skills also matter.",
+            ],
+        ),
+        dict(
+            eyebrow="What Is the Next Certification After CompTIA A+?",
+            eyebrow_class="m",
+            intro="CompTIA A+ provides a foundation for further development in IT infrastructure, networking and cybersecurity. Choose your next certification based on your career goals and the technical responsibilities you want to develop.",
+            skill_groups=[
+                ("CompTIA Network+", [
+                    "Develop networking knowledge covering connectivity, network infrastructure, troubleshooting and network security.",
+                ]),
+                ("CompTIA Security+", [
+                    "Build knowledge of cybersecurity concepts, threats, vulnerabilities, security architecture and operational security.",
+                ]),
+                ("Cisco CCNA", [
+                    "Develop networking skills covering network fundamentals, IP connectivity, security fundamentals and automation.",
+                ]),
+                ("Microsoft Azure Fundamentals / AWS Cloud Practitioner", [
+                    "Understand cloud computing concepts and foundational cloud services.",
+                ]),
+            ],
+        ),
+        dict(
+            eyebrow="CompTIA A+ Training in Malaysia with Nexperts Academy",
+            eyebrow_class="g",
+            intro=(
+                "Nexperts Academy provides instructor-led CompTIA A+ training for individuals and organisations in Malaysia. "
+                "The six-day programme covers 48 hours of training across both Core 1 and Core 2 subject areas."
+            ),
+            paragraphs=[
+                "Training includes structured instruction, practical hardware and networking exercises, operating system activities and IT support troubleshooting scenarios.",
+                "The programme also provides examination preparation support through domain-focused practice and mock assessments.",
+                "Contact Nexperts Academy to confirm the next course intake, training venue, lab arrangements, course fee and examination voucher inclusions.",
+            ],
+            skill_groups=[
+                ("Classroom training", [
+                    "Participate in instructor-led sessions and practical lab exercises at an available training location.",
+                ]),
+                ("Virtual training", [
+                    "Attend scheduled instructor-led training remotely.",
+                ]),
+                ("Hybrid training", [
+                    "Explore available arrangements combining classroom and virtual attendance.",
+                ]),
+            ],
+        ),
+        dict(
+            eyebrow="CompTIA A+ Course Fees and Examination Costs in Malaysia",
+            eyebrow_class="m",
+            intro=(
+                "The total cost of CompTIA A+ certification preparation depends on the training package, learning "
+                "materials and examination voucher arrangements."
+            ),
+            bullets=[
+                "CompTIA A+ Core 1 (220-1201)",
+                "CompTIA A+ Core 2 (220-1202)",
+            ],
+            paragraphs=[
+                "Candidates should confirm whether their selected Nexperts Academy package includes both examination vouchers or whether the vouchers must be purchased separately.",
+                "Contact Nexperts Academy for the current Malaysia training fee, available payment options and an itemised breakdown of the course and examination costs.",
+            ],
+        ),
+        dict(
+            eyebrow="Start Your IT Career with CompTIA A+ Training",
+            eyebrow_class="g",
+            intro=(
+                "Build your foundational IT support skills with CompTIA A+ certification training from Nexperts Academy in Malaysia."
+            ),
+            paragraphs=[
+                "Learn computer hardware, networking, operating systems, security and troubleshooting through structured instructor-led training and practical learning activities.",
+                "Prepare for both Core 1 (220-1201) and Core 2 (220-1202) with a programme designed to support your journey towards CompTIA A+ certification.",
+                "Contact Nexperts Academy to discuss the next training intake, course fees, lab arrangements, delivery options and examination registration.",
+            ],
+        ),
+    ],
     who_for=[
-        ("\U0001F468\u200D\U0001F4BB","School & college leavers","Looking for a structured first step into IT \u2014 A+ is what hiring managers screen for."),
-        ("\U0001F504","Career switchers","Coming from non-IT backgrounds. A+ gives you the language, the hardware fluency and the credibility."),
-        ("\U0001F6E0\uFE0F","Helpdesk staff","Already doing the work without certification \u2014 A+ formalises and grows the salary band."),
-        ("\U0001F3E2","Corporate IT teams","Standardise baseline knowledge across distributed support staff."),
-        ("\U0001F393","Diploma students","TVET, polytechnic and ICT students wanting an industry-recognised credential."),
-        ("\U0001F30F","Aspiring expat IT staff","A+ is recognised across the Gulf, ANZ, UK and the wider commonwealth.")],
+        ("🎓", "School and College Leavers", "Build a foundation in IT hardware, operating systems, networking and technical support."),
+        ("🏫", "Diploma and Polytechnic Students", "Strengthen practical IT knowledge for ICT, computer science and technical programmes."),
+        ("🔄", "Career Switchers", "Move into IT from non-technical backgrounds with structured hardware, networking and OS training."),
+        ("🎧", "Helpdesk and IT Support Staff", "Formalise technical knowledge and prepare for CompTIA certification."),
+        ("💻", "Desktop Support Technicians", "Install, configure, maintain and troubleshoot workplace computers."),
+        ("🏢", "Corporate IT Teams", "Improve foundational technical support knowledge across employees and distributed IT support teams."),
+    ],
     prereqs=[
-        "Basic computer literacy \u2014 using Windows or macOS daily",
-        "Comfort installing software and using a browser",
-        "Willingness to handle physical hardware in lab sessions",
-        "Curiosity \u2014 that's the only real prerequisite"],
-    prereqs_note="No prior IT certification required. This is the start of the path.",
-    curriculum_eyebrow="Course Curriculum",
-    curriculum_head=("Two exams.","One foundation."),
-    curriculum_intro="A+ is delivered as Core 1 (Hardware, Networking, Mobile, Cloud, Troubleshooting) and Core 2 (OS, Security, Software, Operational Procedures). We teach them as one continuous story.",
+        "No previous CompTIA certification required",
+        "Basic computer literacy and comfort using Windows or macOS",
+        "Willingness to participate in practical troubleshooting activities",
+        "CompTIA recommends approximately 12 months of IT support experience, but beginners can start through structured training",
+    ],
+    prereqs_note="No previous professional IT certification is required to begin the training.",
+    curriculum_eyebrow="What Will You Learn in CompTIA A+ Training?",
+    curriculum_head=("Core 1 and Core 2.", "V15 examination domains."),
+    curriculum_intro=(
+        "The CompTIA A+ V15 certification consists of two examinations, each covering different technical subject areas. "
+        "The training curriculum is organised around the official Core 1 and Core 2 domains."
+    ),
     modules=[
-        ("01","Mobile Devices, Hardware & Networking",[
-            "Laptops, mobile and wearable hardware components",
-            "Networking fundamentals \u2014 TCP/IP, ports and protocols",
-            "Wireless standards \u2014 802.11, Bluetooth, NFC",
-            "SOHO router configuration and security",
-            "Cable types, connectors and RJ45 termination",
-            "Lab: Build and configure a small office network"]),
-        ("02","Hardware Components & Storage",[
-            "RAM types, motherboards and CPUs",
-            "Power supplies and PSU troubleshooting",
-            "SATA, NVMe and storage technologies",
-            "GPU, sound and expansion cards",
-            "Printer technologies and shared printing",
-            "Lab: Full desktop teardown and rebuild"]),
-        ("03","Virtualisation & Cloud Computing",[
-            "Cloud concepts \u2014 IaaS, PaaS, SaaS",
-            "Public, private, hybrid and community clouds",
-            "Virtual desktop infrastructure (VDI)",
-            "Hypervisors \u2014 Hyper-V, VirtualBox, ESXi",
-            "Cloud-managed endpoints \u2014 Intune fundamentals",
-            "Lab: Deploy a VM and a containerised app"]),
-        ("04","Operating Systems \u2014 Windows \u00b7 macOS \u00b7 Linux",[
-            "Windows 10/11 install, configuration and tuning",
-            "Active Directory and Group Policy basics",
-            "PowerShell and CMD essential commands",
-            "macOS administration and Time Machine",
-            "Linux command-line fundamentals",
-            "Lab: Multi-OS troubleshooting under time pressure"]),
-        ("05","Security, Software Troubleshooting & Operations",[
-            "Malware detection, removal and prevention",
-            "Authentication, MFA and password policy",
-            "Social engineering recognition and response",
-            "Software troubleshooting workflow",
-            "Documentation, change management and backups",
-            "Lab: End-to-end ransomware response simulation"])],
-    labs_eyebrow="Hands-On Lab Kits",
-    labs_head=("48 lab tasks.","Real hardware. Real OS."),
-    labs_intro="Every learner gets a Nexperts lab kit \u2014 a real motherboard, RAM modules, NVMe drive, and a 4-port switch. You don't simulate hardware support. You do hardware support.",
+        ("01", "Core 1 · Mobile Devices – 13%", [
+            "Laptop and mobile device components",
+            "Mobile device displays, batteries and storage",
+            "Hardware replacement considerations",
+            "Mobile device accessories and connectivity",
+            "Bluetooth, NFC and wireless connections",
+            "Wi-Fi and cellular connectivity",
+            "Mobile device management fundamentals",
+            "Mobile application and synchronisation support",
+        ]),
+        ("02", "Core 1 · Networking – 23%", [
+            "TCP and UDP",
+            "Common networking ports and protocols",
+            "Wireless networking technologies and Wi-Fi standards",
+            "Network services such as DNS and DHCP",
+            "Routers, switches, access points and firewalls",
+            "IPv4 and IPv6 addressing, subnet masks and default gateways",
+            "Wired and wireless SOHO network configuration",
+            "Networking tools and troubleshooting",
+        ]),
+        ("03", "Core 1 · Hardware – 25%", [
+            "Motherboards and processors",
+            "RAM types and characteristics",
+            "HDD and SSD storage technologies",
+            "SATA, NVMe and PCIe interfaces",
+            "Computer power supplies and expansion cards",
+            "Display components, cables and connectors",
+            "Printers, multifunction devices and peripheral connectivity",
+            "Hardware compatibility and configuration",
+        ]),
+        ("04", "Core 1 · Virtualization and Cloud Computing – 11%", [
+            "Virtual machines and hypervisors",
+            "Virtual desktop infrastructure",
+            "Cloud computing concepts",
+            "IaaS, PaaS and SaaS",
+            "Public, private and hybrid cloud models",
+            "Basic virtualisation configuration",
+        ]),
+        ("05", "Core 1 · Hardware and Network Troubleshooting – 28%", [
+            "Display and peripheral issues",
+            "Computer startup and boot problems",
+            "Power, component, storage and memory troubleshooting",
+            "Network connection and wireless connectivity issues",
+            "Printer troubleshooting",
+            "Hardware replacement and repair",
+            "Identifying root causes and validating solutions",
+            "Documenting troubleshooting outcomes",
+        ]),
+        ("06", "Core 2 · Operating Systems – 28%", [
+            "Windows operating systems, including Windows 10 and Windows 11 coverage as specified by current objectives",
+            "Linux, macOS and mobile operating systems",
+            "Operating system installation and upgrades",
+            "Windows administration tools and command-line utilities",
+            "User accounts, permissions, file systems and storage management",
+            "Application installation and cloud-based productivity tools",
+            "Operating system troubleshooting",
+        ]),
+        ("07", "Core 2 · Security – 28%", [
+            "Physical and logical security controls",
+            "Authentication, multifactor authentication and identity and access management",
+            "Password and account security",
+            "Windows security settings and firewall configuration",
+            "Encryption fundamentals",
+            "Malware identification and prevention",
+            "Social engineering awareness and data protection practices",
+            "Secure configuration, endpoint protection and incident response fundamentals",
+        ]),
+        ("08", "Core 2 · Software Troubleshooting – 23%", [
+            "Operating system troubleshooting",
+            "Application performance and compatibility problems",
+            "System stability and startup issues",
+            "Software installation and configuration problems",
+            "Common Windows errors",
+            "Malware-related symptoms and remediation",
+            "User account and permission problems",
+            "Troubleshooting utilities and documenting software support activities",
+        ]),
+        ("09", "Core 2 · Operational Procedures – 21%", [
+            "IT documentation and change management",
+            "Backup and recovery procedures",
+            "Safety and environmental considerations",
+            "Professional communication and ticketing systems",
+            "Asset management and incident escalation",
+            "Remote support practices",
+            "Security and data handling policies",
+            "Customer service, user support and operational workflow management",
+        ]),
+    ],
+    labs_eyebrow="Practical CompTIA A+ Labs and IT Support Activities",
+    labs_head=("Hands-on support practice.", "Hardware to helpdesk."),
+    labs_intro=(
+        "The Nexperts Academy CompTIA A+ programme includes practical exercises that help learners apply technical "
+        "concepts to real-world support situations. Confirm the exact lab set with enrolment."
+    ),
     labs=[
-        ("01","Build a PC from Components","Receive a parts kit. Assemble, install Windows 11 and bring it onto a working network \u2014 graded on time and stability.","lt-recon","Hardware"),
-        ("02","Diagnose & Replace a Failing PSU","Walk through a failure scenario. Identify the bad component using only a multimeter, system logs and process of elimination.","lt-defend","Diagnostics"),
-        ("03","Wireless SOHO Network Configuration","Configure a small office wireless network with VLANs, guest access and WPA3 encryption.","lt-recon","Networking"),
-        ("04","Multi-Boot Workstation Build","Install Windows 11, Ubuntu Linux and recover a macOS image \u2014 manage three OSes on one workstation.","lt-attack","OS Install"),
-        ("05","Endpoint Hardening Sprint","Take a fresh Windows install. Within 60 minutes, apply CIS-aligned hardening using Group Policy and PowerShell.","lt-defend","Security"),
-        ("06","Active Directory Joiner-Mover-Leaver","Run the full identity lifecycle for a fictional user \u2014 onboard, transfer, decommission. Document every step.","lt-attack","Identity"),
-        ("07","Cloud Endpoint Enrolment","Enrol a Windows endpoint into Microsoft Intune. Push policy. Wipe remotely. Re-enrol.","lt-recon","Cloud Mgmt"),
-        ("08","Malware Triage Drill","A user reports their machine is slow. Identify the malware family, contain, remediate and write the user-friendly summary.","lt-defend","Defence"),
-        ("09","Live Helpdesk Tickets","20 real tickets. 90 minutes. Triage, resolve and close them. Graded on resolution rate and ticket hygiene.","lt-forensic","Support Ops")],
-    labs_footer="+ 39 additional micro-tasks across hardware, networking, security and operations. Lab kits are yours to keep.",
-    exam_eyebrow="Exam Information",
-    exam_head=("Two exams.","Both required."),
-    exam_intro="A+ requires passing both Core 1 (220-1101) and Core 2 (220-1102). Most candidates take them within 30 days of each other. Nexperts bundles both vouchers and runs separate mock cycles for each Core.",
-    exam_main=dict(name="Core 1 (220-1101) Exam",rows=[
-        ("Questions","Up to 90 (MC + performance based)"),
-        ("Duration","90 minutes"),
-        ("Passing score",'<span class="pass-highlight">675 / 900</span>'),
-        ("Format","Pearson VUE / Online"),
-        ("Validity","3 years (CE renewal)"),
-        ("Industry avg pass rate",'<span class="fail-note">~71% first attempt</span>'),
-        ("Nexperts pass rate",'<span class="pass-highlight">96% first attempt</span>')]),
-    exam_optional=dict(name="Core 2 (220-1102) Exam",rows=[
-        ("Questions","Up to 90 (MC + performance based)"),
-        ("Duration","90 minutes"),
-        ("Passing score",'<span class="pass-highlight">700 / 900</span>'),
-        ("Both required","Yes \u2014 A+ awarded only on passing both"),
-        ("Best practice","Take Core 1, then Core 2 within 30 days"),
-        ("Voucher pack","Exam fee not included — arrange separately"),
-        ("Renewal","CompTIA CE \u2014 20 CEUs in 3 years")]),
-    mock_title="Our Dual-Mock Programme",
+        ("01", "Build a PC from Components", "Identify hardware components, install RAM and storage, connect motherboard components, install a power supply and complete initial system configuration.", "lt-recon", "Hardware"),
+        ("02", "Diagnose and Replace a Failing Power Supply", "Check power connections, review symptoms, identify faulty components, use diagnostic methods and validate system operation.", "lt-defend", "Diagnostics"),
+        ("03", "Configure a SOHO Network", "Configure routers and wireless access points, connect devices, check IP configuration and review basic network security settings.", "lt-recon", "Networking"),
+        ("04", "Multi-Operating System Workstation", "Prepare installation media, install Windows, work with Linux, understand partitions and storage, and troubleshoot installation issues.", "lt-attack", "OS Install"),
+        ("05", "Endpoint Security Configuration", "Review user access permissions, configure security settings, understand antivirus and firewall settings, and apply basic endpoint protection practices.", "lt-defend", "Security"),
+        ("06", "Active Directory User Administration", "Create and manage user accounts, understand group membership and access permissions, and document support changes.", "lt-attack", "Identity"),
+        ("07", "Cloud Endpoint Enrolment", "Understand device enrolment, review endpoint configuration policies, apply management settings and review device compliance.", "lt-recon", "Cloud Mgmt"),
+        ("08", "Malware Triage and Remediation", "Identify suspicious behaviour, review malware symptoms, apply containment measures, follow remediation procedures and record investigation outcomes.", "lt-defend", "Defence"),
+        ("09", "Helpdesk Support Ticket Resolution", "Review reported issues, prioritise requests, resolve common hardware and software problems, communicate with users and close tickets with documentation.", "lt-forensic", "Support Ops"),
+    ],
+    labs_footer="+ Confirm the exact lab set, materials and package inclusions with enrolment. Activities should use authorised scenarios and non-sensitive sample data.",
+    exam_tab_label="Exam Info",
+    exam_eyebrow="CompTIA A+ Certification Exam Details",
+    exam_head=("Two examinations.", "Both Core 1 and Core 2 required."),
+    exam_intro=(
+        "The CompTIA A+ certification requires candidates to pass two separate examinations. Candidates must "
+        "successfully pass both Core 1 and Core 2 to receive CompTIA A+ certification. Both examinations must be "
+        "from the same certification series. Candidates cannot combine a previous Core 1 exam with a newer Core 2 "
+        "exam to earn the V15 certification. Exam vouchers and registration arrangements should be confirmed with "
+        "the training provider before enrolment."
+    ),
+    exam_main=dict(
+        name="Core 1 (220-1201)",
+        rows=[
+            ("Certification series", "V15"),
+            ("Maximum questions", "90"),
+            ("Question types", "Multiple-choice and performance-based"),
+            ("Exam duration", "90 minutes"),
+            ("Passing score", "675 / 900"),
+            ("Recommended experience", "12 months in an IT support specialist role"),
+        ],
+    ),
+    exam_optional=dict(
+        name="Core 2 (220-1202)",
+        rows=[
+            ("Certification series", "V15"),
+            ("Maximum questions", "90"),
+            ("Question types", "Multiple-choice and performance-based"),
+            ("Exam duration", "90 minutes"),
+            ("Passing score", "700 / 900"),
+            ("Outcome", "CompTIA A+ awarded after both exams pass"),
+            ("Recommended experience", "12 months in an IT support specialist role"),
+        ],
+    ),
+    mock_title="Examination preparation",
     mock_programme=[
-        ("01","Diagnostic \u2014 Core 1","Taken end of week 1. Highlights weak areas across hardware and networking. Average score: 64%."),
-        ("02","Targeted Mock \u2014 Core 2","Focus on OS and security. Each wrong answer reviewed in a 90-minute walkthrough. Average score: 79%."),
-        ("03","Final Clearance","Two full exams back to back under timed conditions. 80%+ before we book. Average score: 87%.")],
-    pass_rate=96,
-    pass_head_html='96% of our A+ students<br>pass <em>both exams.</em>',
-    pass_intro="The combined first-attempt rate for A+ Core 1 + Core 2 sits around 71% globally. We deliver 96% \u2014 driven by hands-on lab kits, dual-mock exams for both Cores, and an instructor who has supported MNC desktops in Cyberjaya for over 12 years.",
-    pass_pills=["Lab kit included","Dual mock exams","96% combined pass","Voucher bundle saves 12%"],
+        ("01", "Core 1 domain practice", "Hardware, networking and troubleshooting revision with practice questions."),
+        ("02", "Core 2 domain practice", "Operating systems, security, software troubleshooting and operational procedures."),
+        ("03", "Timed mock assessments", "Build exam readiness for both Core examinations under timed conditions."),
+    ],
+    pass_tab_label="Exam Preparation",
+    pass_rate=0,
+    pass_head_html="Prepare with practical IT labs.<br><em>No pass-rate claims.</em>",
+    pass_intro=(
+        "We do not publish unverified pass rates for CompTIA A+. Outcomes depend on attendance, practical lab "
+        "activities, examination preparation and performance on both Core examinations."
+    ),
+    pass_pills=["Instructor-led", "Core 1 + Core 2", "Practical labs", "Voucher to confirm"],
     pass_compare=[
-        ("Industry average: ~71%","Most candidates pass Core 1 but stumble on Core 2 because they treat it as 'just OS'. They underestimate Operational Procedures and security."),
-        ("Nexperts: 96%","We schedule both exams within 30 days. We hard-gate on a clearance mock. And we cover OPs, security and documentation as if they were technical domains \u2014 because they are.")],
-    next_eyebrow="Your Certification Journey",
-    next_head=("A+ is the entry.","Choose your direction."),
-    next_steps_intro="A+ is the foundation. From here you specialise \u2014 networking with Network+, security with Security+, or jump straight into a vendor track like Microsoft AZ-900 or AWS Cloud Practitioner.",
+        ("Theory-only exam prep", "Limited exposure to hardware assembly, networking, OS installs and helpdesk workflows."),
+        ("Nexperts CompTIA A+ pathway", "Instructor-led training with practical IT support labs and structured examination preparation."),
+    ],
+    next_eyebrow="Your certification journey",
+    next_head=("From A+ foundations", "to networking, security or cloud."),
+    next_steps_intro=(
+        "CompTIA A+ provides a foundation for further development. Possible next steps include Network+, Security+, "
+        "CCNA or entry-level cloud certifications depending on your goals."
+    ),
     next_steps=[
-        ("Before this","No prerequisite","A+ is the starting credential. If you can use a computer, you can take A+. We provide the rest.","View entry path \u2192"),
-        ("You are here","CompTIA A+","Foundational hands-on IT support credential. You can install, troubleshoot and secure devices across Windows, macOS, Linux, iOS and Android.","Currently viewing \u2192"),
-        ("Recommended next","Network+ or Security+","Networking specialisation or security foundation. Both build directly on A+ and unlock specialised IT roles.","View Network+ \u2192")],
-    path_name="IT support \u2192 infrastructure",
-    path_chips=[("ICT Diploma","prev"),("CompTIA A+","you"),("Network+","next"),("Security+","prev"),("AZ-104 / AWS SAA","prev")],
-    salary_html='Expected salary range after A+: <strong style="color:#86efac">RM 2,800 \u2013 RM 4,500/month</strong> for L1/L2 IT support roles in the Klang Valley.',
-    reviews_eyebrow="Student Reviews",
-    reviews_head=("What our A+","graduates say."),
-    reviews_summary=("4.8",86,12,2,198),
+        ("You are here", "CompTIA A+", "Foundational IT support across hardware, OS, networking and security.", "Currently viewing →"),
+        ("Also explore", "Network+ / Security+", "Networking depth or cybersecurity foundations.", "View →"),
+        ("Also explore", "CCNA / Cloud fundamentals", "Vendor networking or cloud entry credentials.", "Browse →"),
+    ],
+    path_name="IT support foundation",
+    path_chips=[("Computer literacy", "prev"), ("CompTIA A+", "you"), ("Network+ / Security+", "next")],
+    salary_html=(
+        "Job requirements vary between employers. CompTIA A+ certification can demonstrate foundational IT knowledge, "
+        "but practical experience and employer-specific skills also matter."
+    ),
+    reviews_eyebrow="Learner feedback",
+    reviews_head=("Reviews", "coming soon."),
+    reviews_summary=("—", 0, 0, 0, 0),
     reviews=[
-        ("\u2605\u2605\u2605\u2605\u2605","Walked into the course with zero IT background. Six weeks later, I'd passed both Cores and accepted a helpdesk offer at Maxis. The lab kit drills made the performance-based questions feel routine.","rav-b","AS","Aisyah Sulaiman","Service Desk Analyst \u00b7 Maxis","\u2713 Passed both Cores \u00b7 762 / 720"),
-        ("\u2605\u2605\u2605\u2605\u2605","I'd been doing helpdesk informally at my company for three years without certification. A+ formalised everything I'd been doing and I got a 22% salary bump within two months of certification.","rav-m","JT","Jeevan Thanggavelu","IT Support Lead \u00b7 Sime Darby","\u2713 Passed first attempt"),
-        ("\u2605\u2605\u2605\u2605","The lab kit alone is worth the course fee. I built and rebuilt that PC about a dozen times. By the time I sat the performance-based items, nothing was unfamiliar.","rav-g","MN","Marsha Ng","Junior IT Officer \u00b7 KPMG Malaysia","\u2713 Passed both Cores \u00b7 840 / 768"),
-        ("\u2605\u2605\u2605\u2605\u2605","The instructor explained Active Directory in 20 minutes better than two semesters of college had. The way he linked theory to a real ticket I'd see on Monday morning made every concept stick.","rav-a","RH","Ridhwan Hakim","Desktop Support \u00b7 Petronas ICT","\u2713 Passed first attempt \u00b7 815 / 745")],
-    price="RM 2,800", price_orig="RM 3,400", price_save="Save 18%",
-    price_note="Per person \u00b7 Includes lab kit, courseware (exam fee not included)",
+        ("★★★★★", "Verified CompTIA A+ participant testimonials will appear here after the first soft-claim cohorts.", "rav-b", "NX", "Nexperts", "Academy", "✓ Pending"),
+    ],
+    price="Enquire",
+    price_orig="",
+    price_save="",
+    price_note=(
+        "Training fees confirmed at enrolment · CompTIA exam vouchers confirmed separately · "
+        "Confirm whether both Core vouchers are included in the selected package"
+    ),
     sidebar_meta=[
-        ("Duration","6 days / 48 hrs"),
-        ("Next intake","5 May 2026"),
-        ("Format","On-site \u00b7 Hybrid"),
-        ("Level","Foundation"),
-        ("Language","English \u00b7 BM available"),
-        ("Cert body","CompTIA"),
-        ("Exam",'<span class="smeta-badge">Bundled x2</span>')],
+        ("Duration", "6 days / 48 hours"),
+        ("Next intake", "Contact for confirmed schedule"),
+        ("Format", "Instructor-led with practical lab activities"),
+        ("Delivery", "Classroom · Virtual · Hybrid"),
+        ("Level", "Foundation"),
+        ("Language", "English (BM support subject to confirmation)"),
+        ("Cert body", "CompTIA"),
+        ("Exam", '<span class="smeta-badge">Voucher to confirm</span>'),
+    ],
     whats_included=[
-        "CompTIA official courseware (digital + PDF)",
-        "Pearson VUE vouchers \u2014 both Core 1 &amp; Core 2",
-        "Nexperts hardware lab kit (yours to keep)",
-        "2 full timed mock exams per Core",
-        "Mock review sessions with instructor",
-        "Performance-based question coaching",
-        "Post-course instructor access (30 days)",
-        "Digital badge via CompTIA Marketplace"],
+        "Instructor-led CompTIA A+ Core 1 and Core 2 coverage",
+        "Practical hardware, networking, OS and IT support lab activities",
+        "Domain-focused practice and mock assessment support",
+        "Classroom, virtual and hybrid delivery options",
+        "Guidance on examination registration for 220-1201 and 220-1202",
+        "Confirm whether both examination vouchers are included in the selected package",
+    ],
     verify_items=[
-        "Verifiable on CompTIA Marketplace",
-        "Digital badge via Credly",
-        "ANSI / ISO 17024 accredited",
-        "LinkedIn certificate integration"],
-    guarantee_text="Follow our programme and clear the mock threshold before booking. Dedicated exam coaching and instructor support included.",
+        "Official CompTIA A+ certification is awarded by CompTIA upon passing both required examinations",
+        "Training completion is distinct from certification",
+        "Confirm course fee, lab access and exam-voucher arrangements before enrolment",
+    ],
+    guarantee_text=(
+        "Attend sessions and complete guided lab activities — we support your examination preparation plan. "
+        "Exam booking and vouchers are confirmed separately."
+    ),
+    faqs=[
+        (
+            "What is CompTIA A+ certification?",
+            "CompTIA A+ is an entry-level IT certification that validates knowledge of computer hardware, networking, operating systems, security and troubleshooting. It is designed for individuals preparing for IT support and technical support roles.",
+        ),
+        (
+            "Is CompTIA A+ suitable for beginners?",
+            "Yes. CompTIA A+ is suitable for beginners, school leavers, diploma students and career switchers who want to develop foundational IT knowledge. No previous CompTIA certification is required.",
+        ),
+        (
+            "What is the current CompTIA A+ exam version?",
+            "The current certification series is V15. Candidates must pass Core 1 (220-1201) and Core 2 (220-1202) to obtain the CompTIA A+ certification.",
+        ),
+        (
+            "How many exams are required for CompTIA A+?",
+            "Two examinations are required: Core 1 (220-1201) and Core 2 (220-1202). Candidates must pass both examinations from the same version.",
+        ),
+        (
+            "What is the difference between CompTIA A+ Core 1 and Core 2?",
+            "Core 1 focuses on mobile devices, networking, hardware, virtualisation, cloud computing and hardware and network troubleshooting. Core 2 focuses on operating systems, security, software troubleshooting and operational procedures.",
+        ),
+        (
+            "What are the CompTIA A+ exam passing scores?",
+            "The Core 1 passing score is 675 on a scale of 100–900. The Core 2 passing score is 700 on the same scale.",
+        ),
+        (
+            "How long is each CompTIA A+ examination?",
+            "Both Core 1 and Core 2 have a maximum of 90 questions and an examination duration of 90 minutes. The exams include multiple-choice and performance-based questions.",
+        ),
+        (
+            "What are the prerequisites for CompTIA A+ certification?",
+            "There are no mandatory previous certification requirements. However, CompTIA recommends 12 months of hands-on experience in an IT support specialist role.",
+        ),
+        (
+            "How much does CompTIA A+ training cost in Malaysia?",
+            "The training fee depends on the selected programme, learning resources, lab arrangements and examination voucher inclusions. Contact Nexperts Academy for the current Malaysia course fee and an itemised package breakdown.",
+        ),
+        (
+            "How much does the CompTIA A+ examination cost?",
+            "CompTIA A+ requires two separate exam registrations, one for Core 1 and another for Core 2. The total examination cost depends on the applicable regional voucher price and any eligible discounts. Confirm the latest Malaysian pricing through CompTIA or the authorised examination provider.",
+        ),
+        (
+            "Does the Nexperts Academy course include both exam vouchers?",
+            "Exam voucher arrangements depend on the confirmed course package. Contact the Nexperts Academy team to verify whether both the 220-1201 and 220-1202 examination vouchers are included.",
+        ),
+        (
+            "Can I study CompTIA A+ online in Malaysia?",
+            "Yes. Nexperts Academy lists classroom, virtual and hybrid training options. Contact the team to confirm the schedule and delivery format of the next available intake.",
+        ),
+        (
+            "What jobs can I get after CompTIA A+ certification?",
+            "Relevant entry-level roles include IT Support Specialist, Helpdesk Technician, Desktop Support Technician, Technical Support Specialist and Field Service Technician. Actual employment requirements vary by organisation.",
+        ),
+        (
+            "What certification should I take after CompTIA A+?",
+            "Candidates can consider CompTIA Network+, CompTIA Security+, Cisco CCNA or entry-level cloud certifications based on their intended career direction.",
+        ),
+        (
+            "Is CompTIA A+ recognised internationally?",
+            "CompTIA A+ is an internationally offered certification for foundational IT support skills. Its relevance to a particular job depends on the employer's requirements, the role and the candidate's practical experience.",
+        ),
+        (
+            "Where can I attend CompTIA A+ training in Malaysia?",
+            "Nexperts Academy offers CompTIA A+ training with classroom, virtual and hybrid delivery options. Contact the academy to confirm the current classroom location, schedule and course availability.",
+        ),
+    ],
+    faq_head=("CompTIA A+", "FAQs."),
 ))
 
 # 2. CompTIA Network+

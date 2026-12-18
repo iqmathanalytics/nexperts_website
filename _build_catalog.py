@@ -253,7 +253,7 @@ BRANDS = [
 # -----------------------------------------------------------------------------
 CARDS = [
     # ---- CompTIA ----
-    ("comptia","cert","CompTIA","Cert","CompTIA A+",                 "IT support foundation. Hardware, OS, troubleshooting, networking basics.","Foundation",     4.9,289,18420),
+    ("comptia","cert","CompTIA","Cert","CompTIA A+",                 "Prepare for CompTIA A+ V15 with Core 1 and Core 2 IT support labs.","Foundation",     4.9,289,18420),
     ("comptia","cert","CompTIA","Cert","CompTIA Network+",           "Networking fundamentals \u2014 protocols, infrastructure and troubleshooting.","Foundation", 4.8,247,14780),
     ("comptia","cert","CompTIA","Cert","CompTIA Security+",          "Most requested cybersecurity cert by Malaysian employers.","Intermediate",                 4.9,512,22340),
     ("comptia","cert","CompTIA","Cert","CompTIA CySA+",              "Threat detection, behavioural analytics and SOC response operations.","Intermediate",      4.8,184,7820),
