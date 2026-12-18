@@ -365,7 +365,7 @@ CARDS = [
     ("tableau","cert","Tableau","Cert","Tableau Desktop Specialist","Data visualisation and analytics used globally by enterprise BI teams.","Foundation",4.7,98,4280),
 
     # ---- ISACA ----
-    ("isaca","cert","ISACA","Cert","CISM",  "Certified Information Security Manager \u2014 governance, risk and security leadership.","Advanced",4.9,118,3840),
+    ("isaca","cert","ISACA","Cert","CISM",  "Prepare for CISM with security governance, risk, programmes and incident management training.","Advanced",4.9,118,3840),
     ("isaca","cert","ISACA","Cert","CISA",  "CISA certification training — IT audit simulations, five exam domains and structured exam preparation.","Advanced",        4.8,12, 480),
     ("isaca","cert","ISACA","Cert","CRISC", "Certified in Risk and Information Systems Control \u2014 enterprise IT risk.","Advanced",         4.8,68, 2240),
     ("isaca","cert","ISACA","Cert","CGEIT", "Certified in Governance of Enterprise IT \u2014 C-suite and board-level credential.","Executive", 4.9,38, 1180),
