@@ -364,7 +364,7 @@ footer a{{color:rgba(255,255,255,.65);text-decoration:none}}
   <a class="blog-back" href="/blog">← Back to Blog</a>
     {body_html}
 {cards_html}
-  <p style="margin-top:2rem"><a href="/contact-us#enquire" style="color:var(--blue);font-weight:700">Enquire about CCNA training →</a></p>
+  <p style="margin-top:2rem"><a href="/contact#enquire" style="color:var(--blue);font-weight:700">Enquire about CCNA training →</a></p>
 </section>
 <footer>
   <p>© Nexperts Academy Sdn Bhd · <a href="/">Home</a> · <a href="/blog">Blog</a> · <a href="/privacy-policy">Privacy</a></p>
@@ -393,7 +393,7 @@ def build_data_science_post() -> None:
         related_cards=[
             ("AI & ML Bootcamp", "Practitioner sprint.", "/courses/ai-ml-bootcamp"),
             ("SQL for Data Professionals", "Enterprise analytics foundation.", "/courses/sql-for-data-professionals"),
-            ("Contact", "Corporate training enquiry.", "/contact-us"),
+            ("Contact", "Corporate training enquiry.", "/contact"),
         ],
     )
     html = html.replace("Enquire about CCNA training →", "Enquire about this programme →")
@@ -426,7 +426,7 @@ def build_ccna_post() -> None:
         related_cards=[
             ("CCNA Training", "Official Cisco CCNA 200-301 programme.", "/ccna"),
             ("CCNP Enterprise", "Next step after CCNA.", "/courses/ccnp-enterprise"),
-            ("Contact", "Corporate training enquiry.", "/contact-us"),
+            ("Contact", "Corporate training enquiry.", "/contact"),
         ],
     )
     html = html.replace(

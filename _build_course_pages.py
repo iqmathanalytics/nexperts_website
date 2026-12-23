@@ -371,7 +371,7 @@ def contact_link_query(c, intent=None):
 
 
 def contact_href(c, intent=None):
-    return f"/contact-us?{contact_link_query(c, intent)}#enquire"
+    return f"/contact?{contact_link_query(c, intent)}#enquire"
 
 
 SECTION_IDS = (

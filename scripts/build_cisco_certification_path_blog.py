@@ -495,13 +495,13 @@ footer a{{color:rgba(255,255,255,.65);text-decoration:none}}
         <p>Professional-level enterprise networking after CCNA.</p>
         <span class="card-link">Learn more →</span>
       </a>
-      <a class="card" href="/contact-us">
+      <a class="card" href="/contact">
         <h3>Contact</h3>
         <p>Corporate training enquiry.</p>
         <span class="card-link">Learn more →</span>
       </a>
     </div>
-  <p style="margin-top:2rem"><a href="/contact-us#enquire" style="color:var(--blue);font-weight:700">Enquire about Cisco certification training →</a></p>
+  <p style="margin-top:2rem"><a href="/contact#enquire" style="color:var(--blue);font-weight:700">Enquire about Cisco certification training →</a></p>
 </section>
 <footer>
   <p>© Nexperts Academy Sdn Bhd · <a href="/">Home</a> · <a href="/blog">Blog</a> · <a href="/privacy-policy">Privacy</a></p>

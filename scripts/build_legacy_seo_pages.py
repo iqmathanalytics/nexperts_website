@@ -137,7 +137,7 @@ STATIC_PAGES: list[dict] = [
             ("AI & ML Bootcamp", "Sep 2026 intake — five-day practitioner sprint.", "/courses/ai-ml-bootcamp"),
             ("Cyber Security Bootcamp", "Sep 2026 — range labs + IR tabletop.", "/courses/cyber-security-bootcamp"),
             ("Netflix Data Workshop", "Oct 2026 — two-day pandas storytelling.", "/courses/netflix-data-analysis"),
-            ("Contact for private dates", "Closed-team scheduling year-round.", "/contact-us"),
+            ("Contact for private dates", "Closed-team scheduling year-round.", "/contact"),
         ],
     },
     {
@@ -176,7 +176,7 @@ STATIC_PAGES: list[dict] = [
             ("CCNA Certification Guide", "Complete beginner roadmap for Cisco CCNA in 2026 — exam, study plan and careers.", "/blog/ccna-certification-guide"),
             ("Browse courses", "Full certification catalogue.", "/#courses"),
             ("Workshops", "Short-format hands-on sessions.", "/workshops"),
-            ("Contact editorial", "Suggest a topic or partnership.", "/contact-us"),
+            ("Contact editorial", "Suggest a topic or partnership.", "/contact"),
         ],
     },
     {
@@ -208,7 +208,7 @@ STATIC_PAGES: list[dict] = [
         "cards": [
             ("Catalyst for Change", "Flagship community initiative.", "/catalyst-for-change"),
             ("Upcoming events", "See public dates.", "/upcoming-events"),
-            ("Volunteer", "Instructor volunteer roster.", "/contact-us"),
+            ("Volunteer", "Instructor volunteer roster.", "/contact"),
         ],
     },
     {
@@ -226,7 +226,7 @@ STATIC_PAGES: list[dict] = [
         "cards": [
             ("Upcoming events", "Full public calendar.", "/upcoming-events"),
             ("Past events", "Photo archives & highlights.", "/past-events"),
-            ("Enquire", "Sponsorship or attendance.", "/contact-us"),
+            ("Enquire", "Sponsorship or attendance.", "/contact"),
         ],
     },
     {
@@ -244,7 +244,7 @@ STATIC_PAGES: list[dict] = [
         "cards": [
             ("Past events", "More community highlights.", "/past-events"),
             ("Courses", "Build disciplined skills daily.", "/#courses"),
-            ("Contact", "Propose a speaker collaboration.", "/contact-us"),
+            ("Contact", "Propose a speaker collaboration.", "/contact"),
         ],
     },
     {
@@ -262,7 +262,7 @@ STATIC_PAGES: list[dict] = [
         "cards": [
             ("Upcoming events", "UiTM-related dates when published.", "/upcoming-events"),
             ("Course catalogue", "Full certification list.", "/#courses"),
-            ("Faculty enquiry", "Co-branded programme design.", "/contact-us"),
+            ("Faculty enquiry", "Co-branded programme design.", "/contact"),
         ],
     },
 ]
@@ -312,7 +312,7 @@ def _static_page_html(
             )
         cards_html += "    </div>\n"
     canon = f"{SITE}{path}"
-    nav = render_site_nav(variant="inner", current_path=path, enroll_href="/contact-us#enquire")
+    nav = render_site_nav(variant="inner", current_path=path, enroll_href="/contact#enquire")
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -364,7 +364,7 @@ footer a{{color:rgba(255,255,255,.65);text-decoration:none}}
 </section>
 <section class="content legal-prose">
 {section_html}{cards_html}
-  <p style="margin-top:2rem"><a href="/contact-us#enquire" style="color:var(--blue);font-weight:700">Enquire about this programme →</a></p>
+  <p style="margin-top:2rem"><a href="/contact#enquire" style="color:var(--blue);font-weight:700">Enquire about this programme →</a></p>
 </section>
 <footer>
   <p>© Nexperts Academy Sdn Bhd · <a href="/">Home</a> · <a href="/privacy-policy">Privacy</a></p>
@@ -412,7 +412,7 @@ def build_static_pages(*, force: bool = False) -> None:
         cards=[
             ("AI & ML Bootcamp", "Practitioner sprint.", "/courses/ai-ml-bootcamp"),
             ("SQL for Data Professionals", "Enterprise analytics foundation.", "/courses/sql-for-data-professionals"),
-            ("Contact", "Corporate training enquiry.", "/contact-us"),
+            ("Contact", "Corporate training enquiry.", "/contact"),
         ],
     )
     post_html = post_html.replace(

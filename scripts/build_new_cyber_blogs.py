@@ -230,7 +230,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="card-grid">
 {cards_html}
     </div>
-  <p style="margin-top:2rem"><a href="/contact-us#enquire" style="color:var(--blue);font-weight:700">Enquire about cybersecurity training →</a></p>
+  <p style="margin-top:2rem"><a href="/contact#enquire" style="color:var(--blue);font-weight:700">Enquire about cybersecurity training →</a></p>
 </section>
 <footer>
   <p>© Nexperts Academy Sdn Bhd · <a href="/">Home</a> · <a href="/blog">Blog</a> · <a href="/privacy-policy">Privacy</a></p>
@@ -612,7 +612,7 @@ def build_cybersecurity_courses() -> None:
         <p>Practical Malaysia-focused roadmap for ethical hacking training and careers.</p>
         <span class="card-link">Learn more →</span>
       </a>
-      <a class="card" href="/contact-us">
+      <a class="card" href="/contact">
         <h3>Contact</h3>
         <p>Ask about student-friendly cybersecurity pathways.</p>
         <span class="card-link">Learn more →</span>
@@ -963,7 +963,7 @@ def build_ethical_hacker() -> None:
         <p>Compare degree and short-course cyber security options for CS students.</p>
         <span class="card-link">Learn more →</span>
       </a>
-      <a class="card" href="/contact-us">
+      <a class="card" href="/contact">
         <h3>Contact</h3>
         <p>Talk to the team about ethical hacking pathways in Malaysia.</p>
         <span class="card-link">Learn more →</span>

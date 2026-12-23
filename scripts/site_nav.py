@@ -114,7 +114,7 @@ INNER_LINKS: list[tuple[str, str, str]] = [
     ("Career Paths", "/#paths", ""),
     ("Clients", "/#clients", ""),
     ("Beyond", "/Nexperts beyond.html", ""),
-    ("Contact", "/contact-us", ""),
+    ("Contact", "/contact", ""),
     ("About", "/about", ""),
 ]
 
@@ -126,7 +126,7 @@ HOME_LINKS: list[tuple[str, str, str]] = [
     ("Career Paths", "#paths", ""),
     ("Clients", "#clients", ""),
     ("Beyond", "Nexperts beyond.html", ""),
-    ("Contact", "/contact-us", ""),
+    ("Contact", "/contact", ""),
     ("About", "/about", ""),
 ]
 
@@ -339,7 +339,7 @@ def render_site_nav(
     *,
     variant: str = "inner",
     current_path: str = "",
-    enroll_href: str = "/contact-us#enquire",
+    enroll_href: str = "/contact#enquire",
     enroll_onclick: str = "",
     logo_prefix: str = "",
 ) -> str:

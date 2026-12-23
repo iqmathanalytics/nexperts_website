@@ -151,7 +151,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 {cards_html}
     </div>
   <p style="margin-top:2rem"><a href="{CC_COURSE}" style="color:var(--blue);font-weight:700">Explore ISC2 CC Certification Training in Malaysia →</a></p>
-  <p style="margin-top:.75rem"><a href="/contact-us#enquire" style="color:var(--blue);font-weight:700">Enquire about the next ISC2 CC training schedule →</a></p>
+  <p style="margin-top:.75rem"><a href="/contact#enquire" style="color:var(--blue);font-weight:700">Enquire about the next ISC2 CC training schedule →</a></p>
 </section>
 <footer>
   <p>© Nexperts Academy Sdn Bhd · <a href="/">Home</a> · <a href="/blog">Blog</a> · <a href="/privacy-policy">Privacy</a></p>
@@ -547,7 +547,7 @@ def build_page() -> None:
     )
     parts.append(
         "<p><strong>Ready to begin your cybersecurity learning journey?</strong> Enquire about the next ISC2 CC "
-        'training schedule and available learning options at <a href="/contact-us#enquire">Nexperts Academy</a>.</p>'
+        'training schedule and available learning options at <a href="/contact#enquire">Nexperts Academy</a>.</p>'
     )
 
     cards = (

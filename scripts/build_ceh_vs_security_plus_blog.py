@@ -159,7 +159,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="card-grid">
 {cards_html}
     </div>
-  <p style="margin-top:2rem"><a href="/contact-us#enquire" style="color:var(--blue);font-weight:700">Enquire about CEH or CompTIA Security+ training →</a></p>
+  <p style="margin-top:2rem"><a href="/contact#enquire" style="color:var(--blue);font-weight:700">Enquire about CEH or CompTIA Security+ training →</a></p>
 </section>
 <footer>
   <p>© Nexperts Academy Sdn Bhd · <a href="/">Home</a> · <a href="/blog">Blog</a> · <a href="/privacy-policy">Privacy</a></p>
@@ -737,7 +737,7 @@ def build_page() -> None:
     )
     parts.append(
         "<p><strong>Ready to choose your cybersecurity certification?</strong> "
-        '<a href="/contact-us#enquire">Contact Nexperts Academy</a> to enquire about the available CEH '
+        '<a href="/contact#enquire">Contact Nexperts Academy</a> to enquire about the available CEH '
         "and CompTIA Security+ training schedules in Malaysia.</p>"
     )
 
