@@ -64,6 +64,7 @@ STATIC_PAGES = [
     "blog/ceh-vs-comptia-security-plus.html",
     "blog/how-to-become-soc-analyst-malaysia.html",
     "blog/how-to-become-devops-engineer-malaysia.html",
+    "blog/how-to-choose-power-bi-course-malaysia.html",
 ]
 
 ROOT_PAGES_HOME = ["index.html"]

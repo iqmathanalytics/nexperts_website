@@ -829,6 +829,7 @@ h2.head em.m{color:var(--marM)}
 .about-p{font-size:.9rem;color:var(--ink2);font-weight:400;line-height:1.8;margin-bottom:12px}
 .pull{font-family:‘Fraunces’,serif;font-style:italic;font-weight:300;font-size:1.1rem;color:var(--maroon);border-left:2px solid var(--maroon);padding-left:16px;margin-top:24px;line-height:1.65}
 .about-stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.about-stats .astat:last-child{grid-column:1 / -1}
 .astat{background:#fff;padding:26px 22px;transition:background .15s}
 .astat:hover{background:var(--bluM)}
 .astat .n{font-family:‘Fraunces’,serif;font-size:2.2rem;font-weight:300;color:var(--blue);line-height:1;margin-bottom:6px;letter-spacing:-.02em}
@@ -934,11 +935,13 @@ footer{background:linear-gradient(180deg,#0d2347 0%,#081731 100%);padding:72px 4
 
 /* ── TICKER ── */
 .ticker{overflow:hidden;padding:12px 0;background:linear-gradient(90deg,var(--bluM),#f3f8ff,var(--bluM));border-top:1px solid rgba(30,64,175,.1);border-bottom:1px solid rgba(30,64,175,.1)}
-.ticker-t{display:flex;gap:48px;animation:tick 32s linear infinite;width:max-content}
-.titem{font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink4);white-space:normal;max-width:360px;line-height:1.12;text-wrap:balance;display:flex;flex-direction:column;align-items:center;gap:2px;display:flex;align-items:center;gap:9px}
-.titem::before{content:’’;width:4px;height:4px;background:var(--blue);border-radius:50%;opacity:.5}
+.ticker-t{display:flex;width:max-content;animation:tick 48s linear infinite}
+.ticker-seq{display:flex;align-items:center;gap:48px;padding-right:48px;flex-shrink:0}
+.titem{font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink4);white-space:nowrap;line-height:1.12;display:flex;align-items:center;gap:9px;flex-shrink:0}
+.titem::before{content:’’;width:4px;height:4px;background:var(--blue);border-radius:50%;opacity:.5;flex-shrink:0}
 .titem:nth-child(even)::before{background:var(--marM)}
 @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker-t{animation:none}}
 
 /* ── LEARNING SHOWCASE (photos) ── */
 .visual-sec{background:linear-gradient(180deg,#fff 0%,var(--bg2) 45%,#fff 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:88px 40px}
@@ -1019,6 +1022,7 @@ a.cc{text-decoration:none;color:inherit}
 .students-showcase{padding:72px 24px}
 .problem-grid,.about-grid,.pass-band{grid-template-columns:1fr;gap:48px}
 .stats-row{grid-template-columns:1fr 1fr}
+.stats-row .stat:last-child{grid-column:1 / -1}
 .stat{border-right:none;border-bottom:1px solid var(--line)}
 .trainer-grid,.paths-grid,.testi-grid,.verify-grid{grid-template-columns:1fr 1fr}
 .clients-grid,.verify-steps{grid-template-columns:1fr 1fr}
@@ -1281,6 +1285,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="/blog/ceh-vs-comptia-security-plus" role="menuitem">CEH vs CompTIA Security+</a>
         <a href="/blog/how-to-become-soc-analyst-malaysia" role="menuitem">Become a SOC Analyst in Malaysia</a>
         <a href="/blog/how-to-become-devops-engineer-malaysia" role="menuitem">Become a DevOps Engineer in Malaysia</a>
+        <a href="/blog/how-to-choose-power-bi-course-malaysia" role="menuitem">Choose a Power BI Course in Malaysia</a>
       </div>
       <div class="nav-addons-col">
         <p class="nav-addons-col-title">Community</p>
@@ -1429,7 +1434,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </svg>
         </div>
         <div class="hero-kpi"><b>Learning Impact</b><span><em>120+</em> cert paths aligned to career goals</span></div>
-        
+        <div class="hero-float hero-float-inline">
+          <div class="hero-float-top">
+            <div class="hero-float-kicker">Training snapshot</div>
+            <div class="hero-float-badge">Malaysia</div>
+          </div>
+          <strong>15 yrs</strong>
+          <span>In-field experience across cybersecurity, cloud, networking and DevOps.</span>
+          <div class="hero-float-meta"><i>Mentor-led</i><i>Mock-driven</i><i>Exam-ready</i></div>
+        </div>
         <div class="hero-pill-track" aria-hidden="true"><i>SOC Labs</i><i>Cloud Projects</i><i>Exam Simulations</i></div>
       </div>
     </div>
@@ -1499,8 +1512,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div class="ticker">
   <div class="ticker-t">
-    <span class="titem">CompTIA Authorized</span><span class="titem">EC-Council ATC</span>
-    <span class="titem">CompTIA Authorized</span><span class="titem">EC-Council ATC</span>
+    <div class="ticker-seq">
+      <span class="titem">CompTIA Authorized</span><span class="titem">EC-Council ATC</span>
+      <span class="titem">CompTIA Authorized</span><span class="titem">EC-Council ATC</span>
+      <span class="titem">CompTIA Authorized</span><span class="titem">EC-Council ATC</span>
+      <span class="titem">CompTIA Authorized</span><span class="titem">EC-Council ATC</span>
+      <span class="titem">CompTIA Authorized</span><span class="titem">EC-Council ATC</span>
+      <span class="titem">CompTIA Authorized</span><span class="titem">EC-Council ATC</span>
+      <span class="titem">CompTIA Authorized</span><span class="titem">EC-Council ATC</span>
+      <span class="titem">CompTIA Authorized</span><span class="titem">EC-Council ATC</span>
+    </div>
+    <div class="ticker-seq" aria-hidden="true">
+      <span class="titem">CompTIA Authorized</span><span class="titem">EC-Council ATC</span>
+      <span class="titem">CompTIA Authorized</span><span class="titem">EC-Council ATC</span>
+      <span class="titem">CompTIA Authorized</span><span class="titem">EC-Council ATC</span>
+      <span class="titem">CompTIA Authorized</span><span class="titem">EC-Council ATC</span>
+      <span class="titem">CompTIA Authorized</span><span class="titem">EC-Council ATC</span>
+      <span class="titem">CompTIA Authorized</span><span class="titem">EC-Council ATC</span>
+      <span class="titem">CompTIA Authorized</span><span class="titem">EC-Council ATC</span>
+      <span class="titem">CompTIA Authorized</span><span class="titem">EC-Council ATC</span>
+    </div>
   </div>
 </div>
 

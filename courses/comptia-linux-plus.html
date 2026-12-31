@@ -585,6 +585,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="/blog/ceh-vs-comptia-security-plus" role="menuitem">CEH vs CompTIA Security+</a>
         <a href="/blog/how-to-become-soc-analyst-malaysia" role="menuitem">Become a SOC Analyst in Malaysia</a>
         <a href="/blog/how-to-become-devops-engineer-malaysia" role="menuitem">Become a DevOps Engineer in Malaysia</a>
+        <a href="/blog/how-to-choose-power-bi-course-malaysia" role="menuitem">Choose a Power BI Course in Malaysia</a>
       </div>
       <div class="nav-addons-col">
         <p class="nav-addons-col-title">Community</p>
@@ -1231,7 +1232,8 @@ function showSection(id) {
  if (id === 'passrate') {
  var nxPassBandShow = document.querySelector('.pass-band');
 if (nxPassBandShow) nxPassBandShow.style.display = 'flex';
- document.getElementById('sec-passrate').style.display = 'block';
+ var nxPassSec = document.getElementById('sec-passrate');
+if (nxPassSec) nxPassSec.style.display = 'block';
  } else {
  const el = document.getElementById('sec-' + id);
  if (el) el.style.display = 'block';
