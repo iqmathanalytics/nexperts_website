@@ -614,10 +614,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="hmeta"><span class="hmeta-icon">🌐</span><span>Delivery: <strong>Classroom · Virtual · Hybrid</strong></span></div>
           <div class="hmeta"><span class="hmeta-icon">📅</span><span>Next intake: <strong>12 January 2027 (Tentative)</strong></span></div>
  </div>
- <div class="course-hero-actions" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:16px">
-  <a href="https://wa.me/601112216870?text=Hi%20Nexperts%20Academy%2C%20I%20would%20like%20to%20check%20the%20next%20intake%20for%20CompTIA%20AI%20Essentials%20Training%20Malaysia.%20Please%20share%20the%20upcoming%20schedule%20and%20delivery%20options." target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border-radius:10px;background:#fff;color:#1d4ed8;font-size:.82rem;font-weight:700;text-decoration:none;text-align:center;line-height:1.35;max-width:100%">Check the next CompTIA AI Essentials intake</a>
-  <a href="https://wa.me/601112216870?text=Hi%20Nexperts%20Academy%2C%20I%20would%20like%20to%20ask%20about%20course%20availability%20for%20CompTIA%20AI%20Essentials%20Training%20Malaysia.%20Please%20confirm%20the%20next%20available%20intake." target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border-radius:10px;border:1px solid rgba(255,255,255,.45);color:#fff;font-size:.82rem;font-weight:700;text-decoration:none;background:rgba(255,255,255,.06);text-align:center;line-height:1.35;max-width:100%">Ask about course availability</a>
- </div>
  </div>
  <div class="course-hero-shot reveal">
  <img src="/image/people-taking-part-high-protocol-event.jpg" alt="CompTIA AI Essentials training session at Nexperts Academy" width="400" height="300" loading="lazy">
@@ -1026,18 +1022,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
  <div id="sec-passrate" class="content-sec" style="display:none;padding:0">
     <div class="pass-band" id="passRingEl">
-      <div class="pass-ring-wrap">
-        <div class="pring" id="pring" data-target="0">
-          <svg viewBox="0 0 120 120">
-            <circle class="ring-bg" cx="60" cy="60" r="52"/>
-            <circle class="ring-fill" cx="60" cy="60" r="52"/>
-          </svg>
-          <div class="pct-center">
-            <div class="pct-n" id="pctNum">0<em>%</em></div>
-            <div class="pct-l">Prep Focus</div>
-          </div>
-        </div>
-      </div>
       <div class="pass-right">
         <h3>Practical competency<br><em>with instructor guidance.</em></h3>
         <p>We do not publish unverified pass rates for this workshop. Outcomes depend on attendance, lab completion and the licensed CompTIA assessment package.</p>
@@ -1410,7 +1394,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <footer>
  <div class="fbot">
  <a href="/" class="flogo"><span class="ndot"></span>Nexperts <span>Academy</span></a>
- <p>© 2026 Nexperts Academy · Kuala Lumpur, Malaysia · 98% First-Attempt Pass Rate</p>
+ <p>© 2026 Nexperts Academy · Kuala Lumpur, Malaysia</p>
  <div class="flinks">
  <a href="/">Home</a>
  <a href="/#courses">All Courses</a>
@@ -1431,7 +1415,8 @@ function showSection(id) {
  el.style.display = 'none';
  });
  if (id === 'passrate') {
- document.querySelector('.pass-band').style.display = 'flex';
+ var nxPassBandShow = document.querySelector('.pass-band');
+if (nxPassBandShow) nxPassBandShow.style.display = 'flex';
  document.getElementById('sec-passrate').style.display = 'block';
  } else {
  const el = document.getElementById('sec-' + id);
@@ -1460,9 +1445,10 @@ const passObs = new IntersectionObserver(entries => {
  if (!e.isIntersecting || e.target.dataset.done) return;
  e.target.dataset.done = 1;
  const ring = document.getElementById('pring');
- ring.classList.add('go');
- const target = parseInt(ring.dataset.target || '98', 10);
  const el = document.getElementById('pctNum');
+ if (!ring || !el) return;
+ ring.classList.add('go');
+ const target = parseInt(ring.dataset.target || '0', 10);
  let st = null;
  const run = ts => {
  if (!st) st = ts;
@@ -1481,7 +1467,8 @@ const io = new IntersectionObserver(e => e.forEach(x => { if (x.isIntersecting) 
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
 // Init — show overview, hide pass band
-document.querySelector('.pass-band').style.display = 'none';
+var nxPassBand = document.querySelector('.pass-band');
+if (nxPassBand) nxPassBand.style.display = 'none';
 
 </script>
 
